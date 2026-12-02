@@ -1,0 +1,22 @@
+# Offline tests (no network). Run on every push that touches code or config.
+name: Tests
+
+on:
+  push:
+    paths: ["pipeline/**", "parsers/**", "config/**", "tests/**", "requirements.txt"]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt reportlab
+      - run: python tests/fixtures/make_fixtures.py
+      - run: python -m pytest -q

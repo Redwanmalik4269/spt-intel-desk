@@ -1,0 +1,4 @@
+# BBS CPI/WRI parser settings.
+# Set to true only after you have opened one downloaded BBS workbook (saved in the workflow's
+# "raw-downloads" artifact) and checked that the values the parser picked are the right ones.
+layout_confirmed: false

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Data Refresh Centre | SP&amp;T Intelligence Desk</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <p class="brand">SP&amp;T Economic &amp; Market Intelligence Desk</p>
+    <nav aria-label="Sections">
+      <a href="#sources" aria-current="page">Data Refresh Centre</a>
+      <a href="#figures">Latest figures</a>
+      <span class="nav-later" title="Built in Phase 2">Dashboards arrive in Phase 2</span>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <section class="summary" aria-live="polite">
+    <h1 id="headline">Loading source status…</h1>
+    <p id="subline" class="lede"></p>
+    <dl id="counts" class="counts"></dl>
+  </section>
+
+  <section id="sources" aria-labelledby="sources-h">
+    <div class="section-head">
+      <h2 id="sources-h">How fresh is each source</h2>
+      <p class="hint">Each bar shows the age of the newest figure against the age at which the source counts as stale (the tick). Select a source for details.</p>
+    </div>
+    <div id="ledger" class="ledger" role="list"></div>
+    <details class="notbuilt">
+      <summary id="notbuilt-summary">Registered sources not connected yet</summary>
+      <div id="notbuilt"></div>
+    </details>
+  </section>
+
+  <section id="figures" aria-labelledby="figures-h">
+    <div class="section-head">
+      <h2 id="figures-h">Latest figures</h2>
+      <p class="hint">Newest value per indicator. Every figure links to the page it came from and shows when it was retrieved.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Filter by category" id="filters"></div>
+    <div class="table-scroll">
+      <table class="figures" id="figtable">
+        <thead><tr>
+          <th scope="col">Indicator</th><th scope="col" class="num">Value</th><th scope="col">Period</th>
+          <th scope="col" class="num">Change</th><th scope="col">Status</th><th scope="col">Source</th><th scope="col">Retrieved</th>
+        </tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <p class="download"><a href="data/observations_current.csv" download>Download all current values (CSV)</a></p>
+  </section>
+
+  <section aria-labelledby="log-h">
+    <h2 id="log-h">Recent runs</h2>
+    <div class="table-scroll"><table class="log" id="logtable">
+      <thead><tr><th scope="col">Run</th><th scope="col">Source</th><th scope="col">Result</th><th scope="col" class="num">Added</th><th scope="col" class="num">Revised</th><th scope="col" class="num">Flagged</th><th scope="col">Error</th></tr></thead>
+      <tbody></tbody>
+    </table></div>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p>Public data only. Figures are collected automatically from official publications; nothing is typed in by hand except rows marked Manual, which carry an evidence link.</p>
+  <dl class="legend">
+    <div><dt><span class="badge s-VERIFIED">Verified</span></dt><dd>Parsed and passed every check.</dd></div>
+    <div><dt><span class="badge s-REVISED">Revised</span></dt><dd>The publisher changed an earlier figure; the old value is kept in the database.</dd></div>
+    <div><dt><span class="badge s-FLAGGED">Flagged</span></dt><dd>Broke a plausibility rule or comes from an unconfirmed layout. Check before use.</dd></div>
+    <div><dt><span class="badge s-STALE">Stale</span></dt><dd>The source failed or has not updated on time. The last verified value is shown.</dd></div>
+    <div><dt><span class="badge s-MANUAL">Manual</span></dt><dd>Entered by an analyst, with an evidence link.</dd></div>
+  </dl>
+  <p id="generated"></p>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,661 @@
+{
+ "generated_at": "2026-12-02T18:55:12Z",
+ "indicators": [
+  {
+   "indicator_id": "cpi_general_p2p",
+   "name": "CPI inflation, general (point-to-point, %)",
+   "category": "prices",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bbs_cpi_wri",
+    "bb_mei"
+   ]
+  },
+  {
+   "indicator_id": "cpi_food_p2p",
+   "name": "CPI inflation, food (point-to-point, %)",
+   "category": "prices",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bbs_cpi_wri",
+    "bb_mei"
+   ]
+  },
+  {
+   "indicator_id": "cpi_nonfood_p2p",
+   "name": "CPI inflation, non-food (point-to-point, %)",
+   "category": "prices",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bbs_cpi_wri",
+    "bb_mei"
+   ]
+  },
+  {
+   "indicator_id": "cpi_general_12ma",
+   "name": "CPI inflation, general (12-month average, %)",
+   "category": "prices",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bbs_cpi_wri",
+    "bb_mei"
+   ]
+  },
+  {
+   "indicator_id": "cpi_food_12ma",
+   "name": "CPI inflation, food (12-month average, %)",
+   "category": "prices",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_mei"
+   ]
+  },
+  {
+   "indicator_id": "cpi_nonfood_12ma",
+   "name": "CPI inflation, non-food (12-month average, %)",
+   "category": "prices",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_mei"
+   ]
+  },
+  {
+   "indicator_id": "cpi_general_index",
+   "name": "CPI, general index (FY22=100, point-to-point)",
+   "category": "prices",
+   "unit": "index",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_mei"
+   ]
+  },
+  {
+   "indicator_id": "wri_growth_p2p",
+   "name": "Wage Rate Index growth (point-to-point, %)",
+   "category": "prices",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bbs_cpi_wri",
+    "bb_mei"
+   ]
+  },
+  {
+   "indicator_id": "wri_index",
+   "name": "Wage Rate Index (FY22=100)",
+   "category": "prices",
+   "unit": "index",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_mei"
+   ]
+  },
+  {
+   "indicator_id": "policy_rate_repo",
+   "name": "Policy rate (repo, %)",
+   "category": "policy",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_homepage_rates"
+   ]
+  },
+  {
+   "indicator_id": "policy_rate_slf",
+   "name": "Standing Lending Facility rate (%)",
+   "category": "policy",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_homepage_rates"
+   ]
+  },
+  {
+   "indicator_id": "policy_rate_sdf",
+   "name": "Standing Deposit Facility rate (%)",
+   "category": "policy",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_homepage_rates"
+   ]
+  },
+  {
+   "indicator_id": "bank_rate",
+   "name": "Bank rate (%)",
+   "category": "policy",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_homepage_rates"
+   ]
+  },
+  {
+   "indicator_id": "call_money_war_daily",
+   "name": "Call money rate, weighted average (daily, %)",
+   "category": "policy",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_homepage_rates"
+   ]
+  },
+  {
+   "indicator_id": "dommr_on",
+   "name": "DOMMR overnight (%)",
+   "category": "policy",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_homepage_rates"
+   ]
+  },
+  {
+   "indicator_id": "bofr_on",
+   "name": "BOFR overnight (%)",
+   "category": "policy",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_homepage_rates"
+   ]
+  },
+  {
+   "indicator_id": "call_on_avg",
+   "name": "Overnight call money, average (%)",
+   "category": "policy",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_call_money"
+   ]
+  },
+  {
+   "indicator_id": "call_on_high",
+   "name": "Overnight call money, highest (%)",
+   "category": "policy",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_call_money"
+   ]
+  },
+  {
+   "indicator_id": "call_on_low",
+   "name": "Overnight call money, lowest (%)",
+   "category": "policy",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_call_money"
+   ]
+  },
+  {
+   "indicator_id": "call_on_volume",
+   "name": "Overnight call money volume (BDT bn)",
+   "category": "policy",
+   "unit": "bdt_bn",
+   "decimals": 1,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_call_money"
+   ]
+  },
+  {
+   "indicator_id": "call_money_wavg_m",
+   "name": "Call money rate, weighted average (monthly, %)",
+   "category": "policy",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_interest_rates",
+    "bb_mei"
+   ]
+  },
+  {
+   "indicator_id": "tbill_14d_cutoff",
+   "name": "14-day T-bill cut-off yield (%)",
+   "category": "treasury",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_tbill"
+   ]
+  },
+  {
+   "indicator_id": "tbill_91d_cutoff",
+   "name": "91-day T-bill cut-off yield (%)",
+   "category": "treasury",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_tbill"
+   ]
+  },
+  {
+   "indicator_id": "tbill_182d_cutoff",
+   "name": "182-day T-bill cut-off yield (%)",
+   "category": "treasury",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_tbill"
+   ]
+  },
+  {
+   "indicator_id": "tbill_364d_cutoff",
+   "name": "364-day T-bill cut-off yield (%)",
+   "category": "treasury",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_tbill"
+   ]
+  },
+  {
+   "indicator_id": "bgtb_2y_cutoff",
+   "name": "BGTB ~2-year bucket cut-off yield (%)",
+   "category": "treasury",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_tbill"
+   ]
+  },
+  {
+   "indicator_id": "bgtb_5y_cutoff",
+   "name": "BGTB ~5-year bucket cut-off yield (%)",
+   "category": "treasury",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_tbill"
+   ]
+  },
+  {
+   "indicator_id": "bgtb_10y_cutoff",
+   "name": "BGTB ~10-year bucket cut-off yield (%)",
+   "category": "treasury",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_tbill"
+   ]
+  },
+  {
+   "indicator_id": "bgtb_15y_cutoff",
+   "name": "BGTB ~15-year bucket cut-off yield (%)",
+   "category": "treasury",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_tbill"
+   ]
+  },
+  {
+   "indicator_id": "bgtb_20y_cutoff",
+   "name": "BGTB ~20-year bucket cut-off yield (%)",
+   "category": "treasury",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_tbill"
+   ]
+  },
+  {
+   "indicator_id": "frtb_3y_cutoff",
+   "name": "3-year floating-rate T-bond cut-off yield (%)",
+   "category": "treasury",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_tbill"
+   ]
+  },
+  {
+   "indicator_id": "tbill_14d_wavg_m",
+   "name": "14-day T-bill yield, monthly weighted average (%)",
+   "category": "treasury",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_mei"
+   ]
+  },
+  {
+   "indicator_id": "tbill_91d_wavg_m",
+   "name": "91-day T-bill yield, monthly weighted average (%)",
+   "category": "treasury",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_mei"
+   ]
+  },
+  {
+   "indicator_id": "tbill_182d_wavg_m",
+   "name": "182-day T-bill yield, monthly weighted average (%)",
+   "category": "treasury",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_mei"
+   ]
+  },
+  {
+   "indicator_id": "tbill_364d_wavg_m",
+   "name": "364-day T-bill yield, monthly weighted average (%)",
+   "category": "treasury",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_mei"
+   ]
+  },
+  {
+   "indicator_id": "bgtb_2y_wavg_m",
+   "name": "2-year BGTB yield, monthly weighted average (%)",
+   "category": "treasury",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_mei"
+   ]
+  },
+  {
+   "indicator_id": "bgtb_5y_wavg_m",
+   "name": "5-year BGTB yield, monthly weighted average (%)",
+   "category": "treasury",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_mei"
+   ]
+  },
+  {
+   "indicator_id": "bgtb_10y_wavg_m",
+   "name": "10-year BGTB yield, monthly weighted average (%)",
+   "category": "treasury",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_mei"
+   ]
+  },
+  {
+   "indicator_id": "bgtb_15y_wavg_m",
+   "name": "15-year BGTB yield, monthly weighted average (%)",
+   "category": "treasury",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_mei"
+   ]
+  },
+  {
+   "indicator_id": "bgtb_20y_wavg_m",
+   "name": "20-year BGTB yield, monthly weighted average (%)",
+   "category": "treasury",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_mei"
+   ]
+  },
+  {
+   "indicator_id": "fx_usd_bdt_war",
+   "name": "USD/BDT inter-bank weighted average rate",
+   "category": "fx",
+   "unit": "bdt_per_usd",
+   "decimals": 4,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_fx"
+   ]
+  },
+  {
+   "indicator_id": "fx_usd_bdt_reference",
+   "name": "USD/BDT FX market spot reference rate",
+   "category": "fx",
+   "unit": "bdt_per_usd",
+   "decimals": 4,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_homepage_rates"
+   ]
+  },
+  {
+   "indicator_id": "fx_eur_bdt",
+   "name": "EUR/BDT (mid of bid/ask)",
+   "category": "fx",
+   "unit": "bdt_per_unit",
+   "decimals": 4,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_fx"
+   ]
+  },
+  {
+   "indicator_id": "fx_gbp_bdt",
+   "name": "GBP/BDT (mid of bid/ask)",
+   "category": "fx",
+   "unit": "bdt_per_unit",
+   "decimals": 4,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_fx"
+   ]
+  },
+  {
+   "indicator_id": "fx_jpy_bdt",
+   "name": "JPY/BDT (mid of bid/ask)",
+   "category": "fx",
+   "unit": "bdt_per_unit",
+   "decimals": 4,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_fx"
+   ]
+  },
+  {
+   "indicator_id": "fx_cnh_bdt",
+   "name": "CNH/BDT (mid of bid/ask)",
+   "category": "fx",
+   "unit": "bdt_per_unit",
+   "decimals": 4,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_fx"
+   ]
+  },
+  {
+   "indicator_id": "fx_inr_bdt",
+   "name": "INR/BDT (mid of bid/ask)",
+   "category": "fx",
+   "unit": "bdt_per_unit",
+   "decimals": 4,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_fx"
+   ]
+  },
+  {
+   "indicator_id": "reserves_gross",
+   "name": "Foreign exchange reserves, gross (USD bn)",
+   "category": "fx",
+   "unit": "usd_bn",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_reserves"
+   ]
+  },
+  {
+   "indicator_id": "reserves_bpm6",
+   "name": "Foreign exchange reserves, BPM6 (USD bn)",
+   "category": "fx",
+   "unit": "usd_bn",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_reserves"
+   ]
+  },
+  {
+   "indicator_id": "remittance_monthly",
+   "name": "Workers' remittance inflow (USD mn, month)",
+   "category": "external",
+   "unit": "usd_mn",
+   "decimals": 1,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_remittance",
+    "bb_mei"
+   ]
+  },
+  {
+   "indicator_id": "broad_money_yoy",
+   "name": "Broad money growth (y-o-y, %)",
+   "category": "money",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_mei"
+   ]
+  },
+  {
+   "indicator_id": "private_credit_yoy",
+   "name": "Private sector credit growth (y-o-y, %)",
+   "category": "money",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_mei"
+   ]
+  },
+  {
+   "indicator_id": "broad_money_level",
+   "name": "Broad money (BDT bn)",
+   "category": "money",
+   "unit": "bdt_bn",
+   "decimals": 0,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_mei"
+   ]
+  },
+  {
+   "indicator_id": "private_credit_level",
+   "name": "Private sector credit (BDT bn)",
+   "category": "money",
+   "unit": "bdt_bn",
+   "decimals": 0,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_mei"
+   ]
+  },
+  {
+   "indicator_id": "deposit_rate_wavg_banks",
+   "name": "Scheduled banks' weighted average deposit rate (%)",
+   "category": "banking",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_interest_rates"
+   ]
+  },
+  {
+   "indicator_id": "lending_rate_wavg_banks",
+   "name": "Scheduled banks' weighted average lending rate (%)",
+   "category": "banking",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_interest_rates"
+   ]
+  },
+  {
+   "indicator_id": "spread_banks",
+   "name": "Scheduled banks' interest rate spread (pp)",
+   "category": "banking",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_interest_rates"
+   ]
+  },
+  {
+   "indicator_id": "nbfi_cofi",
+   "name": "NBFI Cost of Funds Index (%)",
+   "category": "banking",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_cofi_nbfi"
+   ]
+  },
+  {
+   "indicator_id": "nbfi_cofi_adjusted",
+   "name": "NBFI adjusted Cost of Funds Index (%)",
+   "category": "banking",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_cofi_nbfi"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+# Validation rules. Applied to every parsed observation before it is stored.
+# A value that breaks a rule is still stored (nothing is thrown away) but gets status FLAGGED
+# and a note saying which rule it broke. FLAGGED values are shown with a warning on the site.
+
+# Unit normalisation: (unit as published) -> (unit stored, from indicators.yaml).
+# The original value and unit are always kept in original_value / original_unit.
+# Same unit on both sides needs no entry.
+unit_conversions:
+  - {from: crore_bdt,   to: bdt_bn, factor: 0.01}
+  - {from: lakh_bdt,    to: bdt_bn, factor: 0.0001}
+  - {from: million_bdt, to: bdt_bn, factor: 0.001}
+  - {from: million_usd, to: usd_mn, factor: 1.0}
+  - {from: million_usd, to: usd_bn, factor: 0.001}
+  - {from: billion_usd, to: usd_bn, factor: 1.0}
+  - {from: billion_usd, to: usd_mn, factor: 1000.0}
+
+# Plausibility bounds by stored unit (wide on purpose; tighten per indicator below).
+unit_bounds:
+  percent:      {min: -30, max: 60}
+  index:        {min: 1, max: 1000}
+  bdt_per_usd:  {min: 60, max: 250}
+  bdt_per_unit: {min: 0.01, max: 400}
+  usd_mn:       {min: 0, max: 20000}
+  usd_bn:       {min: 0, max: 100}
+  bdt_bn:       {min: 0, max: 10000000}
+
+# Per-indicator rules (override the unit bounds).
+#   min/max        plausibility bounds
+#   max_jump_abs   largest believable change from the previous period (same units)
+#   max_jump_pct   largest believable % change from the previous period
+indicator_rules:
+  cpi_general_p2p:        {min: -5, max: 25, max_jump_abs: 3.0}
+  cpi_food_p2p:           {min: -10, max: 30, max_jump_abs: 5.0}
+  cpi_nonfood_p2p:        {min: -5, max: 25, max_jump_abs: 3.0}
+  cpi_general_12ma:       {min: -5, max: 25, max_jump_abs: 1.5}
+  wri_growth_p2p:         {min: -5, max: 25, max_jump_abs: 3.0}
+  policy_rate_repo:       {min: 0.5, max: 20, max_jump_abs: 2.0}
+  policy_rate_slf:        {min: 0.5, max: 25, max_jump_abs: 2.0}
+  policy_rate_sdf:        {min: 0.0, max: 20, max_jump_abs: 2.0}
+  bank_rate:              {min: 0.5, max: 20, max_jump_abs: 2.0}
+  call_money_war_daily:   {min: 0.1, max: 30, max_jump_abs: 5.0}
+  call_on_avg:            {min: 0.1, max: 30, max_jump_abs: 5.0}
+  call_money_wavg_m:      {min: 0.1, max: 30, max_jump_abs: 4.0}
+  fx_usd_bdt_war:         {min: 60, max: 250, max_jump_pct: 8}
+  fx_usd_bdt_reference:   {min: 60, max: 250, max_jump_pct: 8}
+  reserves_gross:         {min: 5, max: 80, max_jump_pct: 25}
+  reserves_bpm6:          {min: 5, max: 80, max_jump_pct: 25}
+  remittance_monthly:     {min: 300, max: 6000, max_jump_pct: 80}
+  deposit_rate_wavg_banks: {min: 1, max: 20, max_jump_abs: 1.5}
+  lending_rate_wavg_banks: {min: 3, max: 25, max_jump_abs: 1.5}
+  spread_banks:           {min: 0, max: 12, max_jump_abs: 1.5}
+  nbfi_cofi:              {min: 1, max: 25, max_jump_abs: 2.0}
+  nbfi_cofi_adjusted:     {min: 1, max: 25, max_jump_abs: 2.0}
+  tbill_91d_cutoff:       {min: 0.5, max: 20, max_jump_abs: 3.0}
+  tbill_182d_cutoff:      {min: 0.5, max: 20, max_jump_abs: 3.0}
+  tbill_364d_cutoff:      {min: 0.5, max: 20, max_jump_abs: 3.0}
+  private_credit_yoy:     {min: -20, max: 40, max_jump_abs: 4.0}
+  broad_money_yoy:        {min: -20, max: 40, max_jump_abs: 4.0}
+
+# Revisions: a value for an existing (indicator, period, source) that differs by more than
+# this tolerance is stored as a new vintage with status REVISED. Older vintages are never deleted.
+revision_tolerance_abs: 0.0001
+
+# Gap detection: report missing periods inside a series (does not block storage).
+gap_detection:
+  monthly: true
+  daily: false        # weekends/holidays make daily gaps normal
+  per_auction: false
+
+# Reject observations whose period is in the future (beyond this many days ahead of retrieval).
+max_future_days: 3
+
+# Reject observations older than this date (guards against mis-parsed years like 1900).
+min_period_date: "1970-01-01"

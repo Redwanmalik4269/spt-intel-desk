@@ -1,0 +1,8 @@
+# Cloudflare Pages headers. Data files must never be served stale from a cache.
+/data/*
+  Cache-Control: no-cache, must-revalidate
+/*
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Robots-Tag: noindex, nofollow

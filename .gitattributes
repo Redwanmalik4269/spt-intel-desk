@@ -1,0 +1,6 @@
+# Append-only data files: when the desktop fallback and GitHub Actions both add lines,
+# keep both sides instead of producing a merge conflict.
+data/master/*.csv merge=union
+data/refresh_log.csv merge=union
+* text=auto eol=lf
+*.ps1 text eol=crlf

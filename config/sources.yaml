@@ -1,0 +1,396 @@
+# Source registry. One entry per source.
+#
+# Fields
+#   source_id            unique id; the parser module is parsers/<parser>.py
+#   publisher, dataset   who publishes it and what it is
+#   indicators           indicator_ids this source can supply (see indicators.yaml)
+#   url                  page or file the parser reads (extra URLs under `urls:`)
+#   format               html | xlsx | xls | pdf | csv | api
+#   extraction_method    short plain-language description
+#   frequency            daily | weekly | monthly | quarterly | per_auction | on_change | periodic
+#   expected_release_lag days after the period ends that the publisher usually releases it
+#   parser               module name in parsers/ (null = not built yet)
+#   schedule             when the runner checks it:
+#                          every_run            each workflow run
+#                          daily                once per Dhaka working day (retries on failure)
+#                          weekly:SUN           once a week on that day (or if >7 days since success)
+#                          window:1-20          daily on those days of the month until new data appears,
+#                                               otherwise weekly
+#   runner               github | desktop   (desktop = run only by the Windows fallback; see README)
+#   max_age_days         if the newest value is older than this, the source shows STALE
+#   feasibility          Fully automatable | Automatable with PDF parsing | Semi-automatic | Manual only
+#   feasibility_reason   why
+#   live_check           what was found when the URL was checked (date, result)
+#   enabled              false = registered but not run
+#
+# Live checks below were made on 2026-12-03 through a web-reading tool, NOT from a
+# GitHub runner. Run the "Probe sources" workflow to test from GitHub's network.
+
+sources:
+
+  - source_id: bb_homepage_rates
+    publisher: Bangladesh Bank
+    dataset: Home page key-rate boxes (policy corridor, bank rate, call money WAR, DOMMR, BOFR, FX reference rate)
+    indicators: [policy_rate_repo, policy_rate_slf, policy_rate_sdf, bank_rate, call_money_war_daily, dommr_on, bofr_on, fx_usd_bdt_reference]
+    url: https://www.bb.org.bd/en/index.php
+    format: html
+    extraction_method: Text-anchored regular expressions on the rendered page text (robust to table/CSS changes)
+    frequency: daily
+    expected_release_lag: 0
+    parser: bb_homepage_rates
+    schedule: every_run
+    runner: github
+    max_age_days: 5
+    feasibility: Fully automatable
+    feasibility_reason: Values are plain HTML text with a date label next to each box.
+    live_check: "2026-12-03 OK. Repo 9.50%, SLF 11.00%, SDF 7.50%, Bank rate 4.00% (last update 15.02.2026); call money WAR 9.28 (02 Dec 2026); USDBDT reference 125.1582."
+    enabled: true
+
+  - source_id: bb_fx
+    publisher: Bangladesh Bank
+    dataset: Exchange Rate of Taka (inter-bank USD WAR and cross rates)
+    indicators: [fx_usd_bdt_war, fx_eur_bdt, fx_gbp_bdt, fx_jpy_bdt, fx_cnh_bdt, fx_inr_bdt]
+    url: https://www.bb.org.bd/en/index.php/econdata/exchangerate
+    urls:
+      archive: https://www.bb.org.bd/en/index.php/econdata/exchangerate_archive
+      daily_file_pattern: https://www.bb.org.bd/econdata/exchange_rate/exchange_rate_{dd}_{mm}_{yyyy}.xls
+    format: html
+    extraction_method: HTML tables (Currency/Bid/Ask/WAR); history from the daily .xls archive (exchange_rate_DD_MM_YYYY.xls)
+    frequency: daily
+    expected_release_lag: 0
+    parser: bb_fx
+    schedule: every_run
+    runner: github
+    max_age_days: 5
+    feasibility: Fully automatable
+    feasibility_reason: HTML table plus a dated file per working day with a predictable file name.
+    live_check: "2026-12-03 OK. Page dated Dec 02, 2026; USD Bid/Ask/WAR 124.7500; archive lists 43 files for 2026 with pattern exchange_rate_DD_MM_YYYY.{xls,pdf}."
+    enabled: true
+
+  - source_id: bb_fx_declared_banks
+    publisher: Bangladesh Bank
+    dataset: Declared Exchange Rates of Banks
+    indicators: []
+    url: "https://exp.bb.org.bd/ords/f?p=104:1:0:::::"
+    format: html
+    extraction_method: Oracle APEX application with session state; not scraped
+    frequency: daily
+    expected_release_lag: 0
+    parser: null
+    schedule: weekly:SUN
+    runner: github
+    max_age_days: 10
+    feasibility: Semi-automatic
+    feasibility_reason: APEX app pages rely on session tokens; scraping would mean working around app behaviour. Bank-level FX is not needed for Phase 1.
+    live_check: "2026-12-03 link found on Economic Data page; not opened."
+    enabled: false
+
+  - source_id: bb_call_money
+    publisher: Bangladesh Bank
+    dataset: Call Money Market (daily deals by maturity)
+    indicators: [call_on_avg, call_on_high, call_on_low, call_on_volume]
+    url: https://www.bb.org.bd/en/index.php/monetaryactivity/call_money_market
+    format: html
+    extraction_method: HTML table under a date heading ("01 December, 2026"); Overnight row
+    frequency: daily
+    expected_release_lag: 1
+    parser: bb_call_money
+    schedule: every_run
+    runner: github
+    max_age_days: 5
+    feasibility: Fully automatable
+    feasibility_reason: Simple HTML table with a dated heading. No history download, so history builds up from the first run (monthly history comes from bb_interest_rates).
+    live_check: "2026-12-03 OK. 01 Dec 2026 Overnight: 4382.93 crore, high 11.00, low 9.10, average 9.25, 58 deals."
+    enabled: true
+
+  - source_id: bb_interest_rates
+    publisher: Bangladesh Bank
+    dataset: Interest Rates (monthly) - call money WA, scheduled banks' weighted average deposit and lending rates, spread
+    indicators: [call_money_wavg_m, deposit_rate_wavg_banks, lending_rate_wavg_banks, spread_banks]
+    url: https://www.bb.org.bd/en/index.php/econdata/intrate
+    format: html
+    extraction_method: HTML table, monthly rows under year headings; checks spread = lending - deposit to detect column shifts
+    frequency: monthly
+    expected_release_lag: 45
+    parser: bb_interest_rates
+    schedule: window:1-31
+    runner: github
+    max_age_days: 120
+    feasibility: Fully automatable
+    feasibility_reason: Plain HTML table with history.
+    live_check: "2026-12-03 OK. Latest row shown June 2026: deposit 6.16, advances 11.86, spread 5.70, call 9.90."
+    enabled: true
+
+  - source_id: bb_tbill
+    publisher: Bangladesh Bank
+    dataset: Treasury Bill/Bond auction results
+    indicators: [tbill_14d_cutoff, tbill_91d_cutoff, tbill_182d_cutoff, tbill_364d_cutoff, bgtb_2y_cutoff, bgtb_5y_cutoff, bgtb_10y_cutoff, bgtb_15y_cutoff, bgtb_20y_cutoff, frtb_3y_cutoff]
+    url: https://www.bb.org.bd/en/index.php/monetaryactivity/treasury
+    format: html
+    extraction_method: HTML table (Issue date, Tenor and name, Remaining maturity, bids, cut-off yield); bucketed by remaining maturity
+    frequency: per_auction
+    expected_release_lag: 1
+    parser: bb_tbill
+    schedule: every_run
+    runner: github
+    max_age_days: 14
+    feasibility: Fully automatable
+    feasibility_reason: HTML table of recent auctions. Page shows only recent auctions; monthly history comes from the MEI PDF (bb_mei).
+    live_check: "2026-12-03 OK. 30/11/2026 91d 8.1193, 182d 8.3900, 364d 8.4298; 02/12/2026 10yr re-issue (2yr bucket) 8.3499."
+    enabled: true
+
+  - source_id: bb_reserves
+    publisher: Bangladesh Bank
+    dataset: Foreign Exchange Reserve (gross and BPM6), monthly
+    indicators: [reserves_gross, reserves_bpm6]
+    url: https://www.bb.org.bd/en/index.php/econdata/intreserve
+    format: html
+    extraction_method: HTML table, monthly rows under fiscal-year headings ("2026-2027")
+    frequency: monthly
+    expected_release_lag: 20
+    parser: bb_reserves
+    schedule: window:1-31
+    runner: github
+    max_age_days: 75
+    feasibility: Fully automatable
+    feasibility_reason: Plain HTML table with history.
+    live_check: "2026-12-03 OK. Sep 2026 gross 36014.8, BPM6 31198.9 (USD mn)."
+    enabled: true
+
+  - source_id: bb_remittance
+    publisher: Bangladesh Bank
+    dataset: Wage Earners' Remittance Inflow (provisional monthly PDF; fiscal-year x month table)
+    indicators: [remittance_monthly]
+    url: https://www.bb.org.bd/econdata/provisionalwrem/premittances.pdf
+    urls:
+      html_page: https://www.bb.org.bd/en/index.php/econdata/wageremitance
+    format: pdf
+    extraction_method: pdfplumber text; rows "2026-27 <Jul> ... <Total>"; each row must sum to its Total
+    frequency: monthly
+    expected_release_lag: 2
+    parser: bb_remittance
+    schedule: window:1-10
+    runner: github
+    max_age_days: 45
+    feasibility: Automatable with PDF parsing
+    feasibility_reason: Fixed-layout PDF with a fiscal-year by month table back to 2019-20; the row-total check catches mis-reads.
+    live_check: "2026-12-03 PDF OK (November 2026, million USD, FY rows 2019-20 to 2026-27). The HTML page wageremitance returned an error to the web reader twice - test it from GitHub with the Probe workflow."
+    enabled: true
+
+  - source_id: bb_cofi_nbfi
+    publisher: Bangladesh Bank
+    dataset: Cost of Funds Index of NBFIs (CoFI and adjusted CoFI)
+    indicators: [nbfi_cofi, nbfi_cofi_adjusted]
+    url: https://www.bb.org.bd/en/index.php/econdata/costofindex
+    format: html
+    extraction_method: Wide HTML table (months as columns, "Sep, 2025")
+    frequency: monthly
+    expected_release_lag: 60
+    parser: bb_cofi_nbfi
+    schedule: weekly:SUN
+    runner: github
+    max_age_days: 120
+    feasibility: Fully automatable
+    feasibility_reason: Plain HTML table of the last 13 months; history accumulates from first run.
+    live_check: "2026-12-03 OK. Sep 2026 CoFI 8.05, adjusted 10.07. Units not stated on page (percent assumed in notes)."
+    enabled: true
+
+  - source_id: bb_mei
+    publisher: Bangladesh Bank (Monetary Policy Department)
+    dataset: "Major Economic Indicators: Monthly Update"
+    indicators: [cpi_general_p2p, cpi_food_p2p, cpi_nonfood_p2p, cpi_general_12ma, cpi_food_12ma, cpi_nonfood_12ma, cpi_general_index, wri_growth_p2p, wri_index, broad_money_yoy, private_credit_yoy, broad_money_level, private_credit_level, remittance_monthly, call_money_wavg_m, tbill_14d_wavg_m, tbill_91d_wavg_m, tbill_182d_wavg_m, tbill_364d_wavg_m, bgtb_2y_wavg_m, bgtb_5y_wavg_m, bgtb_10y_wavg_m, bgtb_15y_wavg_m, bgtb_20y_wavg_m]
+    url: https://www.bb.org.bd/pub/monthly/selectedecooind/{yyyy}_{monthname}.pdf
+    format: pdf
+    extraction_method: pdfplumber text on sections 1 (money and credit), 4.1 (yields), 7.1 (CPI), 7.2 (WRI), 14.1 (remittance); positional column map in config/parsers/bb_mei.yaml, checked against the policy corridor
+    frequency: monthly
+    expected_release_lag: 40
+    parser: bb_mei
+    schedule: window:1-31
+    runner: github
+    max_age_days: 80
+    feasibility: Automatable with PDF parsing
+    feasibility_reason: Predictable file name per month; text layout is consistent but multi-row headers scramble on extraction, so columns are mapped by position and cross-checked.
+    live_check: "2026-12-03 OK. 2026_october.pdf exists (Vol 10/2026). CPI P2P Oct 2026 8.27 (food 6.40, non-food 9.89); private credit 4.09% y-o-y Sep 2026."
+    enabled: true
+
+  - source_id: bb_met_excel
+    publisher: Bangladesh Bank (Statistics Department)
+    dataset: Monthly Economic Trends statistical tables (current workbook) and 1972-2024 time-series workbook
+    indicators: []
+    url: https://www.bb.org.bd/pub/monthly/econtrds/statisticaltable.xlsx
+    urls:
+      time_series: https://www.bb.org.bd/econdata/time_series_data1972-2024.xlsx
+    format: xlsx
+    extraction_method: Generic harvester - finds the period column and header rows in every sheet and stores every numeric column as a raw series (met_<sheet>_<column>); writes a workbook inventory to data/probe/
+    frequency: monthly
+    expected_release_lag: 60
+    parser: bb_met_excel
+    schedule: weekly:SUN
+    runner: github
+    max_age_days: 120
+    feasibility: Fully automatable
+    feasibility_reason: Direct .xlsx download. Sheet layout could NOT be inspected in Phase 1 (the web reader cannot open binary files), so the harvester is generic and its output must be reviewed after the first run before curated indicators are mapped to it.
+    live_check: "2026-12-03 Links found on Economic Data page; file contents not readable by the web reader."
+    enabled: true
+
+  - source_id: bbs_cpi_wri
+    publisher: Bangladesh Bureau of Statistics
+    dataset: Monthly release on CPI, inflation and Wage Rate Index
+    indicators: [cpi_general_p2p, cpi_food_p2p, cpi_nonfood_p2p, cpi_general_12ma, wri_growth_p2p]
+    url: https://bbs.portal.gov.bd/pages/static-pages/6922de7a933eb65569e1ae8f
+    format: xlsx
+    extraction_method: Finds the newest Excel/PDF link on the Price & Wages page, then reads the national general/food/non-food rows by label
+    frequency: monthly
+    expected_release_lag: 10
+    parser: bbs_cpi_wri
+    schedule: window:1-20
+    runner: github
+    max_age_days: 50
+    feasibility: Semi-automatic
+    feasibility_reason: The new BBS portal page lists PDF/Excel per month, but link URLs are hashed and the page may be rendered by JavaScript. Parser is best-effort; the same CPI/WRI figures arrive about a month later through bb_mei (fully automated), which is the fallback.
+    live_check: "2026-12-03 Page reachable; shows 'Monthly Release on Price & Wage Statistics' with PDF/Excel per month, but the web reader could not see link targets. The page's month list appeared to stop at February 2026 - BBS may be updating elsewhere."
+    enabled: true
+
+  - source_id: mcci_pmi
+    publisher: MCCI and Policy Exchange of Bangladesh
+    dataset: Bangladesh PMI and sub-indices
+    indicators: []
+    url: "TO-VERIFY (Phase 2)"
+    format: pdf
+    extraction_method: Monthly press-release PDF; not built in Phase 1
+    frequency: monthly
+    expected_release_lag: 5
+    parser: null
+    schedule: window:1-10
+    runner: github
+    max_age_days: 45
+    feasibility: Semi-automatic
+    feasibility_reason: Not live-checked in Phase 1. Press releases change format; likely needs manual entry via data/manual/ with an evidence link until a parser is built in Phase 2.
+    live_check: "Not checked (Phase 2)."
+    enabled: false
+
+  - source_id: dns_nsc
+    publisher: Directorate of National Savings
+    dataset: NSC sales and rates
+    indicators: []
+    url: "TO-VERIFY (Phase 2)"
+    format: pdf
+    extraction_method: Not built in Phase 1
+    frequency: monthly
+    expected_release_lag: 45
+    parser: null
+    schedule: weekly:SUN
+    runner: github
+    max_age_days: 90
+    feasibility: Semi-automatic
+    feasibility_reason: Not live-checked. NSC net sales are also in the MEI PDF (section 6.2), which is the planned automated route.
+    live_check: "Not checked (Phase 2)."
+    enabled: false
+
+  - source_id: mof_nbr_fiscal
+    publisher: Ministry of Finance / NBR
+    dataset: Fiscal data, revenue
+    indicators: []
+    url: "TO-VERIFY (Phase 2)"
+    format: pdf
+    extraction_method: Not built in Phase 1
+    frequency: periodic
+    expected_release_lag: 60
+    parser: null
+    schedule: weekly:SUN
+    runner: github
+    max_age_days: 120
+    feasibility: Semi-automatic
+    feasibility_reason: Not live-checked. Tax revenue and deficit financing are also in MEI sections 6.1 and 6.3.
+    live_check: "Not checked (Phase 2)."
+    enabled: false
+
+  - source_id: worldbank_api
+    publisher: World Bank
+    dataset: World Development Indicators / projections (API)
+    indicators: []
+    url: https://api.worldbank.org/v2/country/BGD/indicator/NY.GDP.MKTP.KD.ZG?format=json
+    format: api
+    extraction_method: Free JSON API, no key
+    frequency: periodic
+    expected_release_lag: 0
+    parser: null
+    schedule: weekly:SUN
+    runner: github
+    max_age_days: 400
+    feasibility: Fully automatable
+    feasibility_reason: Documented free API. Planned for Phase 2 outlook table.
+    live_check: "Not checked (Phase 2)."
+    enabled: false
+
+  - source_id: imf_datamapper
+    publisher: IMF
+    dataset: World Economic Outlook projections (DataMapper API)
+    indicators: []
+    url: https://www.imf.org/external/datamapper/api/v1/NGDP_RPCH/BGD
+    format: api
+    extraction_method: Free JSON API, no key
+    frequency: periodic
+    expected_release_lag: 0
+    parser: null
+    schedule: weekly:SUN
+    runner: github
+    max_age_days: 400
+    feasibility: Fully automatable
+    feasibility_reason: Documented free API. Planned for Phase 2.
+    live_check: "Not checked (Phase 2)."
+    enabled: false
+
+  - source_id: adb_ado
+    publisher: Asian Development Bank
+    dataset: Asian Development Outlook projections
+    indicators: []
+    url: "TO-VERIFY (Phase 2)"
+    format: xlsx
+    extraction_method: Per-publication Excel/PDF
+    frequency: periodic
+    expected_release_lag: 0
+    parser: null
+    schedule: weekly:SUN
+    runner: github
+    max_age_days: 400
+    feasibility: Semi-automatic
+    feasibility_reason: Four publications a year with changing file names; simplest as a manual entry with evidence link.
+    live_check: "Not checked (Phase 2)."
+    enabled: false
+
+  - source_id: competitor_rates
+    publisher: Banks and NBFIs (public rate pages)
+    dataset: Deposit rates by product and tenor
+    indicators: []
+    url: config/competitors.yaml
+    format: html
+    extraction_method: One small parser per institution page (Phase 3)
+    frequency: weekly
+    expected_release_lag: 0
+    parser: null
+    schedule: weekly:SUN
+    runner: github
+    max_age_days: 14
+    feasibility: Semi-automatic
+    feasibility_reason: Each institution publishes differently (HTML, PDF, images); app-only digital rates are Manual only.
+    live_check: "Not checked (Phase 3)."
+    enabled: false
+
+  - source_id: manual_inputs
+    publisher: Analyst entry with evidence link
+    dataset: data/manual/*.csv and optional published Google Sheet
+    indicators: []
+    url: data/manual/
+    format: csv
+    extraction_method: Read CSV rows; every row needs an evidence URL
+    frequency: periodic
+    expected_release_lag: 0
+    parser: manual_inputs
+    schedule: every_run
+    runner: github
+    max_age_days: 3650
+    feasibility: Manual only
+    feasibility_reason: For figures with no machine-readable public source (e.g. app-only digital deposit rates). Marked MANUAL on the site.
+    live_check: "n/a"
+    enabled: true

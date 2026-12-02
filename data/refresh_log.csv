@@ -1,0 +1,1 @@
+run_id,run_time,runner,source_id,status,rows_parsed,rows_added,rows_revised,rows_flagged,rows_unchanged,rows_rejected,latest_period,duration_s,error

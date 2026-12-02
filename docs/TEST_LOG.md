@@ -1,0 +1,74 @@
+# Phase 1 test log
+
+Date: 3 December 2026 (Dhaka). Built and tested in a sandboxed build environment.
+
+## 1. Live parser runs: NOT DONE from the build environment
+
+The build environment's outbound network blocks Bangladeshi government hosts. Both attempts
+failed before reaching the site:
+
+```
+bb_homepage_rates  FAILED  ProxyError ... Tunnel connection failed: 403 Forbidden
+                   (agent proxy: no rule or network setting allows this host)
+bb_fx              FAILED  (same)
+```
+
+So **no parser has yet been run against a live page or file.** The live test log is produced
+by you, in one click, after setup:
+
+* GitHub: **Actions → Live parser test → Run workflow** → writes `docs/TEST_LOG_LIVE.md`
+  (rows retrieved, newest period, 5 sample values per source, warnings, errors).
+* Desktop: `python scripts/live_test.py --label desktop --out docs/TEST_LOG_LIVE_desktop.md`
+
+Comparing the two also answers the geo-blocking question.
+
+## 2. Live structure checks (web-reading tool)
+
+Every source URL was opened with a web-reading tool on 3 Dec 2026, which shows each page as text.
+Table headers, date formats and the newest values were recorded and the parsers were written to
+those layouts. Results are in `docs/FEASIBILITY.md`. Not reachable or not readable:
+
+| Source | Problem |
+|---|---|
+| `econdata/wageremitance` (remittance HTML page) | Returned an error twice. The PDF route works and is the one used. |
+| `statisticaltable.xlsx`, `time_series_data1972-2024.xlsx` | Binary; layout not visible. Parser is a generic harvester; review after first run. |
+| BBS price & wage page | Link targets not visible; possibly built by JavaScript. Best-effort parser; MEI is the fallback. |
+| Exchange-rate archive `.xls` files | Layout not visible. Reader handles real Excel and HTML-in-disguise. |
+| Declared rates of banks (APEX app), PMI, NSD, MoF, NBR, ADB | Not opened (not in Phase 1). |
+
+## 3. Offline tests (25 of 25 passed)
+
+`python -m pytest -q` against fixtures in `tests/fixtures/`. The HTML fixtures were rebuilt by hand
+from the text renderings above (real newest values, invented older rows marked TEST-ONLY); the
+PDF/Excel fixtures are generated. **They prove the pipeline logic and the parsers' handling of the
+layouts as seen, not that the parsers work on the live files.**
+
+| Test | What it checks | Result |
+|---|---|---|
+| test_homepage | repo 9.50, SLF 11.00, SDF 7.50, bank rate 4.00, call WAR 9.28 (2 Dec), DOMMR 9.24, USDBDT ref 125.1582; policy rate stored on retrieval date, page label kept in notes | passed |
+| test_fx_page_and_archive | USD WAR 124.75; EUR mid of bid/ask; archive "xls" that is really HTML read; a 404 archive file reported, not fatal | passed |
+| test_call_money | Overnight avg 9.25 / high 11.00 / low 9.10 on 1 Dec; volume 4,382.93 crore | passed |
+| test_interest_rates_spread_check | deposit 6.16 (Jun 2026), lending 12.02 (Jan), call 10.01 (Mar); year rows with colspan handled | passed |
+| test_tbill_buckets | 91d 8.1193, 364d 8.4298; 10-yr re-issue lands in 2-yr bucket 8.3499; FRTB 3y 9.00 | passed |
+| test_reserves_fiscal_year_groups | Sep 2026 gross 36,014.8; FY 2025-26 June → June 2026 | passed |
+| test_cofi | Sep 2026 8.05; Sep 2025 adjusted 10.84 | passed |
+| test_remittance_row_total_check | FY rows read; a row whose months don't sum to its total is FLAGGED | passed |
+| test_mei_sections | CPI Oct 8.27 / food 6.40 / 12MA 8.66; newer edition's 8.34 replaces older 8.36 with note; yield row breaking the SDF ≤ repo ≤ SLF check rejected; private credit 4.09; remittance read from 14.1 but not from the look-alike bank-balance table | passed |
+| test_met_harvester | period column and headers found; FY + month rows; every raw series FLAGGED | passed |
+| test_bbs_best_effort | link discovery and label search; values FLAGGED until layout confirmed | passed |
+| test_full_run_then_no_change | all 12 connected sources succeed; unit normalisation keeps original; second run = NO_CHANGE, no duplicate rows | passed |
+| test_revision_is_appended_not_overwritten | changed value stored as new vintage, status REVISED, old value kept | passed |
+| test_one_failure_does_not_stop_run_and_marks_stale | HTTP 500 and a broken layout fail only their sources; others finish; last value kept and shown STALE; issue "create" planned; recovery plans "close" | passed |
+| test_flagged_values_and_headline_choice | headline uses newest unflagged value; newer flagged value shown separately | passed |
+| test_manual_inputs_need_evidence | row without evidence link rejected; accepted row is MANUAL with its evidence URL | passed |
+| test_runner_mode_split | `runner_mode: desktop` makes GitHub skip all sources and the desktop run them | passed |
+| test_export_transformations | month-on-month difference computed; refresh counts exported | passed |
+| test_periods, test_validation_rules, test_gaps, test_schedule | dates, bounds, jumps, future dates, duplicates, unit conversion, gap detection, schedule windows | passed |
+| test_robots_respected, test_access_refused_is_not_retried | disallowed path never requested; 403 not retried | passed |
+| test_config_integrity | every source/indicator cross-reference valid; every parser imports | passed |
+
+## 4. Site check
+
+The Refresh Centre was rendered in headless Chrome at 1280 px and 390 px wide, with the fixture
+run's data (test data, not published) and in its empty "no data collected yet" state. The shipped
+`site/data/` holds the empty state; the first workflow run replaces it.

@@ -1,0 +1,53 @@
+# Column map for the "Major Economic Indicators: Monthly Update" PDF parser.
+#
+# PDF text extraction scrambles multi-row headers, so data columns are read by POSITION.
+# If Bangladesh Bank adds or removes a column, edit the lists below. Every row is checked
+# (see `checks`) and rejected if the check fails, so a shifted column cannot slip in silently.
+
+# Section 7.1 Consumer Price Index: each month row has 12 numbers:
+# 12-month average (index, rate) x (general, food, non-food), then point-to-point (index, rate) x 3.
+cpi_columns:
+  - cpi_general_12ma_index   # not stored
+  - cpi_general_12ma
+  - cpi_food_12ma_index      # not stored
+  - cpi_food_12ma
+  - cpi_nonfood_12ma_index   # not stored
+  - cpi_nonfood_12ma
+  - cpi_general_index
+  - cpi_general_p2p
+  - cpi_food_index           # not stored
+  - cpi_food_p2p
+  - cpi_nonfood_index        # not stored
+  - cpi_nonfood_p2p
+cpi_store: [cpi_general_12ma, cpi_food_12ma, cpi_nonfood_12ma, cpi_general_index, cpi_general_p2p, cpi_food_p2p, cpi_nonfood_p2p]
+
+# Section 7.2 Wage Rate Index (national). Layout NOT seen in Phase 1 checks.
+# Assumed: month row with (index, growth) for point-to-point. If the row has 4 numbers the
+# parser assumes 12-month-average (index, growth) then point-to-point (index, growth).
+wri_columns_2: [wri_index, wri_growth_p2p]
+wri_columns_4: [wri_12ma_index, wri_growth_12ma, wri_index, wri_growth_p2p]
+
+# Section 4.1 Monthly weighted average yields/rates: 14 numbers per month row, in this order
+# (worked out from the October 2026 edition, where repo 9.50 / SLF 11.00 / SDF 7.50 / call 8.60
+# matched the narrative and the home page).
+yield_columns:
+  - tbill_14d_wavg_m
+  - tbill_91d_wavg_m
+  - tbill_182d_wavg_m
+  - tbill_364d_wavg_m
+  - bgtb_2y_wavg_m
+  - bgtb_5y_wavg_m
+  - bgtb_10y_wavg_m
+  - bgtb_15y_wavg_m
+  - bgtb_20y_wavg_m
+  - frtb_3y_wavg_m          # not stored
+  - _repo
+  - _slf
+  - _sdf
+  - call_money_wavg_m
+
+checks:
+  # Row is accepted only if SDF <= repo <= SLF and all three are between 0 and 25.
+  yield_corridor: true
+  # CPI: 12-month-average and point-to-point general rates must both be within -5..30.
+  cpi_rate_bounds: [-5, 30]

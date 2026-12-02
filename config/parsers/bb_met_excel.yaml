@@ -1,0 +1,12 @@
+# Settings for the Monthly Economic Trends workbook harvester.
+# Sheets whose names match these patterns are skipped (regular expressions, case-insensitive).
+exclude_sheets: []
+# Safety cap on numeric columns stored per sheet.
+max_series_per_sheet: 80
+# After the first run, look at data/probe/bb_met_excel.json and map useful raw series to
+# curated indicators here, e.g.
+#   mappings:
+#     - raw_id: met_ia_broad_money_..._3
+#       indicator_id: broad_money_level
+#       original_unit: crore_bdt
+mappings: []

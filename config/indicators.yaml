@@ -1,0 +1,411 @@
+# Indicator catalogue. Every curated series the dashboard uses is defined here.
+#
+#   name, category, frequency, unit   what it is and how it is stored after unit normalisation
+#   definition                        plain-language meaning (shown on the Methodology page)
+#   sources                           source_ids in priority order; the first one with a usable
+#                                     value wins in exports, the others are kept for cross-checks
+#   transformations                   derived views computed at export: level | yoy | mom | diff_1 | diff_12
+#   modules                           dashboard sections that use it (Phase 2+)
+#   decimals                          display precision
+#
+# Raw series harvested from the Monthly Economic Trends workbook are stored as met_* ids
+# and are not listed here until someone maps them (see docs/ADD_A_SOURCE.md).
+
+categories:
+  prices: "Prices and wages"
+  policy: "Policy and money market rates"
+  treasury: "Government securities"
+  fx: "Exchange rates and reserves"
+  external: "External sector"
+  money: "Money and credit"
+  banking: "Bank and NBFI rates"
+
+indicators:
+
+  # ---------- Prices and wages ----------
+  cpi_general_p2p:
+    name: "CPI inflation, general (point-to-point, %)"
+    category: prices
+    frequency: monthly
+    unit: percent
+    definition: "Year-on-year change in the national Consumer Price Index (base FY22=100)."
+    sources: [bbs_cpi_wri, bb_mei]
+    transformations: [level, diff_1]
+    modules: [executive, data_centre, purchasing_power, savings_index]
+    decimals: 2
+  cpi_food_p2p:
+    name: "CPI inflation, food (point-to-point, %)"
+    category: prices
+    frequency: monthly
+    unit: percent
+    definition: "Year-on-year change in the food CPI."
+    sources: [bbs_cpi_wri, bb_mei]
+    transformations: [level, diff_1]
+    modules: [data_centre, purchasing_power]
+    decimals: 2
+  cpi_nonfood_p2p:
+    name: "CPI inflation, non-food (point-to-point, %)"
+    category: prices
+    frequency: monthly
+    unit: percent
+    definition: "Year-on-year change in the non-food CPI."
+    sources: [bbs_cpi_wri, bb_mei]
+    transformations: [level, diff_1]
+    modules: [data_centre]
+    decimals: 2
+  cpi_general_12ma:
+    name: "CPI inflation, general (12-month average, %)"
+    category: prices
+    frequency: monthly
+    unit: percent
+    definition: "Average of the last 12 months' index over the previous 12 months."
+    sources: [bbs_cpi_wri, bb_mei]
+    transformations: [level]
+    modules: [data_centre]
+    decimals: 2
+  cpi_food_12ma:
+    name: "CPI inflation, food (12-month average, %)"
+    category: prices
+    frequency: monthly
+    unit: percent
+    definition: "12-month average food inflation."
+    sources: [bb_mei]
+    transformations: [level]
+    modules: [data_centre]
+    decimals: 2
+  cpi_nonfood_12ma:
+    name: "CPI inflation, non-food (12-month average, %)"
+    category: prices
+    frequency: monthly
+    unit: percent
+    definition: "12-month average non-food inflation."
+    sources: [bb_mei]
+    transformations: [level]
+    modules: [data_centre]
+    decimals: 2
+  cpi_general_index:
+    name: "CPI, general index (FY22=100, point-to-point)"
+    category: prices
+    frequency: monthly
+    unit: index
+    definition: "National general CPI level."
+    sources: [bb_mei]
+    transformations: [level, yoy, mom]
+    modules: [data_centre]
+    decimals: 2
+  wri_growth_p2p:
+    name: "Wage Rate Index growth (point-to-point, %)"
+    category: prices
+    frequency: monthly
+    unit: percent
+    definition: "Year-on-year growth of the BBS Wage Rate Index (national). A proxy for low-skilled wages only; salaried workers are not covered."
+    sources: [bbs_cpi_wri, bb_mei]
+    transformations: [level, diff_1]
+    modules: [executive, purchasing_power]
+    decimals: 2
+  wri_index:
+    name: "Wage Rate Index (FY22=100)"
+    category: prices
+    frequency: monthly
+    unit: index
+    definition: "National Wage Rate Index level."
+    sources: [bb_mei]
+    transformations: [level, yoy]
+    modules: [data_centre]
+    decimals: 2
+
+  # ---------- Policy and money market ----------
+  policy_rate_repo:
+    name: "Policy rate (repo, %)"
+    category: policy
+    frequency: on_change
+    unit: percent
+    definition: "Bangladesh Bank policy (repo) rate, as shown on the BB home page."
+    sources: [bb_homepage_rates]
+    transformations: [level]
+    modules: [executive, rate_outlook]
+    decimals: 2
+  policy_rate_slf:
+    name: "Standing Lending Facility rate (%)"
+    category: policy
+    frequency: on_change
+    unit: percent
+    definition: "Ceiling of the interest rate corridor."
+    sources: [bb_homepage_rates]
+    transformations: [level]
+    modules: [rate_outlook]
+    decimals: 2
+  policy_rate_sdf:
+    name: "Standing Deposit Facility rate (%)"
+    category: policy
+    frequency: on_change
+    unit: percent
+    definition: "Floor of the interest rate corridor."
+    sources: [bb_homepage_rates]
+    transformations: [level]
+    modules: [rate_outlook]
+    decimals: 2
+  bank_rate:
+    name: "Bank rate (%)"
+    category: policy
+    frequency: on_change
+    unit: percent
+    definition: "Bangladesh Bank bank rate."
+    sources: [bb_homepage_rates]
+    transformations: [level]
+    modules: [data_centre]
+    decimals: 2
+  call_money_war_daily:
+    name: "Call money rate, weighted average (daily, %)"
+    category: policy
+    frequency: daily
+    unit: percent
+    definition: "Inter-bank call money weighted average rate shown on the BB home page."
+    sources: [bb_homepage_rates]
+    transformations: [level]
+    modules: [executive, rate_outlook]
+    decimals: 2
+  dommr_on:
+    name: "DOMMR overnight (%)"
+    category: policy
+    frequency: daily
+    unit: percent
+    definition: "Dhaka Overnight Money Market Rate."
+    sources: [bb_homepage_rates]
+    transformations: [level]
+    modules: [rate_outlook]
+    decimals: 2
+  bofr_on:
+    name: "BOFR overnight (%)"
+    category: policy
+    frequency: daily
+    unit: percent
+    definition: "Bangladesh Overnight Financing Rate."
+    sources: [bb_homepage_rates]
+    transformations: [level]
+    modules: [rate_outlook]
+    decimals: 2
+  call_on_avg:
+    name: "Overnight call money, average (%)"
+    category: policy
+    frequency: daily
+    unit: percent
+    definition: "Average rate on overnight call money deals for the day (BB Call Money Market page)."
+    sources: [bb_call_money]
+    transformations: [level]
+    modules: [rate_outlook]
+    decimals: 2
+  call_on_high:
+    name: "Overnight call money, highest (%)"
+    category: policy
+    frequency: daily
+    unit: percent
+    definition: "Highest overnight call rate of the day."
+    sources: [bb_call_money]
+    transformations: [level]
+    modules: [rate_outlook]
+    decimals: 2
+  call_on_low:
+    name: "Overnight call money, lowest (%)"
+    category: policy
+    frequency: daily
+    unit: percent
+    definition: "Lowest overnight call rate of the day."
+    sources: [bb_call_money]
+    transformations: [level]
+    modules: [rate_outlook]
+    decimals: 2
+  call_on_volume:
+    name: "Overnight call money volume (BDT bn)"
+    category: policy
+    frequency: daily
+    unit: bdt_bn
+    definition: "Amount of overnight call money traded (published in crore taka; 1 crore = 0.01 bn)."
+    sources: [bb_call_money]
+    transformations: [level]
+    modules: [rate_outlook]
+    decimals: 1
+  call_money_wavg_m:
+    name: "Call money rate, weighted average (monthly, %)"
+    category: policy
+    frequency: monthly
+    unit: percent
+    definition: "Monthly weighted average inter-bank call money rate."
+    sources: [bb_interest_rates, bb_mei]
+    transformations: [level, diff_1]
+    modules: [executive, rate_outlook, relationship_lab]
+    decimals: 2
+
+  # ---------- Government securities ----------
+  tbill_14d_cutoff:   {name: "14-day T-bill cut-off yield (%)",  category: treasury, frequency: per_auction, unit: percent, definition: "Cut-off yield at the auction.", sources: [bb_tbill], transformations: [level], modules: [treasury], decimals: 2}
+  tbill_91d_cutoff:   {name: "91-day T-bill cut-off yield (%)",  category: treasury, frequency: per_auction, unit: percent, definition: "Cut-off yield at the auction.", sources: [bb_tbill], transformations: [level], modules: [executive, treasury], decimals: 2}
+  tbill_182d_cutoff:  {name: "182-day T-bill cut-off yield (%)", category: treasury, frequency: per_auction, unit: percent, definition: "Cut-off yield at the auction.", sources: [bb_tbill], transformations: [level], modules: [treasury], decimals: 2}
+  tbill_364d_cutoff:  {name: "364-day T-bill cut-off yield (%)", category: treasury, frequency: per_auction, unit: percent, definition: "Cut-off yield at the auction.", sources: [bb_tbill], transformations: [level], modules: [treasury], decimals: 2}
+  bgtb_2y_cutoff:     {name: "BGTB ~2-year bucket cut-off yield (%)",  category: treasury, frequency: per_auction, unit: percent, definition: "Cut-off yield of bonds whose remaining maturity BB lists as ~2 years (includes re-issues). Same-day auctions in one bucket are averaged, weighted by accepted face value.", sources: [bb_tbill], transformations: [level], modules: [treasury], decimals: 2}
+  bgtb_5y_cutoff:     {name: "BGTB ~5-year bucket cut-off yield (%)",  category: treasury, frequency: per_auction, unit: percent, definition: "As above, ~5-year remaining maturity bucket.", sources: [bb_tbill], transformations: [level], modules: [treasury], decimals: 2}
+  bgtb_10y_cutoff:    {name: "BGTB ~10-year bucket cut-off yield (%)", category: treasury, frequency: per_auction, unit: percent, definition: "As above, ~10-year remaining maturity bucket.", sources: [bb_tbill], transformations: [level], modules: [treasury], decimals: 2}
+  bgtb_15y_cutoff:    {name: "BGTB ~15-year bucket cut-off yield (%)", category: treasury, frequency: per_auction, unit: percent, definition: "As above, ~15-year remaining maturity bucket.", sources: [bb_tbill], transformations: [level], modules: [treasury], decimals: 2}
+  bgtb_20y_cutoff:    {name: "BGTB ~20-year bucket cut-off yield (%)", category: treasury, frequency: per_auction, unit: percent, definition: "As above, ~20-year remaining maturity bucket.", sources: [bb_tbill], transformations: [level], modules: [treasury], decimals: 2}
+  frtb_3y_cutoff:     {name: "3-year floating-rate T-bond cut-off yield (%)", category: treasury, frequency: per_auction, unit: percent, definition: "Floating-rate bond auctions.", sources: [bb_tbill], transformations: [level], modules: [treasury], decimals: 2}
+  tbill_14d_wavg_m:   {name: "14-day T-bill yield, monthly weighted average (%)",  category: treasury, frequency: monthly, unit: percent, definition: "From MEI section 4.1.", sources: [bb_mei], transformations: [level], modules: [treasury], decimals: 2}
+  tbill_91d_wavg_m:   {name: "91-day T-bill yield, monthly weighted average (%)",  category: treasury, frequency: monthly, unit: percent, definition: "From MEI section 4.1.", sources: [bb_mei], transformations: [level, diff_1], modules: [executive, treasury, relationship_lab], decimals: 2}
+  tbill_182d_wavg_m:  {name: "182-day T-bill yield, monthly weighted average (%)", category: treasury, frequency: monthly, unit: percent, definition: "From MEI section 4.1.", sources: [bb_mei], transformations: [level], modules: [treasury], decimals: 2}
+  tbill_364d_wavg_m:  {name: "364-day T-bill yield, monthly weighted average (%)", category: treasury, frequency: monthly, unit: percent, definition: "From MEI section 4.1.", sources: [bb_mei], transformations: [level], modules: [treasury], decimals: 2}
+  bgtb_2y_wavg_m:     {name: "2-year BGTB yield, monthly weighted average (%)",  category: treasury, frequency: monthly, unit: percent, definition: "From MEI section 4.1.", sources: [bb_mei], transformations: [level], modules: [treasury], decimals: 2}
+  bgtb_5y_wavg_m:     {name: "5-year BGTB yield, monthly weighted average (%)",  category: treasury, frequency: monthly, unit: percent, definition: "From MEI section 4.1.", sources: [bb_mei], transformations: [level], modules: [treasury], decimals: 2}
+  bgtb_10y_wavg_m:    {name: "10-year BGTB yield, monthly weighted average (%)", category: treasury, frequency: monthly, unit: percent, definition: "From MEI section 4.1.", sources: [bb_mei], transformations: [level], modules: [treasury], decimals: 2}
+  bgtb_15y_wavg_m:    {name: "15-year BGTB yield, monthly weighted average (%)", category: treasury, frequency: monthly, unit: percent, definition: "From MEI section 4.1.", sources: [bb_mei], transformations: [level], modules: [treasury], decimals: 2}
+  bgtb_20y_wavg_m:    {name: "20-year BGTB yield, monthly weighted average (%)", category: treasury, frequency: monthly, unit: percent, definition: "From MEI section 4.1.", sources: [bb_mei], transformations: [level], modules: [treasury], decimals: 2}
+
+  # ---------- FX and reserves ----------
+  fx_usd_bdt_war:
+    name: "USD/BDT inter-bank weighted average rate"
+    category: fx
+    frequency: daily
+    unit: bdt_per_usd
+    definition: "Inter-bank weighted average rate (WAR) from the BB Exchange Rate of Taka page."
+    sources: [bb_fx]
+    transformations: [level, yoy]
+    modules: [executive, data_centre]
+    decimals: 4
+  fx_usd_bdt_reference:
+    name: "USD/BDT FX market spot reference rate"
+    category: fx
+    frequency: daily
+    unit: bdt_per_usd
+    definition: "BB's FX market spot reference rate shown on its home page."
+    sources: [bb_homepage_rates]
+    transformations: [level]
+    modules: [data_centre]
+    decimals: 4
+  fx_eur_bdt: {name: "EUR/BDT (mid of bid/ask)", category: fx, frequency: daily, unit: bdt_per_unit, definition: "Mid-point of BB's published bid and ask cross rate.", sources: [bb_fx], transformations: [level], modules: [data_centre], decimals: 4}
+  fx_gbp_bdt: {name: "GBP/BDT (mid of bid/ask)", category: fx, frequency: daily, unit: bdt_per_unit, definition: "Mid-point of BB's published bid and ask cross rate.", sources: [bb_fx], transformations: [level], modules: [data_centre], decimals: 4}
+  fx_jpy_bdt: {name: "JPY/BDT (mid of bid/ask)", category: fx, frequency: daily, unit: bdt_per_unit, definition: "Mid-point of BB's published bid and ask cross rate.", sources: [bb_fx], transformations: [level], modules: [data_centre], decimals: 4}
+  fx_cnh_bdt: {name: "CNH/BDT (mid of bid/ask)", category: fx, frequency: daily, unit: bdt_per_unit, definition: "Mid-point of BB's published bid and ask cross rate.", sources: [bb_fx], transformations: [level], modules: [data_centre], decimals: 4}
+  fx_inr_bdt: {name: "INR/BDT (mid of bid/ask)", category: fx, frequency: daily, unit: bdt_per_unit, definition: "Mid-point of BB's published bid and ask cross rate.", sources: [bb_fx], transformations: [level], modules: [data_centre], decimals: 4}
+  reserves_gross:
+    name: "Foreign exchange reserves, gross (USD bn)"
+    category: fx
+    frequency: monthly
+    unit: usd_bn
+    definition: "Gross reserves, end of month (published in USD million)."
+    sources: [bb_reserves]
+    transformations: [level, yoy, mom]
+    modules: [executive, data_centre]
+    decimals: 2
+  reserves_bpm6:
+    name: "Foreign exchange reserves, BPM6 (USD bn)"
+    category: fx
+    frequency: monthly
+    unit: usd_bn
+    definition: "Reserves measured under the IMF BPM6 methodology."
+    sources: [bb_reserves]
+    transformations: [level, yoy, mom]
+    modules: [executive, data_centre]
+    decimals: 2
+
+  # ---------- External ----------
+  remittance_monthly:
+    name: "Workers' remittance inflow (USD mn, month)"
+    category: external
+    frequency: monthly
+    unit: usd_mn
+    definition: "Monthly inward remittance. BB provisional PDF first; MEI used as cross-check."
+    sources: [bb_remittance, bb_mei]
+    transformations: [level, yoy]
+    modules: [executive, data_centre, savings_index]
+    decimals: 1
+
+  # ---------- Money and credit ----------
+  broad_money_yoy:
+    name: "Broad money growth (y-o-y, %)"
+    category: money
+    frequency: monthly
+    unit: percent
+    definition: "Year-on-year growth of M2, from MEI section 1."
+    sources: [bb_mei]
+    transformations: [level]
+    modules: [executive, rate_outlook]
+    decimals: 2
+  private_credit_yoy:
+    name: "Private sector credit growth (y-o-y, %)"
+    category: money
+    frequency: monthly
+    unit: percent
+    definition: "Year-on-year growth of credit to the private sector, from MEI section 1."
+    sources: [bb_mei]
+    transformations: [level, diff_1]
+    modules: [executive, rate_outlook, driver_scorecards]
+    decimals: 2
+  broad_money_level:
+    name: "Broad money (BDT bn)"
+    category: money
+    frequency: monthly
+    unit: bdt_bn
+    definition: "M2 outstanding (published in crore taka)."
+    sources: [bb_mei]
+    transformations: [level, yoy]
+    modules: [data_centre]
+    decimals: 0
+  private_credit_level:
+    name: "Private sector credit (BDT bn)"
+    category: money
+    frequency: monthly
+    unit: bdt_bn
+    definition: "Credit to the private sector outstanding (published in crore taka)."
+    sources: [bb_mei]
+    transformations: [level, yoy]
+    modules: [data_centre]
+    decimals: 0
+
+  # ---------- Bank and NBFI rates ----------
+  deposit_rate_wavg_banks:
+    name: "Scheduled banks' weighted average deposit rate (%)"
+    category: banking
+    frequency: monthly
+    unit: percent
+    definition: "Weighted average interest rate on deposits of scheduled banks."
+    sources: [bb_interest_rates]
+    transformations: [level, diff_1]
+    modules: [executive, competitor, savings_index]
+    decimals: 2
+  lending_rate_wavg_banks:
+    name: "Scheduled banks' weighted average lending rate (%)"
+    category: banking
+    frequency: monthly
+    unit: percent
+    definition: "Weighted average interest rate on advances of scheduled banks."
+    sources: [bb_interest_rates]
+    transformations: [level, diff_1]
+    modules: [executive, driver_scorecards]
+    decimals: 2
+  spread_banks:
+    name: "Scheduled banks' interest rate spread (pp)"
+    category: banking
+    frequency: monthly
+    unit: percent
+    definition: "Lending rate minus deposit rate."
+    sources: [bb_interest_rates]
+    transformations: [level]
+    modules: [data_centre]
+    decimals: 2
+  nbfi_cofi:
+    name: "NBFI Cost of Funds Index (%)"
+    category: banking
+    frequency: monthly
+    unit: percent
+    definition: "Bangladesh Bank's Cost of Funds Index for NBFIs. The page does not state the unit; it describes CoFI as a weighted average rate, so percent is assumed."
+    sources: [bb_cofi_nbfi]
+    transformations: [level, diff_1]
+    modules: [executive, scenario, competitor]
+    decimals: 2
+  nbfi_cofi_adjusted:
+    name: "NBFI adjusted Cost of Funds Index (%)"
+    category: banking
+    frequency: monthly
+    unit: percent
+    definition: "Adjusted CoFI as published by Bangladesh Bank."
+    sources: [bb_cofi_nbfi]
+    transformations: [level]
+    modules: [scenario]
+    decimals: 2

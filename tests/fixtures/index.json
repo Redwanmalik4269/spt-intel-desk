@@ -1,0 +1,22 @@
+{
+ "https://www.bb.org.bd/en/index.php": "home.html",
+ "https://www.bb.org.bd/en/index.php/econdata/exchangerate": "exchangerate.html",
+ "https://www.bb.org.bd/en/index.php/econdata/exchangerate_archive?select_year=2026": "fx_archive_2026.html",
+ "https://www.bb.org.bd/en/index.php/econdata/exchangerate_archive?select_year=2025": "HTTP 404",
+ "https://www.bb.org.bd/econdata/exchange_rate/exchange_rate_01_12_2026.xls": "fx_01_12_2026.xls.html",
+ "https://www.bb.org.bd/econdata/exchange_rate/exchange_rate_02_12_2026.xls": "HTTP 404",
+ "https://www.bb.org.bd/en/index.php/monetaryactivity/call_money_market": "call_money.html",
+ "https://www.bb.org.bd/en/index.php/econdata/intrate": "intrate.html",
+ "https://www.bb.org.bd/en/index.php/monetaryactivity/treasury": "treasury.html",
+ "https://www.bb.org.bd/en/index.php/econdata/intreserve": "intreserve.html",
+ "https://www.bb.org.bd/en/index.php/econdata/costofindex": "costofindex.html",
+ "https://www.bb.org.bd/econdata/provisionalwrem/premittances.pdf": "premittances.pdf",
+ "https://www.bb.org.bd/pub/monthly/selectedecooind/2026_september.pdf": "mei_2026_september.pdf",
+ "https://www.bb.org.bd/pub/monthly/selectedecooind/2026_october.pdf": "mei_2026_october.pdf",
+ "https://www.bb.org.bd/pub/monthly/selectedecooind/2026_november.pdf": "HTTP 404",
+ "https://www.bb.org.bd/pub/monthly/selectedecooind/2026_december.pdf": "HTTP 404",
+ "https://www.bb.org.bd/pub/monthly/econtrds/statisticaltable.xlsx": "met.xlsx",
+ "https://www.bb.org.bd/econdata/time_series_data1972-2024.xlsx": "met.xlsx",
+ "https://bbs.portal.gov.bd/pages/static-pages/6922de7a933eb65569e1ae8f": "bbs_page.html",
+ "https://bbs.portal.gov.bd/sites/default/files/files/nov2026.xlsx": "bbs_nov2026.xlsx"
+}

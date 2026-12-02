@@ -1,0 +1,2 @@
+indicator_id,period_date,value,unit,evidence_url,entered_by,notes
+manual_example_rate,2026-11-30,9.5,percent,https://example.com/page-where-you-saw-it,your-name,copy this file without the leading underscore and delete this row
