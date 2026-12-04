@@ -71,7 +71,7 @@ def run_source(src: dict, http: PoliteClient, now: datetime, force_backfill: boo
         if res.unchanged:
             entry["status"] = "NO_CHANGE"
             st.update(last_status="NO_CHANGE", last_success_at=st["last_attempt_at"], last_error="",
-                      consecutive_failures=0)
+                      consecutive_failures=0, needs_review=False, last_warnings=[])
             entry["duration_s"] = round(time.time() - t0, 1)
             entry["consecutive_failures"] = 0
             state.save(sid, st)

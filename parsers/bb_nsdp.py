@@ -61,8 +61,9 @@ def period_end(tp: str, code: str, fiscal_annual: bool = False) -> date | None:
 
 
 def short_name(full: str) -> str:
+    """IMF names run 'Domain, Topic, ..., Unit'; drop only the broad domain when the name is long."""
     parts = [p.strip() for p in full.split(",") if p.strip()]
-    return ", ".join(parts[-3:]) if len(parts) > 3 else full
+    return ", ".join(parts[1:]) if len(parts) > 4 else ", ".join(parts)
 
 
 def parse_sdmx(content: bytes, dataset: str, fiscal_annual: bool = False) -> tuple[list[dict], dict]:
