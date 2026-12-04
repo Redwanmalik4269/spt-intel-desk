@@ -23,7 +23,7 @@ setup is to run the *Live parser test* workflow (step 5 below).
 |---|---|---|
 | Public or private repo | **Public** | Actions minutes on standard GitHub-hosted runners are free for public repos; private repos on GitHub Free get 2,000 min/month. Only public data is stored. The dashboard itself is still behind a login. |
 | Host | **Cloudflare Pages**, connected to the repo | Free, redeploys on every push, and pairs with Cloudflare Access. (Cloudflare now steers new projects to Workers static assets; Pages still works and is simpler here. Your earlier prototype already runs on pages.dev.) |
-| Access control | **Cloudflare Access** (Zero Trust free plan), email one-time PIN, allow-list of emails | Free for up to 50 users. Nobody needs a password; they get a code by email. |
+| Access control | **Team password** via a Cloudflare Pages Function | Free with no card. (Cloudflare Access with per-person email codes is free too, but needs a card on file; see step 7.) |
 | Schedule | 13:17 and 18:47 Dhaka, Sunday–Thursday; Saturday 10:23 weekly checks | After BB posts daily FX/call money, and after end-of-day pages. |
 | Selected institution | IDLC Finance PLC (public name only; used from Phase 3) | Change in `config/settings.yaml`. |
 
@@ -92,27 +92,30 @@ takes 15–40 minutes. Later runs take 1–3 minutes.
   values per parser. Check a few sample values against the source pages by eye.
 * Send me (or fix with `docs/FIX_A_PARSER.md`) anything that failed.
 
-### 6. Publish with Cloudflare Pages
+### 6. Publish with Cloudflare Pages (done: spt-intel-desk.pages.dev)
 1. Sign up at dash.cloudflare.com (free).
 2. **Workers & Pages → Create → Pages → Connect to Git** → authorise GitHub → pick `spt-intel-desk`.
 3. Build settings: Framework preset **None**, Build command **(leave empty)**, Build output directory
    **`site`**. **Save and Deploy**.
 4. You get `https://spt-intel-desk.pages.dev` (or similar). Every data commit redeploys it.
 
-### 7. Lock it to your team's emails (Cloudflare Access)
-1. Cloudflare dashboard → **Zero Trust** (pick the **Free** plan; a card may be requested for
-   verification but the free plan is $0 for up to 50 users).
-2. **Settings → Authentication → Login methods → Add new → One-time PIN** (this is the step most
-   people miss; without it no codes are emailed).
-3. **Access → Applications → Add an application → Self-hosted**.
-   * Application domain: `spt-intel-desk.pages.dev` — add a second domain `*.spt-intel-desk.pages.dev`
-     so preview links are covered too.
-   * Session duration: e.g. 24 hours.
-4. Add a policy: Action **Allow**, Include **Emails** → list each colleague's email
-   (or **Emails ending in** `@yourcompany.com`). Save.
-5. Open the site in a private window: you should see the Cloudflare sign-in page, enter an
-   allowed email, receive a code, get in. Try a non-listed email: no code arrives and access is denied.
-6. If your Pages project settings offer an **Access policy** switch for preview deployments, turn it on as well (the `*.` domain in step 3 already covers previews).
+### 7. Lock it with the team password (done)
+The site is protected by `functions/_middleware.js`, a Cloudflare Pages Function that asks for a
+password before showing any page (browser sign-in box; any user name, the team password).
+* **Set or change the password:** Cloudflare dashboard → Workers & Pages → spt-intel-desk → Settings →
+  Variables and secrets → `SITE_PASSWORD` (type Secret). Then redeploy (Deployments → ⋯ → Retry
+  deployment, or wait for the next data commit).
+* **Fails closed:** with no `SITE_PASSWORD`, nobody gets in. The Functions "Fail open/closed" setting
+  is set to **Fail closed**, so if the free daily allowance (100,000 requests) were ever used up the
+  site shows an error rather than opening up.
+* **Preview deployments are switched off** (Settings → Branch control), so no unprotected copies exist.
+* To invite someone, send them the link and the password. To remove someone, change the password.
+* Upgrade path: Cloudflare Access (email one-time codes, per-person allow-list) is free for 50 users
+  but needs a card on file to activate. If you add one later, create a self-hosted Access application
+  for `spt-intel-desk.pages.dev` and `*.spt-intel-desk.pages.dev`, then you can delete the middleware.
+
+The GitHub repository itself is public, so the underlying public data is visible there; the
+password protects the dashboard.
 
 Free-plan limits that matter (checked Dec 2026): 50 users for Access; GitHub Actions unlimited
 minutes on public repos with standard runners (2,000/month if you switch to private).
