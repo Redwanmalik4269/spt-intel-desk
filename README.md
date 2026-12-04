@@ -75,7 +75,7 @@ of the month; fiscal years run July–June.
 Repo **Settings → Actions → General → Workflow permissions** → **Read and write permissions** → Save.
 Then open the **Actions** tab and click **I understand my workflows, enable them** if asked.
 
-### 3. Set your contact email
+### 3. Contact email (already set to filmfreakred@gmail.com)
 Edit `config/settings.yaml` (pencil icon) → replace `CHANGE-ME@example.com` in `user_agent` with an
 email you are happy for site owners to see. Commit. (Polite bots identify themselves.)
 
