@@ -1,0 +1,59 @@
+# Maintenance tool: download pages/files exactly as GitHub's servers see them and save them,
+# plus the extracted text of any PDF, to the `debug-raw` branch. Used when fixing a parser.
+name: Fetch raw files for debugging
+
+on:
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: "Space-separated URLs to download"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Download
+        env:
+          IN_URLS: ${{ inputs.urls }}
+        run: |
+          mkdir -p /tmp/raw
+          python - <<'EOF'
+          import os, re, time, pdfplumber, io
+          from pipeline.http import PoliteClient
+          c = PoliteClient()
+          for u in os.environ["IN_URLS"].split():
+              name = re.sub(r"[^A-Za-z0-9._-]+", "_", u.split("://", 1)[-1])[-120:]
+              try:
+                  r = c.get(u)
+                  open(f"/tmp/raw/{name}", "wb").write(r.content)
+                  if r.content[:5] == b"%PDF-":
+                      with pdfplumber.open(io.BytesIO(r.content)) as pdf:
+                          txt = "\n\n=== PAGE ===\n".join((p.extract_text() or "") for p in pdf.pages)
+                      open(f"/tmp/raw/{name}.txt", "w").write(txt)
+                  print("ok", u, len(r.content))
+              except Exception as e:
+                  open(f"/tmp/raw/{name}.error.txt", "w").write(str(e))
+                  print("fail", u, e)
+          EOF
+      - name: Save to debug-raw branch
+        run: |
+          git config user.name "spt-data-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin debug-raw || true
+          git switch --orphan debug-raw-tmp
+          git rm -rf --quiet . || true
+          cp /tmp/raw/* .
+          git add -A
+          git commit -m "debug: raw files $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -f origin HEAD:debug-raw
