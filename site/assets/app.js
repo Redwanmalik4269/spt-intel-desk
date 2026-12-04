@@ -176,3 +176,75 @@
     })
     .catch(renderEmpty);
 })();
+
+/* ---------- Data library ---------- */
+(function () {
+  "use strict";
+  const $ = (s) => document.querySelector(s);
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const fmt = (v) => { const a = Math.abs(v); const d = a >= 1000 ? 0 : a >= 100 ? 1 : 2; return Number(v).toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d }); };
+  const per = (iso, f) => { if (!iso) return "-"; const [y, m, d] = iso.split("-").map(Number);
+    if (f === "monthly" || f === "fytd") return new Date(Date.UTC(y, m - 1, 1)).toLocaleDateString("en-GB", { month: "short", year: "numeric", timeZone: "UTC" }) + (f === "fytd" ? " (FY to date)" : "");
+    if (f === "quarterly") return `${y} Q${Math.ceil(m / 3)}`;
+    if (f === "fiscal_year") return `FY${String(y - 1).slice(2)}-${String(y).slice(2)}`;
+    if (f === "annual") return String(y);
+    return new Date(Date.UTC(y, m - 1, d)).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" }); };
+  const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return u; } };
+  let LIB = [], shown = 100;
+
+  function filtered() {
+    const words = ($("#lib-q").value || "").toLowerCase().split(/\s+/).filter(Boolean);
+    const ds = $("#lib-ds").value;
+    return LIB.filter((s) => (!ds || s.source_id === ds) && words.every((w) => s._hay.includes(w)));
+  }
+  function render() {
+    const rows = filtered();
+    $("#lib-count").textContent = `${rows.length.toLocaleString()} of ${LIB.length.toLocaleString()} series` + (rows.length > shown ? ` (showing the first ${shown})` : "");
+    $("#libtable tbody").innerHTML = rows.slice(0, shown).map((s) => `<tr class="lib-row" tabindex="0" data-id="${esc(s.indicator_id)}" aria-expanded="false">
+      <td>${esc(s.name)}<span class="sub">${esc(s.dataset || s.source_id)}</span></td>
+      <td class="num val">${fmt(s.value)} <span class="unit">${esc(s.unit)}</span></td>
+      <td>${per(s.period_date, s.frequency)}</td>
+      <td>${s.n_points} pts from ${per(s.first_period, s.frequency)}</td>
+      <td><a href="${esc(s.source_url)}" target="_blank" rel="noopener">${esc(host(s.source_url))}</a></td></tr>`).join("")
+      + (rows.length > shown ? `<tr><td colspan="5" class="lib-more"><button type="button" id="lib-more">Show 100 more</button></td></tr>` : "");
+    const more = $("#lib-more"); if (more) more.addEventListener("click", () => { shown += 100; render(); });
+    document.querySelectorAll("#libtable tr.lib-row").forEach((tr) => {
+      const go = () => toggle(tr);
+      tr.addEventListener("click", (e) => { if (e.target.tagName !== "A") go(); });
+      tr.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } });
+    });
+  }
+  async function toggle(tr) {
+    const next = tr.nextElementSibling;
+    if (next && next.classList.contains("lib-detail")) { next.remove(); tr.setAttribute("aria-expanded", "false"); return; }
+    tr.setAttribute("aria-expanded", "true");
+    const id = tr.dataset.id;
+    const det = document.createElement("tr"); det.className = "lib-detail";
+    det.innerHTML = `<td colspan="5">Loading…</td>`; tr.after(det);
+    try {
+      const s = await fetch(`data/series/${id}.json`, { cache: "no-store" }).then((r) => r.json());
+      const pts = s.points;
+      const last = pts.slice(-12).reverse();
+      const vals = pts.slice(-60).map((p) => p[1]);
+      const mn = Math.min(...vals), mx = Math.max(...vals), w = 300, h = 90;
+      const path = vals.map((v, i) => `${i ? "L" : "M"}${(i / Math.max(vals.length - 1, 1) * w).toFixed(1)},${(h - 6 - (mx === mn ? 0.5 : (v - mn) / (mx - mn)) * (h - 12)).toFixed(1)}`).join("");
+      const csv = "period,value,status,source\n" + pts.map((p) => p.join(",")).join("\n");
+      const href = URL.createObjectURL(new Blob([csv], { type: "text/csv" }));
+      det.innerHTML = `<td colspan="5"><div class="lib-detail-inner">
+        <table><thead><tr><th>Period</th><th class="num">Value (${esc(s.unit)})</th><th>Status</th></tr></thead>
+        <tbody>${last.map((p) => `<tr><td>${per(p[0], s.frequency)}</td><td class="num">${fmt(p[1])}</td><td>${esc(p[2])}</td></tr>`).join("")}</tbody></table>
+        <div><svg viewBox="0 0 ${w} ${h}" role="img" aria-label="Last ${vals.length} values, from ${fmt(vals[0])} to ${fmt(vals[vals.length - 1])}"><path d="${path}" fill="none" stroke="var(--brand)" stroke-width="2"/></svg>
+        <p class="hint">Last ${vals.length} values. Low ${fmt(mn)}, high ${fmt(mx)}.</p>
+        <p><a href="${href}" download="${esc(id)}.csv">Download full history (CSV, ${pts.length} rows)</a></p></div></div></td>`;
+    } catch (e) { det.innerHTML = `<td colspan="5">Could not load this series (${esc(e.message)}).</td>`; }
+  }
+  fetch("data/library.json", { cache: "no-store" }).then((r) => r.json()).then((lib) => {
+    LIB = lib.series.map((s) => ({ ...s, _hay: `${s.name} ${s.indicator_id} ${s.dataset || ""} ${s.source_id}`.toLowerCase() }));
+    const sel = $("#lib-ds");
+    sel.innerHTML += lib.datasets.sort((a, b) => (a.dataset || "").localeCompare(b.dataset || ""))
+      .map((d) => `<option value="${esc(d.source_id)}">${esc(d.dataset || d.source_id)} (${d.series})</option>`).join("");
+    let t; $("#lib-q").addEventListener("input", () => { clearTimeout(t); t = setTimeout(() => { shown = 100; render(); }, 150); });
+    sel.addEventListener("change", () => { shown = 100; render(); });
+    render();
+  }).catch(() => { $("#lib-count").textContent = "The data library fills in after the next collection run."; });
+})();

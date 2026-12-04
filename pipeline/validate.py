@@ -95,7 +95,7 @@ def build_rows(raw_obs: list[dict], source: dict, retrieved_at: datetime,
                 status = "FLAGGED"
                 notes.append(str(o["flag"]))
             # plausibility bounds
-            b = dict(unit_bounds.get(unit, {}))
+            b = dict(unit_bounds.get(unit, {})) if meta else {}      # raw/library series: no generic bounds
             b.update({k: v for k, v in ind_rules.get(ind_id, {}).items() if k in ("min", "max")})
             if ("min" in b and value < b["min"]) or ("max" in b and value > b["max"]):
                 status = "FLAGGED"

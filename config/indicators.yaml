@@ -316,7 +316,7 @@ indicators:
     frequency: monthly
     unit: usd_mn
     definition: "Monthly inward remittance. BB provisional PDF first; MEI used as cross-check."
-    sources: [bb_remittance, bb_mei]
+    sources: [bb_remittance, bb_remit_html, bb_mei]
     transformations: [level, yoy]
     modules: [executive, data_centre, savings_index]
     decimals: 1
@@ -370,7 +370,7 @@ indicators:
     frequency: monthly
     unit: percent
     definition: "Weighted average interest rate on deposits of scheduled banks."
-    sources: [bb_interest_rates]
+    sources: [bb_interest_rates, bb_inst_rates_bank]
     transformations: [level, diff_1]
     modules: [executive, competitor, savings_index]
     decimals: 2
@@ -380,7 +380,7 @@ indicators:
     frequency: monthly
     unit: percent
     definition: "Weighted average interest rate on advances of scheduled banks."
-    sources: [bb_interest_rates]
+    sources: [bb_interest_rates, bb_inst_rates_bank]
     transformations: [level, diff_1]
     modules: [executive, driver_scorecards]
     decimals: 2
@@ -390,9 +390,39 @@ indicators:
     frequency: monthly
     unit: percent
     definition: "Lending rate minus deposit rate."
-    sources: [bb_interest_rates]
+    sources: [bb_interest_rates, bb_inst_rates_bank]
     transformations: [level]
     modules: [data_centre]
+    decimals: 2
+  nbfi_deposit_rate_wavg:
+    name: "NBFIs' weighted average deposit rate (%)"
+    category: banking
+    frequency: monthly
+    unit: percent
+    definition: "Industry ('ALL NBFIs') row of Bangladesh Bank's NBFI-wise rate table."
+    sources: [bb_inst_rates_nbfi]
+    transformations: [level, diff_1]
+    modules: [executive, competitor, scenario]
+    decimals: 2
+  nbfi_lending_rate_wavg:
+    name: "NBFIs' weighted average lending rate (%)"
+    category: banking
+    frequency: monthly
+    unit: percent
+    definition: "Industry ('ALL NBFIs') row of Bangladesh Bank's NBFI-wise rate table."
+    sources: [bb_inst_rates_nbfi]
+    transformations: [level, diff_1]
+    modules: [executive, competitor, scenario]
+    decimals: 2
+  nbfi_spread:
+    name: "NBFIs' interest rate spread (pp)"
+    category: banking
+    frequency: monthly
+    unit: percent
+    definition: "Lending minus deposit rate, industry row of the NBFI-wise table."
+    sources: [bb_inst_rates_nbfi]
+    transformations: [level]
+    modules: [competitor]
     decimals: 2
   nbfi_cofi:
     name: "NBFI Cost of Funds Index (%)"

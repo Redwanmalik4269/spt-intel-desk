@@ -26,6 +26,15 @@ def sandbox(tmp_path, monkeypatch):
     (root / "config/settings.yaml").write_text(yaml.safe_dump(s))
     fx = tmp_path / "fixtures"
     shutil.copytree(REPO / "tests/fixtures", fx)
+    # Offline: switch off sources that have no fixture (e.g. the large NSDP files).
+    import json
+    index = json.loads((fx / "index.json").read_text())
+    srcs = yaml.safe_load((root / "config/sources.yaml").read_text())
+    for src in srcs["sources"]:
+        u = str(src.get("url", ""))
+        if src.get("enabled") and u.startswith("http") and "{" not in u and u not in index:
+            src["enabled"] = False
+    (root / "config/sources.yaml").write_text(yaml.safe_dump(srcs, sort_keys=False))
     monkeypatch.setenv("SPT_ROOT", str(root))
     monkeypatch.setenv("SPT_FIXTURES", str(fx / "index.json"))
     monkeypatch.setenv("SPT_NOW", "2026-12-03T07:15:00")

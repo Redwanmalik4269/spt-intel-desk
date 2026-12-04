@@ -394,3 +394,945 @@ sources:
     feasibility_reason: For figures with no machine-readable public source (e.g. app-only digital deposit rates). Marked MANUAL on the site.
     live_check: "n/a"
     enabled: true
+
+  # ------------------------------------------------------------------------------------------
+  # Bangladesh Bank NSDP (IMF e-GDDS) SDMX files - added 2026-12-04, checked from a GitHub runner.
+  # One source per file; all use parsers/bb_nsdp.py. Three very detailed files are registered but
+  # switched off to keep the database small; set enabled: true to collect them.
+  # ------------------------------------------------------------------------------------------
+  - source_id: bb_nsdp_nag
+    publisher: Bangladesh Bank (NSDP, IMF e-GDDS)
+    dataset: "National accounts (GDP, GVA by sector)"
+    indicators: []
+    url: https://www.bb.org.bd/econdata/nsdp/xml/bgd/nag_bgd.xml
+    dataset_file: nag_bgd
+    format: sdmx
+    extraction_method: SDMX 2.1 XML (StructureSpecificData); names from IMF code lists
+    frequency: quarterly
+    expected_release_lag: 45
+    annual_is_fiscal: true
+    parser: bb_nsdp
+    schedule: daily
+    runner: github
+    max_age_days: 240
+    feasibility: Fully automatable
+    feasibility_reason: Machine-readable SDMX published for the IMF; stable codes; full history in each file.
+    live_check: "2026-12-04 GitHub runner: HTTP 200, parsed."
+    enabled: true
+
+  - source_id: bb_nsdp_cpi
+    publisher: Bangladesh Bank (NSDP, IMF e-GDDS)
+    dataset: "Consumer price index by COICOP group"
+    indicators: []
+    url: https://www.bb.org.bd/econdata/nsdp/xml/bgd/cpi_bgd.xml
+    dataset_file: cpi_bgd
+    format: sdmx
+    extraction_method: SDMX 2.1 XML (StructureSpecificData); names from IMF code lists
+    frequency: monthly
+    expected_release_lag: 45
+    parser: bb_nsdp
+    schedule: daily
+    runner: github
+    max_age_days: 120
+    feasibility: Fully automatable
+    feasibility_reason: Machine-readable SDMX published for the IMF; stable codes; full history in each file.
+    live_check: "2026-12-04 GitHub runner: HTTP 200, parsed."
+    enabled: true
+
+  - source_id: bb_nsdp_cgo
+    publisher: Bangladesh Bank (NSDP, IMF e-GDDS)
+    dataset: "Central government operations (revenue, expenditure, financing)"
+    indicators: []
+    url: https://www.bb.org.bd/econdata/nsdp/xml/bgd/cgo_bgd.xml
+    dataset_file: cgo_bgd
+    format: sdmx
+    extraction_method: SDMX 2.1 XML (StructureSpecificData); names from IMF code lists
+    frequency: monthly
+    expected_release_lag: 45
+    annual_is_fiscal: true
+    parser: bb_nsdp
+    schedule: daily
+    runner: github
+    max_age_days: 120
+    feasibility: Fully automatable
+    feasibility_reason: Machine-readable SDMX published for the IMF; stable codes; full history in each file.
+    live_check: "2026-12-04 GitHub runner: HTTP 200, parsed."
+    enabled: true
+
+  - source_id: bb_nsdp_cgd
+    publisher: Bangladesh Bank (NSDP, IMF e-GDDS)
+    dataset: "Central government gross debt"
+    indicators: []
+    url: https://www.bb.org.bd/econdata/nsdp/xml/bgd/cgd_bgd.xml
+    dataset_file: cgd_bgd
+    format: sdmx
+    extraction_method: SDMX 2.1 XML (StructureSpecificData); names from IMF code lists
+    frequency: quarterly
+    expected_release_lag: 45
+    parser: bb_nsdp
+    schedule: daily
+    runner: github
+    max_age_days: 240
+    feasibility: Fully automatable
+    feasibility_reason: Machine-readable SDMX published for the IMF; stable codes; full history in each file.
+    live_check: "2026-12-04 GitHub runner: HTTP 200, parsed."
+    enabled: true
+
+  - source_id: bb_nsdp_dcs
+    publisher: Bangladesh Bank (NSDP, IMF e-GDDS)
+    dataset: "Depository corporations survey (broad money, domestic credit)"
+    indicators: []
+    url: https://www.bb.org.bd/econdata/nsdp/xml/bgd/dcs_bgd.xml
+    dataset_file: dcs_bgd
+    format: sdmx
+    extraction_method: SDMX 2.1 XML (StructureSpecificData); names from IMF code lists
+    frequency: monthly
+    expected_release_lag: 45
+    parser: bb_nsdp
+    schedule: daily
+    runner: github
+    max_age_days: 120
+    feasibility: Fully automatable
+    feasibility_reason: Machine-readable SDMX published for the IMF; stable codes; full history in each file.
+    live_check: "2026-12-04 GitHub runner: HTTP 200, parsed."
+    enabled: true
+
+  - source_id: bb_nsdp_cbs
+    publisher: Bangladesh Bank (NSDP, IMF e-GDDS)
+    dataset: "Central bank survey (reserve money)"
+    indicators: []
+    url: https://www.bb.org.bd/econdata/nsdp/xml/bgd/cbs_bgd.xml
+    dataset_file: cbs_bgd
+    format: sdmx
+    extraction_method: SDMX 2.1 XML (StructureSpecificData); names from IMF code lists
+    frequency: monthly
+    expected_release_lag: 45
+    parser: bb_nsdp
+    schedule: daily
+    runner: github
+    max_age_days: 120
+    feasibility: Fully automatable
+    feasibility_reason: Machine-readable SDMX published for the IMF; stable codes; full history in each file.
+    live_check: "2026-12-04 GitHub runner: HTTP 200, parsed."
+    enabled: true
+
+  - source_id: bb_nsdp_inr
+    publisher: Bangladesh Bank (NSDP, IMF e-GDDS)
+    dataset: "Interest rates (policy, money market, T-bills, deposit and lending)"
+    indicators: []
+    url: https://www.bb.org.bd/econdata/nsdp/xml/bgd/inr_bgd.xml
+    dataset_file: inr_bgd
+    format: sdmx
+    extraction_method: SDMX 2.1 XML (StructureSpecificData); names from IMF code lists
+    frequency: monthly
+    expected_release_lag: 45
+    parser: bb_nsdp
+    schedule: daily
+    runner: github
+    max_age_days: 120
+    feasibility: Fully automatable
+    feasibility_reason: Machine-readable SDMX published for the IMF; stable codes; full history in each file.
+    live_check: "2026-12-04 GitHub runner: HTTP 200, parsed."
+    enabled: true
+
+  - source_id: bb_nsdp_spi
+    publisher: Bangladesh Bank (NSDP, IMF e-GDDS)
+    dataset: "Share price index (DSEX)"
+    indicators: []
+    url: https://www.bb.org.bd/econdata/nsdp/xml/bgd/spi_bgd.xml
+    dataset_file: spi_bgd
+    format: sdmx
+    extraction_method: SDMX 2.1 XML (StructureSpecificData); names from IMF code lists
+    frequency: monthly
+    expected_release_lag: 45
+    parser: bb_nsdp
+    schedule: daily
+    runner: github
+    max_age_days: 120
+    feasibility: Fully automatable
+    feasibility_reason: Machine-readable SDMX published for the IMF; stable codes; full history in each file.
+    live_check: "2026-12-04 GitHub runner: HTTP 200, parsed."
+    enabled: true
+
+  - source_id: bb_nsdp_bop6
+    publisher: Bangladesh Bank (NSDP, IMF e-GDDS)
+    dataset: "Balance of payments (BPM6), detailed"
+    indicators: []
+    url: https://www.bb.org.bd/econdata/nsdp/xml/bgd/bop6_bgd.xml
+    dataset_file: bop6_bgd
+    format: sdmx
+    extraction_method: SDMX 2.1 XML (StructureSpecificData); names from IMF code lists
+    frequency: quarterly
+    expected_release_lag: 45
+    parser: bb_nsdp
+    schedule: daily
+    runner: github
+    max_age_days: 240
+    feasibility: Fully automatable
+    feasibility_reason: Machine-readable SDMX published for the IMF; stable codes; full history in each file.
+    live_check: "2026-12-04 GitHub runner: HTTP 200, parsed."
+    enabled: true
+
+  - source_id: bb_nsdp_exd
+    publisher: Bangladesh Bank (NSDP, IMF e-GDDS)
+    dataset: "External debt"
+    indicators: []
+    url: https://www.bb.org.bd/econdata/nsdp/xml/bgd/exd_bgd.xml
+    dataset_file: exd_bgd
+    format: sdmx
+    extraction_method: SDMX 2.1 XML (StructureSpecificData); names from IMF code lists
+    frequency: quarterly
+    expected_release_lag: 45
+    parser: bb_nsdp
+    schedule: daily
+    runner: github
+    max_age_days: 240
+    feasibility: Fully automatable
+    feasibility_reason: Machine-readable SDMX published for the IMF; stable codes; full history in each file.
+    live_check: "2026-12-04 GitHub runner: HTTP 200, parsed."
+    enabled: true
+
+  - source_id: bb_nsdp_ora
+    publisher: Bangladesh Bank (NSDP, IMF e-GDDS)
+    dataset: "Official reserve assets"
+    indicators: []
+    url: https://www.bb.org.bd/econdata/nsdp/xml/bgd/ora_bgd.xml
+    dataset_file: ora_bgd
+    format: sdmx
+    extraction_method: SDMX 2.1 XML (StructureSpecificData); names from IMF code lists
+    frequency: monthly
+    expected_release_lag: 45
+    parser: bb_nsdp
+    schedule: daily
+    runner: github
+    max_age_days: 120
+    feasibility: Fully automatable
+    feasibility_reason: Machine-readable SDMX published for the IMF; stable codes; full history in each file.
+    live_check: "2026-12-04 GitHub runner: HTTP 200, parsed."
+    enabled: true
+
+  - source_id: bb_nsdp_mt
+    publisher: Bangladesh Bank (NSDP, IMF e-GDDS)
+    dataset: "Merchandise trade by product"
+    indicators: []
+    url: https://www.bb.org.bd/econdata/nsdp/xml/bgd/mt_bgd.xml
+    dataset_file: mt_bgd
+    format: sdmx
+    extraction_method: SDMX 2.1 XML (StructureSpecificData); names from IMF code lists
+    frequency: monthly
+    expected_release_lag: 45
+    parser: bb_nsdp
+    schedule: daily
+    runner: github
+    max_age_days: 120
+    feasibility: Fully automatable
+    feasibility_reason: Machine-readable SDMX published for the IMF; stable codes; full history in each file.
+    live_check: "2026-12-04 GitHub runner: HTTP 200, parsed."
+    enabled: true
+
+  - source_id: bb_nsdp_iip6
+    publisher: Bangladesh Bank (NSDP, IMF e-GDDS)
+    dataset: "International investment position"
+    indicators: []
+    url: https://www.bb.org.bd/econdata/nsdp/xml/bgd/iip6_bgd.xml
+    dataset_file: iip6_bgd
+    format: sdmx
+    extraction_method: SDMX 2.1 XML (StructureSpecificData); names from IMF code lists
+    frequency: quarterly
+    expected_release_lag: 45
+    parser: bb_nsdp
+    schedule: daily
+    runner: github
+    max_age_days: 240
+    feasibility: Fully automatable
+    feasibility_reason: Machine-readable SDMX published for the IMF; stable codes; full history in each file.
+    live_check: "2026-12-04 GitHub runner: HTTP 200, parsed."
+    enabled: true
+
+  - source_id: bb_nsdp_exr
+    publisher: Bangladesh Bank (NSDP, IMF e-GDDS)
+    dataset: "Exchange rates (end-period and average)"
+    indicators: []
+    url: https://www.bb.org.bd/econdata/nsdp/xml/bgd/exr_bgd.xml
+    dataset_file: exr_bgd
+    format: sdmx
+    extraction_method: SDMX 2.1 XML (StructureSpecificData); names from IMF code lists
+    frequency: monthly
+    expected_release_lag: 45
+    parser: bb_nsdp
+    schedule: daily
+    runner: github
+    max_age_days: 120
+    feasibility: Fully automatable
+    feasibility_reason: Machine-readable SDMX published for the IMF; stable codes; full history in each file.
+    live_check: "2026-12-04 GitHub runner: HTTP 200, parsed."
+    enabled: true
+
+  - source_id: bb_nsdp_pi
+    publisher: Bangladesh Bank (NSDP, IMF e-GDDS)
+    dataset: "Industrial production index"
+    indicators: []
+    url: https://www.bb.org.bd/econdata/nsdp/xml/bgd/pi_bgd.xml
+    dataset_file: pi_bgd
+    format: sdmx
+    extraction_method: SDMX 2.1 XML (StructureSpecificData); names from IMF code lists
+    frequency: monthly
+    expected_release_lag: 45
+    parser: bb_nsdp
+    schedule: daily
+    runner: github
+    max_age_days: 120
+    feasibility: Fully automatable
+    feasibility_reason: Machine-readable SDMX published for the IMF; stable codes; full history in each file.
+    live_check: "2026-12-04 GitHub runner: HTTP 200, parsed."
+    enabled: true
+
+  - source_id: bb_nsdp_lmi
+    publisher: Bangladesh Bank (NSDP, IMF e-GDDS)
+    dataset: "Labour market (labour force, employment, unemployment)"
+    indicators: []
+    url: https://www.bb.org.bd/econdata/nsdp/xml/bgd/lmi_bgd.xml
+    dataset_file: lmi_bgd
+    format: sdmx
+    extraction_method: SDMX 2.1 XML (StructureSpecificData); names from IMF code lists
+    frequency: quarterly
+    expected_release_lag: 45
+    parser: bb_nsdp
+    schedule: daily
+    runner: github
+    max_age_days: 900   # published rarely
+    feasibility: Fully automatable
+    feasibility_reason: Machine-readable SDMX published for the IMF; stable codes; full history in each file.
+    live_check: "2026-12-04 GitHub runner: HTTP 200, parsed."
+    enabled: true
+
+  - source_id: bb_nsdp_ppi
+    publisher: Bangladesh Bank (NSDP, IMF e-GDDS)
+    dataset: "Producer price index (manufacturing)"
+    indicators: []
+    url: https://www.bb.org.bd/econdata/nsdp/xml/bgd/ppi_bgd.xml
+    dataset_file: ppi_bgd
+    format: sdmx
+    extraction_method: SDMX 2.1 XML (StructureSpecificData); names from IMF code lists
+    frequency: monthly
+    expected_release_lag: 45
+    parser: bb_nsdp
+    schedule: daily
+    runner: github
+    max_age_days: 120
+    feasibility: Fully automatable
+    feasibility_reason: Machine-readable SDMX published for the IMF; stable codes; full history in each file.
+    live_check: "2026-12-04 GitHub runner: HTTP 200, parsed."
+    enabled: true
+
+  - source_id: bb_nsdp_fsd
+    publisher: Bangladesh Bank (NSDP, IMF e-GDDS)
+    dataset: "Financial soundness indicators"
+    indicators: []
+    url: https://www.bb.org.bd/econdata/nsdp/xml/bgd/fsd_bgd.xml
+    dataset_file: fsd_bgd
+    format: sdmx
+    extraction_method: SDMX 2.1 XML (StructureSpecificData); names from IMF code lists
+    frequency: quarterly
+    expected_release_lag: 45
+    parser: bb_nsdp
+    schedule: daily
+    runner: github
+    max_age_days: 240
+    feasibility: Fully automatable
+    feasibility_reason: Machine-readable SDMX published for the IMF; stable codes; full history in each file.
+    live_check: "2026-12-04 GitHub runner: HTTP 200, parsed."
+    enabled: true
+
+  - source_id: bb_nsdp_fs2
+    publisher: Bangladesh Bank (NSDP, IMF e-GDDS)
+    dataset: "Financial soundness indicators, additional"
+    indicators: []
+    url: https://www.bb.org.bd/econdata/nsdp/xml/bgd/fs2_bgd.xml
+    dataset_file: fs2_bgd
+    format: sdmx
+    extraction_method: SDMX 2.1 XML (StructureSpecificData); names from IMF code lists
+    frequency: quarterly
+    expected_release_lag: 45
+    parser: bb_nsdp
+    schedule: daily
+    runner: github
+    max_age_days: 240
+    feasibility: Fully automatable
+    feasibility_reason: Machine-readable SDMX published for the IMF; stable codes; full history in each file.
+    live_check: "2026-12-04 GitHub runner: HTTP 200, parsed."
+    enabled: true
+
+  - source_id: bb_nsdp_woe
+    publisher: Bangladesh Bank (NSDP, IMF e-GDDS)
+    dataset: "Wage rate index by sector"
+    indicators: []
+    url: https://www.bb.org.bd/econdata/nsdp/xml/bgd/woe_bgd.xml
+    dataset_file: woe_bgd
+    format: sdmx
+    extraction_method: SDMX 2.1 XML (StructureSpecificData); names from IMF code lists
+    frequency: monthly
+    expected_release_lag: 45
+    annual_is_fiscal: true
+    parser: bb_nsdp
+    schedule: daily
+    runner: github
+    max_age_days: 120
+    feasibility: Fully automatable
+    feasibility_reason: Machine-readable SDMX published for the IMF; stable codes; full history in each file.
+    live_check: "2026-12-04 GitHub runner: HTTP 200, parsed."
+    enabled: true
+
+  - source_id: bb_nsdp_pop
+    publisher: Bangladesh Bank (NSDP, IMF e-GDDS)
+    dataset: "Population"
+    indicators: []
+    url: https://www.bb.org.bd/econdata/nsdp/xml/bgd/pop_bgd.xml
+    dataset_file: pop_bgd
+    format: sdmx
+    extraction_method: SDMX 2.1 XML (StructureSpecificData); names from IMF code lists
+    frequency: annual
+    expected_release_lag: 45
+    parser: bb_nsdp
+    schedule: daily
+    runner: github
+    max_age_days: 2500   # published rarely
+    feasibility: Fully automatable
+    feasibility_reason: Machine-readable SDMX published for the IMF; stable codes; full history in each file.
+    live_check: "2026-12-04 GitHub runner: HTTP 200, parsed."
+    enabled: true
+
+  - source_id: bb_nsdp_sei
+    publisher: Bangladesh Bank (NSDP, IMF e-GDDS)
+    dataset: "Socio-demographic indicators"
+    indicators: []
+    url: https://www.bb.org.bd/econdata/nsdp/xml/bgd/sei_bgd.xml
+    dataset_file: sei_bgd
+    format: sdmx
+    extraction_method: SDMX 2.1 XML (StructureSpecificData); names from IMF code lists
+    frequency: annual
+    expected_release_lag: 45
+    parser: bb_nsdp
+    schedule: daily
+    runner: github
+    max_age_days: 2500   # published rarely
+    feasibility: Fully automatable
+    feasibility_reason: Machine-readable SDMX published for the IMF; stable codes; full history in each file.
+    live_check: "2026-12-04 GitHub runner: HTTP 200, parsed."
+    enabled: true
+
+  - source_id: bb_nsdp_bopanltcl
+    publisher: Bangladesh Bank (NSDP, IMF e-GDDS)
+    dataset: "Balance of payments, analytical presentation (fiscal years)"
+    indicators: []
+    url: https://www.bb.org.bd/econdata/nsdp/xml/bgd/bopanltcl_bgd.xml
+    dataset_file: bopanltcl_bgd
+    format: sdmx
+    extraction_method: SDMX 2.1 XML (StructureSpecificData); names from IMF code lists
+    frequency: annual
+    expected_release_lag: 45
+    annual_is_fiscal: true
+    parser: bb_nsdp
+    schedule: daily
+    runner: github
+    max_age_days: 800   # published rarely
+    feasibility: Fully automatable
+    feasibility_reason: Machine-readable SDMX published for the IMF; stable codes; full history in each file.
+    live_check: "2026-12-04 GitHub runner: HTTP 200, parsed."
+    enabled: true
+
+  - source_id: bb_nsdp_5sr
+    publisher: Bangladesh Bank (NSDP, IMF e-GDDS)
+    dataset: "Monetary aggregates (M1, M2, reserve money)"
+    indicators: []
+    url: https://www.bb.org.bd/econdata/nsdp/xml/bgd/5sr_bgd.xml
+    dataset_file: 5sr_bgd
+    format: sdmx
+    extraction_method: SDMX 2.1 XML (StructureSpecificData); names from IMF code lists
+    frequency: monthly
+    expected_release_lag: 45
+    parser: bb_nsdp
+    schedule: daily
+    runner: github
+    max_age_days: 120
+    feasibility: Fully automatable
+    feasibility_reason: Machine-readable SDMX published for the IMF; stable codes; full history in each file.
+    live_check: "2026-12-04 GitHub runner: HTTP 200, parsed."
+    enabled: true
+
+  - source_id: bb_nsdp_fas
+    publisher: Bangladesh Bank (NSDP, IMF e-GDDS)
+    dataset: "Financial access survey (accounts, branches, ATMs, mobile money)"
+    indicators: []
+    url: https://www.bb.org.bd/econdata/nsdp/xml/bgd/fas_bgd.xml
+    dataset_file: fas_bgd
+    format: sdmx
+    extraction_method: SDMX 2.1 XML (StructureSpecificData); names from IMF code lists
+    frequency: annual
+    expected_release_lag: 45
+    parser: bb_nsdp
+    schedule: daily
+    runner: github
+    max_age_days: 800   # published rarely
+    feasibility: Fully automatable
+    feasibility_reason: Machine-readable SDMX published for the IMF; stable codes; full history in each file.
+    live_check: "2026-12-04 GitHub runner: HTTP 200, parsed."
+    enabled: true
+
+  - source_id: bb_nsdp_ir
+    publisher: Bangladesh Bank (NSDP, IMF e-GDDS)
+    dataset: "Reserves and foreign currency liquidity template"
+    indicators: []
+    url: https://www.bb.org.bd/econdata/nsdp/xml/bgd/ir_bgd.xml
+    dataset_file: ir_bgd
+    format: sdmx
+    extraction_method: SDMX 2.1 XML (StructureSpecificData); names from IMF code lists
+    frequency: monthly
+    expected_release_lag: 45
+    parser: bb_nsdp
+    schedule: daily
+    runner: github
+    max_age_days: 120
+    feasibility: Fully automatable
+    feasibility_reason: Machine-readable SDMX published for the IMF; stable codes; full history in each file.
+    live_check: "2026-12-04 GitHub runner: HTTP 200, parsed."
+    enabled: true
+
+  - source_id: bb_nsdp_remit
+    publisher: Bangladesh Bank (NSDP, IMF e-GDDS)
+    dataset: "Remittances (monthly)"
+    indicators: []
+    url: https://www.bb.org.bd/econdata/nsdp/xml/bgd/remit_bgd.xml
+    dataset_file: remit_bgd
+    format: sdmx
+    extraction_method: SDMX 2.1 XML (StructureSpecificData); names from IMF code lists
+    frequency: monthly
+    expected_release_lag: 45
+    parser: bb_nsdp
+    schedule: daily
+    runner: github
+    max_age_days: 120
+    feasibility: Fully automatable
+    feasibility_reason: Machine-readable SDMX published for the IMF; stable codes; full history in each file.
+    live_check: "2026-12-04 GitHub runner: HTTP 200, parsed."
+    enabled: true
+
+  - source_id: bb_nsdp_10g
+    publisher: Bangladesh Bank (NSDP, IMF e-GDDS)
+    dataset: "Bangladesh Bank balance sheet, detailed (224 series)"
+    indicators: []
+    url: https://www.bb.org.bd/econdata/nsdp/xml/bgd/10g_bgd.xml
+    dataset_file: 10g_bgd
+    format: sdmx
+    extraction_method: SDMX 2.1 XML (StructureSpecificData); names from IMF code lists
+    frequency: monthly
+    expected_release_lag: 45
+    parser: bb_nsdp
+    schedule: daily
+    runner: github
+    max_age_days: 120
+    feasibility: Fully automatable
+    feasibility_reason: Machine-readable SDMX published for the IMF; stable codes; full history in each file.
+    live_check: "2026-12-04 GitHub runner: HTTP 200, parsed."
+    enabled: false
+
+  - source_id: bb_nsdp_20g
+    publisher: Bangladesh Bank (NSDP, IMF e-GDDS)
+    dataset: "Deposit money banks balance sheet, detailed (334 series)"
+    indicators: []
+    url: https://www.bb.org.bd/econdata/nsdp/xml/bgd/20g_bgd.xml
+    dataset_file: 20g_bgd
+    format: sdmx
+    extraction_method: SDMX 2.1 XML (StructureSpecificData); names from IMF code lists
+    frequency: monthly
+    expected_release_lag: 45
+    parser: bb_nsdp
+    schedule: daily
+    runner: github
+    max_age_days: 120
+    feasibility: Fully automatable
+    feasibility_reason: Machine-readable SDMX published for the IMF; stable codes; full history in each file.
+    live_check: "2026-12-04 GitHub runner: HTTP 200, parsed."
+    enabled: false
+
+  - source_id: bb_nsdp_dots
+    publisher: Bangladesh Bank (NSDP, IMF e-GDDS)
+    dataset: "Direction of trade by partner country (417 series)"
+    indicators: []
+    url: https://www.bb.org.bd/econdata/nsdp/xml/bgd/dots_bgd.xml
+    dataset_file: dots_bgd
+    format: sdmx
+    extraction_method: SDMX 2.1 XML (StructureSpecificData); names from IMF code lists
+    frequency: monthly
+    expected_release_lag: 45
+    parser: bb_nsdp
+    schedule: daily
+    runner: github
+    max_age_days: 120
+    feasibility: Fully automatable
+    feasibility_reason: Machine-readable SDMX published for the IMF; stable codes; full history in each file.
+    live_check: "2026-12-04 GitHub runner: HTTP 200, parsed."
+    enabled: false
+
+
+  # ------------------------------------------------------------------------------------------
+  # Other Bangladesh Bank HTML pages - added 2026-12-04 (pages show only the latest periods, so
+  # history builds up from now on; the NSDP files above carry the long history).
+  # ------------------------------------------------------------------------------------------
+  - source_id: bbh_bankdeposit
+    publisher: Bangladesh Bank
+    dataset: "Scheduled banks' deposits (demand, time) and bank credit"
+    indicators: []
+    url: https://www.bb.org.bd/en/index.php/econdata/bankdeposit
+    prefix: bbh_bankdeposit
+    format: html
+    extraction_method: "Generic Items x periods reader (parsers/bb_html_items.py)"
+    frequency: monthly
+    expected_release_lag: 30
+    parser: bb_html_items
+    schedule: window:1-31
+    runner: github
+    max_age_days: 90
+    feasibility: Fully automatable
+    feasibility_reason: "Plain HTML table; checked from a GitHub runner on 2026-12-04."
+    live_check: "2026-12-04 GitHub runner: HTTP 200, parsed."
+    enabled: true
+
+  - source_id: bbh_moneysupply
+    publisher: Bangladesh Bank
+    dataset: "Money supply components (M1, M2)"
+    indicators: []
+    url: https://www.bb.org.bd/en/index.php/econdata/moneysupply
+    prefix: bbh_moneysupply
+    format: html
+    extraction_method: "Generic Items x periods reader (parsers/bb_html_items.py)"
+    frequency: monthly
+    expected_release_lag: 30
+    parser: bb_html_items
+    schedule: window:1-31
+    runner: github
+    max_age_days: 90
+    feasibility: Fully automatable
+    feasibility_reason: "Plain HTML table; checked from a GitHub runner on 2026-12-04."
+    live_check: "2026-12-04 GitHub runner: HTTP 200, parsed."
+    enabled: true
+
+  - source_id: bbh_monetarysurvey
+    publisher: Bangladesh Bank
+    dataset: "Monetary survey (NFA, NDA, domestic credit)"
+    indicators: []
+    url: https://www.bb.org.bd/en/index.php/econdata/monetarysurvey
+    prefix: bbh_monetarysurvey
+    format: html
+    extraction_method: "Generic Items x periods reader (parsers/bb_html_items.py)"
+    frequency: monthly
+    expected_release_lag: 30
+    parser: bb_html_items
+    schedule: window:1-31
+    runner: github
+    max_age_days: 90
+    feasibility: Fully automatable
+    feasibility_reason: "Plain HTML table; checked from a GitHub runner on 2026-12-04."
+    live_check: "2026-12-04 GitHub runner: HTTP 200, parsed."
+    enabled: true
+
+  - source_id: bbh_inflation
+    publisher: Bangladesh Bank
+    dataset: "CPI inflation (point to point, 12-month average)"
+    indicators: []
+    url: https://www.bb.org.bd/en/index.php/econdata/inflation
+    prefix: bbh_inflation
+    format: html
+    extraction_method: "Generic Items x periods reader (parsers/bb_html_items.py)"
+    frequency: monthly
+    expected_release_lag: 30
+    parser: bb_html_items
+    schedule: window:1-31
+    runner: github
+    max_age_days: 60
+    feasibility: Fully automatable
+    feasibility_reason: "Plain HTML table; checked from a GitHub runner on 2026-12-04."
+    live_check: "2026-12-04 GitHub runner: HTTP 200, parsed."
+    enabled: true
+
+  - source_id: bbh_nationalincome
+    publisher: Bangladesh Bank
+    dataset: "National income aggregates (GDP, GNI, per capita)"
+    indicators: []
+    url: https://www.bb.org.bd/en/index.php/econdata/nationalincome
+    prefix: bbh_nationalincome
+    format: html
+    extraction_method: "Generic Items x periods reader (parsers/bb_html_items.py)"
+    frequency: fiscal_year
+    expected_release_lag: 30
+    parser: bb_html_items
+    schedule: window:1-31
+    runner: github
+    max_age_days: 500
+    feasibility: Fully automatable
+    feasibility_reason: "Plain HTML table; checked from a GitHub runner on 2026-12-04."
+    live_check: "2026-12-04 GitHub runner: HTTP 200, parsed."
+    enabled: true
+
+  - source_id: bbh_bop
+    publisher: Bangladesh Bank
+    dataset: "Balance of payments summary, fiscal year to date"
+    indicators: []
+    url: https://www.bb.org.bd/en/index.php/econdata/bop
+    prefix: bbh_bop
+    format: html
+    extraction_method: "Generic Items x periods reader (parsers/bb_html_items.py)"
+    frequency: monthly
+    expected_release_lag: 30
+    parser: bb_html_items
+    schedule: window:1-31
+    runner: github
+    max_age_days: 90
+    feasibility: Fully automatable
+    feasibility_reason: "Plain HTML table; checked from a GitHub runner on 2026-12-04."
+    live_check: "2026-12-04 GitHub runner: HTTP 200, parsed."
+    enabled: true
+
+  - source_id: bbh_bop_service
+    publisher: Bangladesh Bank
+    dataset: "Services and income account, fiscal year to date"
+    indicators: []
+    url: https://www.bb.org.bd/en/index.php/econdata/bop_service
+    prefix: bbh_bop_service
+    format: html
+    extraction_method: "Generic Items x periods reader (parsers/bb_html_items.py)"
+    frequency: monthly
+    expected_release_lag: 30
+    parser: bb_html_items
+    schedule: window:1-31
+    runner: github
+    max_age_days: 90
+    feasibility: Fully automatable
+    feasibility_reason: "Plain HTML table; checked from a GitHub runner on 2026-12-04."
+    live_check: "2026-12-04 GitHub runner: HTTP 200, parsed."
+    enabled: true
+
+  - source_id: bbh_bop_exp
+    publisher: Bangladesh Bank
+    dataset: "Export shipments by commodity, fiscal year to date"
+    indicators: []
+    url: https://www.bb.org.bd/en/index.php/econdata/bop_exp_shipment
+    prefix: bbh_bop_exp
+    format: html
+    extraction_method: "Generic Items x periods reader (parsers/bb_html_items.py)"
+    frequency: monthly
+    expected_release_lag: 30
+    parser: bb_html_items
+    schedule: window:1-31
+    runner: github
+    max_age_days: 90
+    feasibility: Fully automatable
+    feasibility_reason: "Plain HTML table; checked from a GitHub runner on 2026-12-04."
+    live_check: "2026-12-04 GitHub runner: HTTP 200, parsed."
+    enabled: true
+
+  - source_id: bbh_bop_imp
+    publisher: Bangladesh Bank
+    dataset: "Imports by commodity (customs), fiscal year to date"
+    indicators: []
+    url: https://www.bb.org.bd/en/index.php/econdata/bop_imp_statistics
+    prefix: bbh_bop_imp
+    format: html
+    extraction_method: "Generic Items x periods reader (parsers/bb_html_items.py)"
+    frequency: monthly
+    expected_release_lag: 30
+    parser: bb_html_items
+    schedule: window:1-31
+    runner: github
+    max_age_days: 90
+    feasibility: Fully automatable
+    feasibility_reason: "Plain HTML table; checked from a GitHub runner on 2026-12-04."
+    live_check: "2026-12-04 GitHub runner: HTTP 200, parsed."
+    enabled: true
+
+  - source_id: bbh_bop_remit
+    publisher: Bangladesh Bank
+    dataset: "Remittances by country and by bank, fiscal year to date"
+    indicators: []
+    url: https://www.bb.org.bd/en/index.php/econdata/bop_remittance/1
+    prefix: bbh_bop_remit
+    format: html
+    extraction_method: "Generic Items x periods reader (parsers/bb_html_items.py)"
+    frequency: monthly
+    expected_release_lag: 30
+    parser: bb_html_items
+    schedule: window:1-31
+    runner: github
+    max_age_days: 90
+    feasibility: Fully automatable
+    feasibility_reason: "Plain HTML table; checked from a GitHub runner on 2026-12-04."
+    live_check: "2026-12-04 GitHub runner: HTTP 200, parsed."
+    enabled: true
+
+  - source_id: bbh_debtserv
+    publisher: Bangladesh Bank
+    dataset: "Foreign aid receipts and debt repayments"
+    indicators: []
+    url: https://www.bb.org.bd/en/index.php/econdata/debtserv
+    prefix: bbh_debtserv
+    format: html
+    extraction_method: "Generic Items x periods reader (parsers/bb_html_items.py)"
+    frequency: fiscal_year
+    expected_release_lag: 30
+    parser: bb_html_items
+    schedule: window:1-31
+    runner: github
+    max_age_days: 1500   # published rarely
+    feasibility: Fully automatable
+    feasibility_reason: "Plain HTML table; checked from a GitHub runner on 2026-12-04."
+    live_check: "2026-12-04 GitHub runner: HTTP 200, parsed."
+    enabled: true
+
+  - source_id: bb_inst_rates_bank
+    publisher: Bangladesh Bank
+    dataset: "Bank-wise weighted average deposit and lending rates and spread"
+    indicators: [deposit_rate_wavg_banks, lending_rate_wavg_banks, spread_banks]
+    url: https://www.bb.org.bd/en/index.php/econdata/w_avg_interest
+    kind: bank
+    format: html
+    extraction_method: "Institution rows with deposit/advances/spread columns"
+    frequency: monthly
+    expected_release_lag: 30
+    parser: bb_inst_rates
+    schedule: window:1-31
+    runner: github
+    max_age_days: 90
+    feasibility: Fully automatable
+    feasibility_reason: "Plain HTML table; checked from a GitHub runner on 2026-12-04."
+    live_check: "2026-12-04 GitHub runner: HTTP 200, parsed."
+    enabled: true
+
+  - source_id: bb_inst_rates_nbfi
+    publisher: Bangladesh Bank
+    dataset: "NBFI-wise weighted average deposit and lending rates and spread"
+    indicators: [nbfi_deposit_rate_wavg, nbfi_lending_rate_wavg, nbfi_spread]
+    url: https://www.bb.org.bd/en/index.php/econdata/w_avg_interest_nbfi
+    kind: nbfi
+    format: html
+    extraction_method: "Institution rows with FI ID, deposit/lending/spread columns"
+    frequency: monthly
+    expected_release_lag: 30
+    parser: bb_inst_rates
+    schedule: window:1-31
+    runner: github
+    max_age_days: 90
+    feasibility: Fully automatable
+    feasibility_reason: "Plain HTML table; checked from a GitHub runner on 2026-12-04."
+    live_check: "2026-12-04 GitHub runner: HTTP 200, parsed."
+    enabled: true
+
+  - source_id: bb_fx_interbank
+    publisher: Bangladesh Bank
+    dataset: "Interbank FX market: spot, forward, swap deals and volume; spot high/low/WAR"
+    indicators: []
+    url: https://www.bb.org.bd/en/index.php/fxmarket/interbank_fxmarket
+    page: interbank
+    format: html
+    extraction_method: "HTML table read row by row"
+    frequency: daily
+    expected_release_lag: 1
+    parser: bb_fx_pages
+    schedule: every_run
+    runner: github
+    max_age_days: 7
+    feasibility: Fully automatable
+    feasibility_reason: "Plain HTML table; checked from a GitHub runner on 2026-12-04."
+    live_check: "2026-12-04 GitHub runner: HTTP 200, parsed."
+    enabled: true
+
+  - source_id: bb_fx_auction
+    publisher: Bangladesh Bank
+    dataset: "Bangladesh Bank FX auction results (buy/sell)"
+    indicators: []
+    url: https://www.bb.org.bd/en/index.php/fxmarket/fx_auction_result
+    page: auction
+    format: html
+    extraction_method: "HTML table read row by row"
+    frequency: per_auction
+    expected_release_lag: 1
+    parser: bb_fx_pages
+    schedule: daily
+    runner: github
+    max_age_days: 60
+    feasibility: Fully automatable
+    feasibility_reason: "Plain HTML table; checked from a GitHub runner on 2026-12-04."
+    live_check: "2026-12-04 GitHub runner: HTTP 200, parsed."
+    enabled: true
+
+  - source_id: bb_fx_refrate
+    publisher: Bangladesh Bank
+    dataset: "FX reference rate USD/BDT (11:00 and 17:00)"
+    indicators: []
+    url: https://www.bb.org.bd/en/index.php/econdata/rfrexrate
+    page: refrate
+    format: html
+    extraction_method: "HTML table read row by row"
+    frequency: daily
+    expected_release_lag: 0
+    parser: bb_fx_pages
+    schedule: every_run
+    runner: github
+    max_age_days: 7
+    feasibility: Fully automatable
+    feasibility_reason: "Plain HTML table; checked from a GitHub runner on 2026-12-04."
+    live_check: "2026-12-04 GitHub runner: HTTP 200, parsed."
+    enabled: true
+
+  - source_id: bb_mmrr
+    publisher: Bangladesh Bank
+    dataset: "Money market reference rates: DOMMR and BOFR (rate, volume, deals)"
+    indicators: []
+    url: https://www.bb.org.bd/en/index.php/monetaryactivity/money_market_ref_rate
+    format: html
+    extraction_method: "HTML table read row by row"
+    frequency: daily
+    expected_release_lag: 1
+    parser: bb_mmrr
+    schedule: every_run
+    runner: github
+    max_age_days: 7
+    feasibility: Fully automatable
+    feasibility_reason: "Plain HTML table; checked from a GitHub runner on 2026-12-04."
+    live_check: "2026-12-04 GitHub runner: HTTP 200, parsed."
+    enabled: true
+
+  - source_id: bb_remit_html
+    publisher: Bangladesh Bank
+    dataset: "Wage earners' remittance, monthly (USD and BDT)"
+    indicators: [remittance_monthly]
+    url: https://www.bb.org.bd/en/index.php/econdata/wageremitance
+    format: html
+    extraction_method: "HTML table read row by row"
+    frequency: monthly
+    expected_release_lag: 2
+    parser: bb_remit_html
+    schedule: window:1-15
+    runner: github
+    max_age_days: 45
+    feasibility: Fully automatable
+    feasibility_reason: "Plain HTML table; checked from a GitHub runner on 2026-12-04."
+    live_check: "2026-12-04 GitHub runner: HTTP 200, parsed."
+    enabled: true
+
+  - source_id: bb_bankwise_rates_fnansys
+    publisher: Bangladesh Bank
+    dataset: "Bank-wise product deposit and lending rates (fnansys pages)"
+    indicators: []
+    url: https://www.bb.org.bd/fnansys/interestdeposit.php
+    format: html
+    extraction_method: Not built
+    frequency: monthly
+    expected_release_lag: 30
+    parser: null
+    schedule: weekly:SUN
+    runner: desktop
+    max_age_days: 60
+    feasibility: Semi-automatic
+    feasibility_reason: "The site's firewall returns 'Request Rejected' to GitHub's servers. Needs the desktop fallback; useful for competitor analysis in Phase 3."
+    live_check: "2026-12-04 GitHub runner: 'The requested URL was rejected' (web application firewall)."
+    enabled: false

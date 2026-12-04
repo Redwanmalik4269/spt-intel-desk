@@ -160,6 +160,13 @@ def main() -> None:
         "https://bbs.portal.gov.bd/pages/static-pages/6922de7a933eb65569e1ae8f": "bbs_page.html",
         "https://bbs.portal.gov.bd/sites/default/files/files/nov2026.xlsx": "bbs_nov2026.xlsx",
     }
+    # Real pages captured from a GitHub runner on 2026-12-04 (public Bangladesh Bank data).
+    for f in sorted((HERE / "live").glob("*.html")):
+        path = f.stem.replace("econdata_", "econdata/").replace("fxmarket_", "fxmarket/").replace("monetaryactivity_", "monetaryactivity/")
+        path = path.replace("bop_remittance_1", "bop_remittance/1")
+        index[f"{B}/en/index.php/{path}"] = f"live/{f.name}"
+    for f in sorted((HERE / "live").glob("nsdp_*.xml")):
+        index[f"{B}/econdata/nsdp/xml/bgd/{f.stem.replace('nsdp_', '')}_bgd.xml"] = f"live/{f.name}"
     (HERE / "index.json").write_text(json.dumps(index, indent=1) + "\n", encoding="utf-8")
     print(f"wrote {len(index)} fixture mappings")
 

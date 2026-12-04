@@ -128,9 +128,10 @@ def build() -> dict:
             return "STALE"
         return r["status"]
 
-    latest_list, series_out, csv_rows = [], {}, []
+    latest_list, series_out, csv_rows, library = [], {}, [], []
     ids = list(cat.keys()) + sorted(i for i in by_ind if i not in cat and not i.startswith("met_"))
     for ind in ids:
+        curated = ind in cat or ind.startswith("manual_")
         meta = cat.get(ind, {})
         cand = by_ind.get(ind, [])
         if not cand:
@@ -175,7 +176,15 @@ def build() -> dict:
                                   "source_id": newer_flagged["source_id"], "notes": newer_flagged["notes"]}
             if newer_flagged else None,
         }
-        latest_list.append(item)
+        if curated:
+            latest_list.append(item)
+        else:
+            src_meta = srcs.get(item["source_id"], {})
+            library.append({k: item[k] for k in ("indicator_id", "name", "unit", "frequency", "period_date", "value",
+                                                 "status", "source_id", "source_url", "retrieved_at", "release_date",
+                                                 "previous", "change", "n_points")}
+                           | {"dataset": src_meta.get("dataset"), "publisher": src_meta.get("publisher"),
+                              "first_period": pts[0]["period_date"]})
         series_out[ind] = {
             "indicator_id": ind, "name": item["name"], "unit": item["unit"], "frequency": freq,
             "decimals": item["decimals"], "definition": meta.get("definition"),
@@ -183,8 +192,9 @@ def build() -> dict:
             "transformations": {t: _transform(numeric, t, freq) for t in meta.get("transformations", ["level"]) if t != "level"},
             "generated_at": gen,
         }
-        for p in pts:
-            csv_rows.append({**{k: p[k] for k in store.COLUMNS}, "status": display_status(p)})
+        if curated:
+            for p in pts:
+                csv_rows.append({**{k: p[k] for k in store.COLUMNS}, "status": display_status(p)})
 
     # raw harvested series (index only)
     raw_index = {}
@@ -236,7 +246,15 @@ def build() -> dict:
                "sources": [{k: s.get(k) for k in ("source_id", "publisher", "dataset", "url", "frequency",
                                                   "feasibility", "feasibility_reason", "extraction_method")}
                            for s in srcs.values()]}
+    library.sort(key=lambda x: (x["source_id"], x["indicator_id"]))
+    datasets = {}
+    for x in library:
+        d = datasets.setdefault(x["source_id"], {"source_id": x["source_id"], "dataset": x["dataset"],
+                                                 "publisher": x["publisher"], "series": 0, "latest_period": ""})
+        d["series"] += 1
+        d["latest_period"] = max(d["latest_period"], x["period_date"])
     return {"latest": {"generated_at": gen, "indicators": latest_list}, "series": series_out,
+            "library": {"generated_at": gen, "datasets": list(datasets.values()), "series": library},
             "refresh": refresh, "catalog": catalog, "raw_index": {"generated_at": gen, "series": raw_index},
             "csv_rows": csv_rows}
 
@@ -248,11 +266,12 @@ def main(argv=None) -> int:
     _write_json(d / "refresh_status.json", out["refresh"])
     _write_json(d / "catalog.json", out["catalog"])
     _write_json(d / "raw_series_index.json", out["raw_index"])
+    _write_json(d / "library.json", out["library"])
     sd = d / "series"
     sd.mkdir(parents=True, exist_ok=True)
     keep = set()
     for ind, s in out["series"].items():
-        _write_json(sd / f"{ind}.json", s)
+        (sd / f"{ind}.json").write_text(json.dumps(s, separators=(",", ":"), default=str), encoding="utf-8")
         keep.add(f"{ind}.json")
     for p in sd.glob("*.json"):
         if p.name not in keep:
@@ -262,7 +281,7 @@ def main(argv=None) -> int:
         w.writeheader()
         w.writerows(out["csv_rows"])
     c = out["refresh"]["counts"]
-    print(f"Exported {len(out['series'])} series; sources: {c}")
+    print(f"Exported {len(out['series'])} series ({len(out['library']['series'])} in the library); sources: {c}")
     return 0
 
 

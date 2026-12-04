@@ -137,3 +137,21 @@ tr.cat td { background: #EEF2F0; font-weight: 700; color: var(--brand); }
 }
 
 .ledger .empty { border: 0; margin: 0; }
+
+/* Data library */
+.lib-controls { display: flex; flex-wrap: wrap; gap: .6rem; margin-bottom: .5rem; }
+.lib-controls input, .lib-controls select {
+  font: inherit; padding: .45rem .7rem; border: 1px solid var(--rule); border-radius: var(--radius-s); background: var(--surface); color: var(--ink);
+}
+.lib-controls input { flex: 1 1 22rem; }
+.lib-controls select { flex: 0 1 20rem; max-width: 100%; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+#libtable tbody tr.lib-row { cursor: pointer; }
+#libtable tbody tr.lib-row:hover td { background: #F3F6F4; }
+#libtable tr.lib-detail td { background: #FAFBFA; }
+.lib-detail-inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 18rem); gap: 1rem 2rem; }
+.lib-detail-inner table { font-size: .88rem; }
+.lib-detail-inner svg { width: 100%; height: 90px; }
+.lib-more { margin-top: .6rem; }
+.lib-more button { font: inherit; padding: .35rem .9rem; border: 1px solid var(--rule); background: var(--surface); border-radius: var(--radius-s); cursor: pointer; }
+@media (max-width: 760px) { .lib-detail-inner { grid-template-columns: 1fr; } }

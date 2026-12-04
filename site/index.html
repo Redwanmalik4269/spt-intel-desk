@@ -18,6 +18,7 @@
     <nav aria-label="Sections">
       <a href="#sources" aria-current="page">Data Refresh Centre</a>
       <a href="#figures">Latest figures</a>
+      <a href="#library">Data library</a>
       <span class="nav-later" title="Built in Phase 2">Dashboards arrive in Phase 2</span>
     </nav>
   </div>
@@ -58,6 +59,26 @@
       </table>
     </div>
     <p class="download"><a href="data/observations_current.csv" download>Download all current values (CSV)</a></p>
+  </section>
+
+  <section id="library" aria-labelledby="library-h">
+    <div class="section-head">
+      <h2 id="library-h">Data library</h2>
+      <p class="hint">Every other series collected automatically from Bangladesh Bank: its IMF data files (full history) and its data pages. Search by name, then select a series to see its recent values or download it.</p>
+    </div>
+    <div class="lib-controls">
+      <label for="lib-q" class="sr">Search series</label>
+      <input id="lib-q" type="search" placeholder="Search, e.g. deposit rate, IDLC, remittance Saudi, GDP" autocomplete="off">
+      <label for="lib-ds" class="sr">Dataset</label>
+      <select id="lib-ds"><option value="">All datasets</option></select>
+    </div>
+    <p id="lib-count" class="hint"></p>
+    <div class="table-scroll">
+      <table class="figures" id="libtable">
+        <thead><tr><th scope="col">Series</th><th scope="col" class="num">Latest</th><th scope="col">Period</th><th scope="col">History</th><th scope="col">Source</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
   </section>
 
   <section aria-labelledby="log-h">

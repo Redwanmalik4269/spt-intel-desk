@@ -29,6 +29,25 @@ it does not mean a parser has run against it. The live parser run is the
 | ADB Asian Development Outlook | not verified | — | Semi-automatic | No (Phase 2) |
 | Competitor deposit rates | per institution | — | Semi-automatic; app-only rates Manual only | No (Phase 3) |
 
+## Added 4 December 2026: everything scrapable on bb.org.bd
+
+All pages below were fetched from a GitHub runner and parsed; each is its own source.
+
+| Source(s) | What | Rating |
+|---|---|---|
+| `bb_nsdp_*` (27 on, 3 off) | NSDP SDMX files: national accounts, CPI by group, central government operations and debt, depository corporations and central bank surveys, interest rates, DSEX, BOP (BPM6) and analytical BOP, external debt, reserves and reserve template, merchandise trade, IIP, exchange rates, industrial production, labour market, PPI, FSIs, wages, population, socio-demographic, financial access, monetary aggregates, remittances. Off by default (very detailed): BB balance sheet (10G, 224 series), DMB balance sheet (20G, 334), direction of trade (417) | Fully automatable |
+| `bb_inst_rates_bank`, `bb_inst_rates_nbfi` | Weighted average deposit/lending rate and spread **for every bank and every NBFI**, monthly, plus industry rows | Fully automatable (history from now on) |
+| `bb_fx_interbank`, `bb_fx_auction`, `bb_fx_refrate` | Interbank FX deals/volume/rates; BB FX auctions since Jul 2025; reference rate 11:00 and 17:00 | Fully automatable |
+| `bb_mmrr` | DOMMR and BOFR rate, volume, deals | Fully automatable |
+| `bb_remit_html` | Monthly remittance in USD and BDT | Fully automatable |
+| `bbh_*` (11 pages) | Deposits and bank credit, money supply, monetary survey, inflation, national income, BOP summary, services, exports and imports by commodity, remittance by country and by bank, foreign aid and debt service | Fully automatable (each page shows only the latest periods; history builds up) |
+| `bb_bankwise_rates_fnansys` | Bank-wise product rates (fnansys pages) | **Blocked** for GitHub by BB's firewall ("Request Rejected"); needs the desktop fallback |
+| Not collected | PDF-only items (BOP graphs, remittance cost, district-wise remittance, primary dealer list, auction calendar), publications lists, MPS documents, IMF facility summary (no period column) | Manual or not data |
+
+Notes: the period selectors on BB's HTML pages ignore direct requests, so those pages give the
+latest periods only; the NSDP files supply long history. Values shown as "n.a.", "-" or "---" in the
+SDMX files are skipped, never stored as zero.
+
 ## Findings worth knowing
 
 * **Policy rate date label is unreliable.** The home page said "last update: 15.02.2026" while the

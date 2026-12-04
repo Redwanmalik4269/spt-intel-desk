@@ -68,6 +68,14 @@ def run_source(src: dict, http: PoliteClient, now: datetime, force_backfill: boo
         _save_debug(sid, res)
         entry["rows_parsed"] = len(res.observations)
         h = _obs_hash(res.observations)
+        if res.unchanged:
+            entry["status"] = "NO_CHANGE"
+            st.update(last_status="NO_CHANGE", last_success_at=st["last_attempt_at"], last_error="",
+                      consecutive_failures=0)
+            entry["duration_s"] = round(time.time() - t0, 1)
+            entry["consecutive_failures"] = 0
+            state.save(sid, st)
+            return entry
         if not res.observations and src["parser"] != "manual_inputs":
             raise RuntimeError("parser returned no observations (page empty or layout changed)")
         if h == st.get("obs_hash") and not backfill:

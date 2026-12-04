@@ -31,6 +31,7 @@ class ParseResult:
     raw: dict[str, bytes] = field(default_factory=dict)      # saved to data/raw/ for debugging
     probe: dict | None = None                                # saved to data/probe/<source>.json
     state_updates: dict = field(default_factory=dict)        # merged into data/state/<source>.json
+    unchanged: bool = False                                  # parser saw the same file as last time
 
 
 @dataclass
@@ -178,3 +179,25 @@ def assign_years_backwards(months: list[int], last_possible: date) -> list[tuple
         out.append((y, m))
         cy, cm = (y, m - 1) if m > 1 else (y - 1, 12)
     return list(reversed(out))
+
+
+def soup_tables(content: bytes | str) -> list[list[list[str]]]:
+    """Every <table> as a list of rows (header and body alike), colspans repeated. Works when
+    pages put data rows inside <thead>, which confuses pandas.read_html."""
+    soup = BeautifulSoup(content, "lxml")
+    out = []
+    for t in soup.find_all("table"):
+        rows = []
+        for tr in t.find_all("tr"):
+            cells = []
+            for c in tr.find_all(["td", "th"]):
+                txt = re.sub(r"\s+", " ", c.get_text(" ", strip=True)).strip()
+                try:
+                    span = max(1, min(int(c.get("colspan", 1)), 30))
+                except ValueError:
+                    span = 1
+                cells.extend([txt] * span)
+            if cells:
+                rows.append(cells)
+        out.append(rows)
+    return out

@@ -5,7 +5,12 @@ every version, and publishes a **Data Refresh Centre** web page your team opens 
 No servers, no paid services, no AI at runtime, no company data.
 
 **What Phase 1 delivers**
-* 10 connected sources (9 Bangladesh Bank sources + manual inputs) feeding 64 curated indicators.
+* 55 connected sources from Bangladesh Bank (+ manual inputs): 67 curated indicators on the main page,
+  plus a **Data library** of ~2,900 further series - every SDMX file on BB's IMF data page (NSDP:
+  GDP, CPI by group, government finance, debt, money and credit, interest rates, BOP, IIP, reserves,
+  trade, industrial production, PPI, wages, financial soundness, financial access...) with full
+  history, and BB's HTML data pages (bank-wise and NBFI-wise deposit/lending rates, FX auctions,
+  interbank FX, reference rates, DOMMR/BOFR, BOP and trade detail, money supply, monetary survey).
   The Monthly Economic Trends workbook harvester is built but paused until Phase 2 maps its tables.
 * Validation, unit normalisation, revision tracking, STALE handling, automatic GitHub Issues.
 * Scheduled GitHub Actions workflow, desktop fallback for Windows, geo-block probe.

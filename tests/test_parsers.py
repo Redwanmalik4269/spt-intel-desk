@@ -170,3 +170,45 @@ def test_mei_on_live_capture(sandbox):
     assert v[("broad_money_yoy", date(2026, 9, 30))] == 12.97
     assert v[("remittance_monthly", date(2026, 10, 31))] == 2874
     assert v[("tbill_91d_wavg_m", date(2026, 10, 31))] == 8.10
+
+
+# ---------- added 2026-12-04: wider Bangladesh Bank coverage, tested on real captured pages ----------
+
+def test_nsdp_sdmx(sandbox):
+    from parsers.bb_nsdp import parse_sdmx, period_end
+    rows, meta = parse_sdmx((sandbox["fixtures"] / "live/nsdp_cpi.xml").read_bytes(), "cpi")
+    assert meta["series"] == 30 and meta["prepared"] == "2026-11-30"
+    v = {(r["indicator_id"], r["period_date"]): r for r in rows}
+    r = v[("nsdp_cpi_pcpi_ix", date(2023, 4, 30))]
+    assert float(r["value"]) == 111.45 and r["frequency"] == "monthly" and "All items" in r["full_name"]
+    assert period_end("2026", "NGDP_FY_XDC") == date(2026, 6, 30)          # FY2025-26
+    assert period_end("2026-Q3", "BCA_BP6_XDC") == date(2026, 9, 30)
+
+
+def test_html_items_generic(sandbox):
+    from parsers.bb_html_items import parse_tables
+    out, _ = parse_tables((sandbox["fixtures"] / "live/econdata_bankdeposit.html").read_bytes(), "bbh_bankdeposit")
+    v = {(o["indicator_id"], o["period_date"]): o["value"] for o in out}
+    assert v[("bbh_bankdeposit_deposits_held_in_dmbs_total", date(2026, 9, 30))] == 21625286
+    out, _ = parse_tables((sandbox["fixtures"] / "live/econdata_bop.html").read_bytes(), "bbh_bop")
+    v = {(o["indicator_id"], o["period_date"]): (o["value"], o["frequency"]) for o in out}
+    assert v[("bbh_bop_t1_trade_balance", date(2026, 9, 30))] == (-7475, "fytd")
+
+
+def test_institution_rates(sandbox):
+    from parsers.bb_inst_rates import parse
+    rows, period = parse((sandbox["fixtures"] / "live/econdata_w_avg_interest_nbfi.html").read_bytes(), "nbfi")
+    assert period == "2026-10-31"
+    v = {r["indicator_id"]: r["value"] for r in rows}
+    assert v["inst_nbfi_all_deposit"] == 9.76 and v["inst_nbfi_all_lending"] == 13.57
+    assert v["inst_nbfi_211_deposit"] == 10.55                       # FI ID 211 = Phoenix Finance
+    rows, period = parse((sandbox["fixtures"] / "live/econdata_w_avg_interest.html").read_bytes(), "bank")
+    assert {r["indicator_id"]: r["value"] for r in rows}["inst_bank_all_spread"] == 5.71
+
+
+def test_fx_pages(sandbox):
+    from parsers import bb_fx_pages
+    rows = bb_fx_pages.refrate((sandbox["fixtures"] / "live/econdata_rfrexrate.html").read_bytes())
+    assert ("fx_usd_bdt_ref_5pm", date(2026, 12, 2), 125.697) in [(a, b, c) for a, b, c, _, _ in rows]
+    rows = bb_fx_pages.auction((sandbox["fixtures"] / "live/fxmarket_fx_auction_result.html").read_bytes())
+    assert ("fxauc_sell_cutoff", date(2026, 11, 12), 124.75) in [(a, b, c) for a, b, c, _, _ in rows]
