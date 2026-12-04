@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T10:38:38Z",
+ "generated_at": "2026-12-04T10:42:00Z",
  "last_run_finished_at": "2026-12-04T10:38:38Z",
  "runs": {
   "github": {
@@ -665,8 +665,8 @@
    "connected": true,
    "health": "OK",
    "last_status": "NO_CHANGE",
-   "last_success_at": "2026-12-04T10:38:37Z",
-   "last_attempt_at": "2026-12-04T10:38:37Z",
+   "last_success_at": "2026-12-04T10:41:59Z",
+   "last_attempt_at": "2026-12-04T10:41:59Z",
    "latest_period": null,
    "next_expected_release": null,
    "error": null,
@@ -697,6 +697,22 @@
    "run_id": "20261204T1038Z-github",
    "run_time": "2026-12-04T10:38:37Z",
    "runner": "github",
+   "source_id": "manual_inputs",
+   "status": "NO_CHANGE",
+   "rows_parsed": "0",
+   "rows_added": "0",
+   "rows_revised": "0",
+   "rows_flagged": "0",
+   "rows_unchanged": "0",
+   "rows_rejected": "0",
+   "latest_period": "",
+   "duration_s": "0.0",
+   "error": ""
+  },
+  {
+   "run_id": "20261204T1041Z-rebuild",
+   "run_time": "2026-12-04T10:41:59Z",
+   "runner": "rebuild",
    "source_id": "manual_inputs",
    "status": "NO_CHANGE",
    "rows_parsed": "0",
