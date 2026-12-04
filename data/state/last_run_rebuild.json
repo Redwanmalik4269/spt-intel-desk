@@ -1,7 +1,7 @@
 {
-  "run_id": "20261204T1138Z-rebuild",
+  "run_id": "20261204T1145Z-rebuild",
   "runner": "rebuild",
-  "started_at": "2026-12-04T11:38:26Z",
+  "started_at": "2026-12-04T11:45:29Z",
   "sources": {
     "bb_homepage_rates": {
       "status": "SKIPPED",
@@ -232,6 +232,6 @@
       "reason": "requested"
     }
   },
-  "finished_at": "2026-12-04T11:38:27Z",
+  "finished_at": "2026-12-04T11:45:29Z",
   "http_requests": 0
 }
