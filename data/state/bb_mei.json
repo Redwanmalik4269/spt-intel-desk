@@ -1,9 +1,9 @@
 {
-  "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-04T10:42:22Z",
+  "consecutive_failures": 1,
+  "last_attempt_at": "2026-12-04T11:38:51Z",
   "last_change_at": "2026-12-04T10:42:22Z",
-  "last_error": "",
-  "last_status": "SUCCESS",
+  "last_error": "RuntimeError: parser returned no observations (page empty or layout changed)",
+  "last_status": "FAILED",
   "last_success_at": "2026-12-04T10:42:22Z",
   "last_warnings": [
     "2026-05: wri: section not recognised",

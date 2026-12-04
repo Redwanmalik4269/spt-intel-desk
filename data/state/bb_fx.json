@@ -1,23 +1,12 @@
 {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-04T10:42:22Z",
+  "last_attempt_at": "2026-12-04T11:38:51Z",
   "last_change_at": "2026-12-04T10:42:22Z",
   "last_error": "",
-  "last_status": "SUCCESS",
-  "last_success_at": "2026-12-04T10:42:22Z",
-  "last_warnings": [
-    "duplicate in same run dropped: ('fx_eur_bdt', '2026-10-14', 'bb_fx')",
-    "duplicate in same run dropped: ('fx_eur_bdt', '2026-10-15', 'bb_fx')",
-    "duplicate in same run dropped: ('fx_eur_bdt', '2026-10-17', 'bb_fx')",
-    "duplicate in same run dropped: ('fx_eur_bdt', '2026-10-18', 'bb_fx')",
-    "duplicate in same run dropped: ('fx_eur_bdt', '2026-10-19', 'bb_fx')",
-    "duplicate in same run dropped: ('fx_eur_bdt', '2026-10-25', 'bb_fx')",
-    "duplicate in same run dropped: ('fx_eur_bdt', '2026-10-26', 'bb_fx')",
-    "duplicate in same run dropped: ('fx_eur_bdt', '2026-10-27', 'bb_fx')",
-    "duplicate in same run dropped: ('fx_eur_bdt', '2026-10-28', 'bb_fx')",
-    "duplicate in same run dropped: ('fx_eur_bdt', '2026-10-29', 'bb_fx')"
-  ],
+  "last_status": "NO_CHANGE",
+  "last_success_at": "2026-12-04T11:38:51Z",
+  "last_warnings": [],
   "latest_period": "2026-12-03",
-  "needs_review": true,
-  "obs_hash": "b48f3e9c1a5e4dae"
+  "needs_review": false,
+  "obs_hash": "584469a805f8879b"
 }

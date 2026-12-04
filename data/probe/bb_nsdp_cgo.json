@@ -1,0 +1,7 @@
+{
+ "dataset": "cgo_bgd",
+ "series": 140,
+ "observations": 7201,
+ "prepared": "2026-11-30",
+ "placeholders_skipped": 9
+}

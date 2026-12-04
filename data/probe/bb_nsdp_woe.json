@@ -1,0 +1,7 @@
+{
+ "dataset": "woe_bgd",
+ "series": 16,
+ "observations": 367,
+ "prepared": "2026-11-30",
+ "placeholders_skipped": 1
+}
