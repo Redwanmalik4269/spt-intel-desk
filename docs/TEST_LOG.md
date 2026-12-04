@@ -1,5 +1,39 @@
 # Phase 1 test log
 
+## Update, 4 December 2026: first live run (GitHub runner)
+
+The **Live parser test** and **Probe sources** workflows ran on GitHub's servers.
+Full output: `docs/TEST_LOG_LIVE.md` and `data/probe/connectivity_github.json`.
+
+| Source | First live run | After fixes |
+|---|---|---|
+| bb_homepage_rates | OK, 8 rows (repo 9.50, SLF 11.00, SDF 7.50, DOMMR 9.26) | - |
+| bb_fx | OK, USD WAR 124.75 (3 Dec) and cross rates | - |
+| bb_call_money | OK, overnight avg 9.29, volume 4,377.91 crore (3 Dec) | - |
+| bb_interest_rates | OK, 76 rows to Sep 2026 (deposit 6.09, lending 11.80) | - |
+| bb_tbill | **Failed**: picked the "Range of yields" column | Fixed: uses "Cut off yield (%)"; also reads BB's standard 2-20 year curve. Tested on the saved live page |
+| bb_reserves | OK, to Oct 2026 (gross 36,327.5 USD mn) | - |
+| bb_remittance | OK, 89 months to Nov 2026 (Nov: 2,940.5 USD mn) | - |
+| bb_cofi_nbfi | OK, Sep 2026 8.05 / adjusted 10.07 | - |
+| bb_mei | Partly: CPI and yields OK; WRI, remittance, money & credit not recognised | Fixed all three (8-column WRI table, curly apostrophe, column dates wrapped over two lines). Tested on the saved live October edition: CPI 8.27, WRI 7.63, private credit 4.09, broad money 12.97 |
+| bb_met_excel | OK but 2,886 duplicate rows (sheets with stacked tables) | Fixed: stacked tables split into separate series |
+| bbs_cpi_wri | **Failed**: `bbs.portal.gov.bd` does not resolve from GitHub (DNS) | Parked (disabled). CPI/WRI come from bb_mei |
+| manual_inputs | No rows (none entered yet) | - |
+
+**Geo-blocking:** every bb.org.bd URL returned HTTP 200 from GitHub's runner, so the desktop
+fallback is **not needed**. Only the BBS portal failed, at the DNS step (the name could not be looked
+up), which is not something a desktop run in Bangladesh would necessarily fix. It's untested from there.
+
+**Saving the first collection:** the first collection run gathered history for 41 minutes but its
+save step clashed with a concurrent site-rebuild commit, so nothing was stored. The workflows now
+replay their commit on top of any newer one (fresh data wins on a clash) and rebuild the site JSON
+after that; the run was restarted. Missing-file (404) responses are no longer retried, which
+shortens the history backfill.
+
+---
+
+# Original Phase 1 log (3 December 2026)
+
 Date: 3 December 2026 (Dhaka). Built and tested in a sandboxed build environment.
 
 ## 1. Live parser runs: NOT DONE from the build environment

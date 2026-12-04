@@ -22,7 +22,7 @@ it does not mean a parser has run against it. The live parser run is the
 | BB Monthly Economic Trends workbooks | `pub/monthly/econtrds/statisticaltable.xlsx`; `econdata/time_series_data1972-2024.xlsx` | Links confirmed; **file contents could not be read** by the web reader (binary) | Fully automatable (download); mapping needs one review | Yes (`bb_met_excel`, generic harvester) |
 | BB MFS / digital finance statistics | `econdata/fin_digitalfstat/fin_digitalfstat.xlsx` (from Aug'25) and `fidfs_time_series_data.xlsx` (Dec'18-Jul'25) | Links confirmed, not opened | Fully automatable (likely) | No (Phase 2) |
 | BB Scheduled Bank Statistics | none | Mentioned on the Economic Data page with no link | Manual only (for now) | No |
-| BBS CPI / WRI release | `bbs.portal.gov.bd/pages/static-pages/6922de7a933eb65569e1ae8f` | "Monthly Release on Price & Wage Statistics" with PDF + Excel per month; link targets not visible; month list appeared to end at Feb 2026 | Semi-automatic | Best-effort parser (`bbs_cpi_wri`); MEI is the automated fallback |
+| BBS CPI / WRI release | `bbs.portal.gov.bd/pages/static-pages/6922de7a933eb65569e1ae8f` | "Monthly Release on Price & Wage Statistics" with PDF + Excel per month; link targets not visible; month list appeared to end at Feb 2026 | Semi-automatic | Parser built but **parked**: the host name does not resolve from GitHub (4 Dec). MEI supplies CPI/WRI |
 | MCCI–PEB PMI | not verified | — | Semi-automatic (expected) | No (Phase 2) |
 | National Savings, MoF, NBR | not verified | NSC sales, tax revenue, deficit financing are also in MEI sections 6.1–6.3 | Semi-automatic | No (Phase 2) |
 | World Bank / IMF | documented free JSON APIs | — | Fully automatable | No (Phase 2) |
@@ -42,6 +42,11 @@ it does not mean a parser has run against it. The live parser run is the
   and WRI are guaranteed through the MEI PDF about a month after BBS releases them.
 
 ## Geo-blocking
+
+**Result 4 Dec 2026 (Probe sources workflow):** all bb.org.bd URLs returned HTTP 200 from a GitHub
+runner; no desktop fallback needed. bbs.portal.gov.bd failed name lookup (DNS) from GitHub.
+
+Original note:
 
 Not testable from here. The web-reading tool (servers outside Bangladesh) loaded every
 bb.org.bd page except the remittance HTML page, which is mild evidence that BB does not block

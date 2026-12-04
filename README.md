@@ -5,15 +5,14 @@ every version, and publishes a **Data Refresh Centre** web page your team opens 
 No servers, no paid services, no AI at runtime, no company data.
 
 **What Phase 1 delivers**
-* 12 connected sources (11 Bangladesh Bank / BBS sources + manual inputs), 59 curated indicators,
+* 11 connected sources (10 Bangladesh Bank sources + manual inputs), 64 curated indicators,
   plus every series in BB's Monthly Economic Trends workbooks as raw series for later mapping.
 * Validation, unit normalisation, revision tracking, STALE handling, automatic GitHub Issues.
 * Scheduled GitHub Actions workflow, desktop fallback for Windows, geo-block probe.
 * The Data Refresh Centre page (status of every source + latest figures with source links).
 
-**Read first:** `docs/TEST_LOG.md` — the parsers were written against the live page layouts, but
-they could **not** be run against the live sites from the build environment. Your first job after
-setup is to run the *Live parser test* workflow (step 5 below).
+**Status (4 Dec 2026):** set up and live. All Bangladesh Bank sources work from GitHub's servers;
+see `docs/TEST_LOG.md` for the live test results and the fixes made after them.
 
 ---
 
