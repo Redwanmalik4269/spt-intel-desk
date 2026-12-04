@@ -32,16 +32,21 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
-      - name: Read manual inputs, then export
+      - name: Read manual inputs
         run: |
-          python -m pipeline.run --only manual_inputs --no-export --runner github
-          python -m pipeline.export
-      - name: Commit
+          python -m pipeline.run --only manual_inputs --no-export --runner rebuild
+      - name: Commit, export and push
         run: |
           git config user.name "spt-data-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/master data/state data/refresh_log.csv site/data
-          if git diff --cached --quiet; then echo "Nothing to commit."; exit 0; fi
-          git commit -m "site: rebuild data after config/manual change"
-          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 10; done
+          git add data/master data/state data/refresh_log.csv
+          git diff --cached --quiet || git commit -m "data: manual inputs"
+          for i in 1 2 3 4; do
+            if ! git pull --rebase -X theirs; then git rebase --abort || true; sleep 15; continue; fi
+            python -m pipeline.export
+            git add site/data
+            git diff --cached --quiet || git commit -m "site: rebuild data after config/manual change"
+            if git push; then exit 0; fi
+            sleep 15
+          done
           exit 1

@@ -67,7 +67,11 @@ def main(argv=None) -> int:
     if not p.exists():
         print("No run summary found; nothing to do.")
         return 0
-    summary = json.loads(p.read_text(encoding="utf-8"))
+    try:
+        summary = json.loads(p.read_text(encoding="utf-8"))
+    except ValueError as e:
+        print(f"Run summary unreadable ({e}); nothing to do.")
+        return 0
     label = cfg.get("label", "parser-failure")
     token, repo = os.environ.get("GITHUB_TOKEN"), os.environ.get("GITHUB_REPOSITORY")
     run_url = None

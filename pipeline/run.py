@@ -119,7 +119,7 @@ def main(argv=None) -> int:
     ap.add_argument("--only", nargs="*", help="source_ids to run (ignores schedule and runner)")
     ap.add_argument("--force", action="store_true", help="run every enabled source now")
     ap.add_argument("--backfill", action="store_true", help="ask parsers to fetch history")
-    ap.add_argument("--runner", default=os.environ.get("SPT_RUNNER", "github"), choices=["github", "desktop"])
+    ap.add_argument("--runner", default=os.environ.get("SPT_RUNNER", "github"), choices=["github", "desktop", "rebuild"])
     ap.add_argument("--no-export", action="store_true")
     ap.add_argument("--list", action="store_true")
     ap.add_argument("--strict", action="store_true", help="exit 1 if any source failed")

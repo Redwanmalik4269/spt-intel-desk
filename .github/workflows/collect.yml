@@ -62,7 +62,7 @@ jobs:
           fi
           if [ "$IN_FORCE" = "true" ]; then ARGS+=(--force); fi
           if [ "$IN_BACKFILL" = "true" ]; then ARGS+=(--backfill); fi
-          python -m pipeline.run --runner github "${ARGS[@]}"
+          python -m pipeline.run --runner github --no-export "${ARGS[@]}"
 
       - name: Keep raw downloads for debugging (14 days)
         if: always()
@@ -73,18 +73,23 @@ jobs:
           retention-days: 14
           if-no-files-found: ignore
 
-      - name: Commit and push data
+      - name: Commit, rebuild site data and push
         run: |
           git config user.name "spt-data-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/master data/state data/probe data/refresh_log.csv site/data
-          if git diff --cached --quiet; then echo "No data changes."; exit 0; fi
-          git commit -m "data: scheduled collection $(date -u +%Y-%m-%dT%H:%MZ)"
-          for i in 1 2 3; do
-            git pull --rebase && git push && exit 0
-            sleep 10
+          git add data/master data/state data/probe data/refresh_log.csv
+          git diff --cached --quiet || git commit -m "data: scheduled collection $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3 4; do
+            # If someone pushed meanwhile, replay our commit on top; on a clash our fresh data wins
+            # (database CSVs merge line-by-line via .gitattributes).
+            if ! git pull --rebase -X theirs; then git rebase --abort || true; sleep 15; continue; fi
+            python -m pipeline.export
+            git add site/data
+            git diff --cached --quiet || git commit -m "site: export after collection"
+            if git push; then exit 0; fi
+            sleep 15
           done
-          echo "Push failed after 3 attempts"; exit 1
+          echo "Push failed after 4 attempts"; exit 1
 
       - name: Open or close issues for failing sources
         if: always()
