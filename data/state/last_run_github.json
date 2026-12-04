@@ -1,7 +1,7 @@
 {
-  "run_id": "20261204T0955Z-github",
+  "run_id": "20261204T1038Z-github",
   "runner": "github",
-  "started_at": "2026-12-04T09:55:44Z",
+  "started_at": "2026-12-04T10:38:37Z",
   "sources": {
     "bb_homepage_rates": {
       "status": "SKIPPED",
@@ -43,10 +43,6 @@
       "status": "SKIPPED",
       "reason": "requested"
     },
-    "bbs_cpi_wri": {
-      "status": "SKIPPED",
-      "reason": "requested"
-    },
     "manual_inputs": {
       "status": "NO_CHANGE",
       "error": "",
@@ -57,9 +53,9 @@
       "latest_period": "",
       "warnings": [],
       "consecutive_failures": 0,
-      "duration_s": 0.1
+      "duration_s": 0.0
     }
   },
-  "finished_at": "2026-12-04T09:55:45Z",
+  "finished_at": "2026-12-04T10:38:38Z",
   "http_requests": 0
 }

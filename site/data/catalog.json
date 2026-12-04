@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T09:55:45Z",
+ "generated_at": "2026-12-04T10:38:38Z",
  "categories": {
   "prices": "Prices and wages",
   "policy": "Policy and money market rates",
@@ -550,6 +550,91 @@
    "frequency": "per_auction",
    "unit": "percent",
    "definition": "Floating-rate bond auctions.",
+   "sources": [
+    "bb_tbill"
+   ],
+   "transformations": [
+    "level"
+   ],
+   "modules": [
+    "treasury"
+   ],
+   "decimals": 2
+  },
+  "bgtb_std_2y": {
+   "name": "Standard-tenor yield, 2-year (%)",
+   "category": "treasury",
+   "frequency": "daily",
+   "unit": "percent",
+   "definition": "BB's standard-tenor yield (auction yields mapped to a standard maturity), as shown on the treasury auction page on the retrieval date.",
+   "sources": [
+    "bb_tbill"
+   ],
+   "transformations": [
+    "level"
+   ],
+   "modules": [
+    "treasury"
+   ],
+   "decimals": 2
+  },
+  "bgtb_std_5y": {
+   "name": "Standard-tenor yield, 5-year (%)",
+   "category": "treasury",
+   "frequency": "daily",
+   "unit": "percent",
+   "definition": "As above, 5-year.",
+   "sources": [
+    "bb_tbill"
+   ],
+   "transformations": [
+    "level"
+   ],
+   "modules": [
+    "treasury"
+   ],
+   "decimals": 2
+  },
+  "bgtb_std_10y": {
+   "name": "Standard-tenor yield, 10-year (%)",
+   "category": "treasury",
+   "frequency": "daily",
+   "unit": "percent",
+   "definition": "As above, 10-year.",
+   "sources": [
+    "bb_tbill"
+   ],
+   "transformations": [
+    "level"
+   ],
+   "modules": [
+    "treasury"
+   ],
+   "decimals": 2
+  },
+  "bgtb_std_15y": {
+   "name": "Standard-tenor yield, 15-year (%)",
+   "category": "treasury",
+   "frequency": "daily",
+   "unit": "percent",
+   "definition": "As above, 15-year.",
+   "sources": [
+    "bb_tbill"
+   ],
+   "transformations": [
+    "level"
+   ],
+   "modules": [
+    "treasury"
+   ],
+   "decimals": 2
+  },
+  "bgtb_std_20y": {
+   "name": "Standard-tenor yield, 20-year (%)",
+   "category": "treasury",
+   "frequency": "daily",
+   "unit": "percent",
+   "definition": "As above, 20-year.",
    "sources": [
     "bb_tbill"
    ],

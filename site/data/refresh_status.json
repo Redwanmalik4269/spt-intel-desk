@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-04T09:55:45Z",
- "last_run_finished_at": "2026-12-04T09:55:45Z",
+ "generated_at": "2026-12-04T10:38:38Z",
+ "last_run_finished_at": "2026-12-04T10:38:38Z",
  "runs": {
   "github": {
-   "run_id": "20261204T0955Z-github",
+   "run_id": "20261204T1038Z-github",
    "runner": "github",
-   "started_at": "2026-12-04T09:55:44Z",
+   "started_at": "2026-12-04T10:38:37Z",
    "sources": {
     "bb_homepage_rates": {
      "status": "SKIPPED",
@@ -47,10 +47,6 @@
      "status": "SKIPPED",
      "reason": "requested"
     },
-    "bbs_cpi_wri": {
-     "status": "SKIPPED",
-     "reason": "requested"
-    },
     "manual_inputs": {
      "status": "NO_CHANGE",
      "error": "",
@@ -61,21 +57,21 @@
      "latest_period": "",
      "warnings": [],
      "consecutive_failures": 0,
-     "duration_s": 0.1
+     "duration_s": 0.0
     }
    },
-   "finished_at": "2026-12-04T09:55:45Z",
+   "finished_at": "2026-12-04T10:38:38Z",
    "http_requests": 0
   }
  },
  "counts": {
-  "connected": 12,
+  "connected": 11,
   "ok": 1,
   "needs_review": 0,
   "failed": 0,
   "stale": 0,
-  "never_run": 11,
-  "registered_not_built": 8
+  "never_run": 10,
+  "registered_not_built": 9
  },
  "sources": [
   {
@@ -268,7 +264,12 @@
     "bgtb_10y_cutoff",
     "bgtb_15y_cutoff",
     "bgtb_20y_cutoff",
-    "frtb_3y_cutoff"
+    "frtb_3y_cutoff",
+    "bgtb_std_2y",
+    "bgtb_std_5y",
+    "bgtb_std_10y",
+    "bgtb_std_15y",
+    "bgtb_std_20y"
    ]
   },
   {
@@ -442,13 +443,13 @@
    "format": "xlsx",
    "frequency": "monthly",
    "schedule": "window:1-20",
-   "runner": "github",
+   "runner": "desktop",
    "feasibility": "Semi-automatic",
    "max_age_days": 50,
    "feasibility_reason": "The new BBS portal page lists PDF/Excel per month, but link URLs are hashed and the page may be rendered by JavaScript. Parser is best-effort; the same CPI/WRI figures arrive about a month later through bb_mei (fully automated), which is the fallback.",
-   "live_check": "2026-12-03 Page reachable; shows 'Monthly Release on Price & Wage Statistics' with PDF/Excel per month, but the web reader could not see link targets. The page's month list appeared to stop at February 2026 - BBS may be updating elsewhere.",
-   "connected": true,
-   "health": "NEVER_RUN",
+   "live_check": "2026-12-04 GitHub runner: host name does not resolve (DNS NameResolutionError), so it cannot run on GitHub. Parked: CPI/WRI come from bb_mei. To use it, set enabled: true here and run it on the desktop fallback (runner: desktop, runner_mode: both). Earlier, 2026-12-03 Page reachable; shows 'Monthly Release on Price & Wage Statistics' with PDF/Excel per month, but the web reader could not see link targets. The page's month list appeared to stop at February 2026 - BBS may be updating elsewhere.",
+   "connected": false,
+   "health": "NOT_BUILT",
    "last_status": null,
    "last_success_at": null,
    "last_attempt_at": null,
@@ -664,8 +665,8 @@
    "connected": true,
    "health": "OK",
    "last_status": "NO_CHANGE",
-   "last_success_at": "2026-12-04T09:55:44Z",
-   "last_attempt_at": "2026-12-04T09:55:44Z",
+   "last_success_at": "2026-12-04T10:38:37Z",
+   "last_attempt_at": "2026-12-04T10:38:37Z",
    "latest_period": null,
    "next_expected_release": null,
    "error": null,
@@ -690,6 +691,22 @@
    "rows_rejected": "0",
    "latest_period": "",
    "duration_s": "0.1",
+   "error": ""
+  },
+  {
+   "run_id": "20261204T1038Z-github",
+   "run_time": "2026-12-04T10:38:37Z",
+   "runner": "github",
+   "source_id": "manual_inputs",
+   "status": "NO_CHANGE",
+   "rows_parsed": "0",
+   "rows_added": "0",
+   "rows_revised": "0",
+   "rows_flagged": "0",
+   "rows_unchanged": "0",
+   "rows_rejected": "0",
+   "latest_period": "",
+   "duration_s": "0.0",
    "error": ""
   }
  ],

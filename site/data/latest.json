@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T09:55:45Z",
+ "generated_at": "2026-12-04T10:38:38Z",
  "indicators": [
   {
    "indicator_id": "cpi_general_p2p",
@@ -340,6 +340,61 @@
   {
    "indicator_id": "frtb_3y_cutoff",
    "name": "3-year floating-rate T-bond cut-off yield (%)",
+   "category": "treasury",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_tbill"
+   ]
+  },
+  {
+   "indicator_id": "bgtb_std_2y",
+   "name": "Standard-tenor yield, 2-year (%)",
+   "category": "treasury",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_tbill"
+   ]
+  },
+  {
+   "indicator_id": "bgtb_std_5y",
+   "name": "Standard-tenor yield, 5-year (%)",
+   "category": "treasury",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_tbill"
+   ]
+  },
+  {
+   "indicator_id": "bgtb_std_10y",
+   "name": "Standard-tenor yield, 10-year (%)",
+   "category": "treasury",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_tbill"
+   ]
+  },
+  {
+   "indicator_id": "bgtb_std_15y",
+   "name": "Standard-tenor yield, 15-year (%)",
+   "category": "treasury",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_tbill"
+   ]
+  },
+  {
+   "indicator_id": "bgtb_std_20y",
+   "name": "Standard-tenor yield, 20-year (%)",
    "category": "treasury",
    "unit": "percent",
    "decimals": 2,
