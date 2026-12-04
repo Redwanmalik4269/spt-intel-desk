@@ -1,7 +1,7 @@
 {
-  "run_id": "20261204T1115Z-rebuild",
+  "run_id": "20261204T1138Z-rebuild",
   "runner": "rebuild",
-  "started_at": "2026-12-04T11:15:56Z",
+  "started_at": "2026-12-04T11:38:26Z",
   "sources": {
     "bb_homepage_rates": {
       "status": "SKIPPED",
@@ -49,9 +49,189 @@
       "latest_period": "",
       "warnings": [],
       "consecutive_failures": 0,
-      "duration_s": 0.1
+      "duration_s": 0.0
+    },
+    "bb_nsdp_nag": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bb_nsdp_cpi": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bb_nsdp_cgo": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bb_nsdp_cgd": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bb_nsdp_dcs": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bb_nsdp_cbs": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bb_nsdp_inr": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bb_nsdp_spi": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bb_nsdp_bop6": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bb_nsdp_exd": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bb_nsdp_ora": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bb_nsdp_mt": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bb_nsdp_iip6": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bb_nsdp_exr": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bb_nsdp_pi": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bb_nsdp_lmi": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bb_nsdp_ppi": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bb_nsdp_fsd": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bb_nsdp_fs2": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bb_nsdp_woe": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bb_nsdp_pop": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bb_nsdp_sei": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bb_nsdp_bopanltcl": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bb_nsdp_5sr": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bb_nsdp_fas": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bb_nsdp_ir": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bb_nsdp_remit": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bbh_bankdeposit": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bbh_moneysupply": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bbh_monetarysurvey": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bbh_inflation": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bbh_nationalincome": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bbh_bop": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bbh_bop_service": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bbh_bop_exp": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bbh_bop_imp": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bbh_bop_remit": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bbh_debtserv": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bb_inst_rates_bank": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bb_inst_rates_nbfi": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bb_fx_interbank": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bb_fx_auction": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bb_fx_refrate": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bb_mmrr": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bb_remit_html": {
+      "status": "SKIPPED",
+      "reason": "requested"
     }
   },
-  "finished_at": "2026-12-04T11:15:57Z",
+  "finished_at": "2026-12-04T11:38:27Z",
   "http_requests": 0
 }
