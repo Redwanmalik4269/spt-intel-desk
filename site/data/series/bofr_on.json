@@ -1,0 +1,18 @@
+{
+ "indicator_id": "bofr_on",
+ "name": "BOFR overnight (%)",
+ "unit": "percent",
+ "frequency": "daily",
+ "decimals": 2,
+ "definition": "Bangladesh Overnight Financing Rate.",
+ "points": [
+  [
+   "2026-12-03",
+   9.34,
+   "VERIFIED",
+   "bb_homepage_rates"
+  ]
+ ],
+ "transformations": {},
+ "generated_at": "2026-12-04T11:14:06Z"
+}

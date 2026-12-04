@@ -1,0 +1,18 @@
+{
+ "indicator_id": "bgtb_10y_cutoff",
+ "name": "BGTB ~10-year bucket cut-off yield (%)",
+ "unit": "percent",
+ "frequency": "per_auction",
+ "decimals": 2,
+ "definition": "As above, ~10-year remaining maturity bucket.",
+ "points": [
+  [
+   "2026-11-18",
+   9.33,
+   "VERIFIED",
+   "bb_tbill"
+  ]
+ ],
+ "transformations": {},
+ "generated_at": "2026-12-04T11:14:06Z"
+}

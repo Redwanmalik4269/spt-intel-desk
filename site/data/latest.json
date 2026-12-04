@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T10:42:00Z",
+ "generated_at": "2026-12-04T11:14:06Z",
  "indicators": [
   {
    "indicator_id": "cpi_general_p2p",
@@ -7,11 +7,33 @@
    "category": "prices",
    "unit": "percent",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "monthly",
+   "period_date": "2026-10-31",
+   "value": 8.27,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_mei",
+   "source_url": "https://www.bb.org.bd/pub/monthly/selectedecooind/2026_october.pdf",
+   "release_date": null,
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "MEI October 2026 edition",
+   "original_value": "8.27",
+   "original_unit": "percent",
+   "previous": {
+    "period_date": "2026-09-30",
+    "value": 8.34
+   },
+   "change": -0.07,
+   "days_since_retrieved": 0,
+   "period_age_days": 34,
+   "gaps": [],
+   "n_points": 16,
    "sources": [
     "bbs_cpi_wri",
     "bb_mei"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "cpi_food_p2p",
@@ -19,11 +41,33 @@
    "category": "prices",
    "unit": "percent",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "monthly",
+   "period_date": "2026-10-31",
+   "value": 6.4,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_mei",
+   "source_url": "https://www.bb.org.bd/pub/monthly/selectedecooind/2026_october.pdf",
+   "release_date": null,
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "MEI October 2026 edition",
+   "original_value": "6.4",
+   "original_unit": "percent",
+   "previous": {
+    "period_date": "2026-09-30",
+    "value": 7.22
+   },
+   "change": -0.82,
+   "days_since_retrieved": 0,
+   "period_age_days": 34,
+   "gaps": [],
+   "n_points": 16,
    "sources": [
     "bbs_cpi_wri",
     "bb_mei"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "cpi_nonfood_p2p",
@@ -31,11 +75,33 @@
    "category": "prices",
    "unit": "percent",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "monthly",
+   "period_date": "2026-10-31",
+   "value": 9.89,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_mei",
+   "source_url": "https://www.bb.org.bd/pub/monthly/selectedecooind/2026_october.pdf",
+   "release_date": null,
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "MEI October 2026 edition",
+   "original_value": "9.89",
+   "original_unit": "percent",
+   "previous": {
+    "period_date": "2026-09-30",
+    "value": 9.3
+   },
+   "change": 0.59,
+   "days_since_retrieved": 0,
+   "period_age_days": 34,
+   "gaps": [],
+   "n_points": 16,
    "sources": [
     "bbs_cpi_wri",
     "bb_mei"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "cpi_general_12ma",
@@ -43,11 +109,33 @@
    "category": "prices",
    "unit": "percent",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "monthly",
+   "period_date": "2026-10-31",
+   "value": 8.66,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_mei",
+   "source_url": "https://www.bb.org.bd/pub/monthly/selectedecooind/2026_october.pdf",
+   "release_date": null,
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "MEI October 2026 edition",
+   "original_value": "8.66",
+   "original_unit": "percent",
+   "previous": {
+    "period_date": "2026-09-30",
+    "value": 8.65
+   },
+   "change": 0.01,
+   "days_since_retrieved": 0,
+   "period_age_days": 34,
+   "gaps": [],
+   "n_points": 16,
    "sources": [
     "bbs_cpi_wri",
     "bb_mei"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "cpi_food_12ma",
@@ -55,10 +143,32 @@
    "category": "prices",
    "unit": "percent",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "monthly",
+   "period_date": "2026-10-31",
+   "value": 7.86,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_mei",
+   "source_url": "https://www.bb.org.bd/pub/monthly/selectedecooind/2026_october.pdf",
+   "release_date": null,
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "MEI October 2026 edition",
+   "original_value": "7.86",
+   "original_unit": "percent",
+   "previous": {
+    "period_date": "2026-09-30",
+    "value": 7.93
+   },
+   "change": -0.07,
+   "days_since_retrieved": 0,
+   "period_age_days": 34,
+   "gaps": [],
+   "n_points": 16,
    "sources": [
     "bb_mei"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "cpi_nonfood_12ma",
@@ -66,10 +176,32 @@
    "category": "prices",
    "unit": "percent",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "monthly",
+   "period_date": "2026-10-31",
+   "value": 9.32,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_mei",
+   "source_url": "https://www.bb.org.bd/pub/monthly/selectedecooind/2026_october.pdf",
+   "release_date": null,
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "MEI October 2026 edition",
+   "original_value": "9.32",
+   "original_unit": "percent",
+   "previous": {
+    "period_date": "2026-09-30",
+    "value": 9.26
+   },
+   "change": 0.06,
+   "days_since_retrieved": 0,
+   "period_age_days": 34,
+   "gaps": [],
+   "n_points": 16,
    "sources": [
     "bb_mei"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "cpi_general_index",
@@ -77,10 +209,32 @@
    "category": "prices",
    "unit": "index",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "monthly",
+   "period_date": "2026-10-31",
+   "value": 156.13,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_mei",
+   "source_url": "https://www.bb.org.bd/pub/monthly/selectedecooind/2026_october.pdf",
+   "release_date": null,
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "MEI October 2026 edition",
+   "original_value": "156.13",
+   "original_unit": "index",
+   "previous": {
+    "period_date": "2026-09-30",
+    "value": 153.33
+   },
+   "change": 2.8,
+   "days_since_retrieved": 0,
+   "period_age_days": 34,
+   "gaps": [],
+   "n_points": 16,
    "sources": [
     "bb_mei"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "wri_growth_p2p",
@@ -88,11 +242,33 @@
    "category": "prices",
    "unit": "percent",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "monthly",
+   "period_date": "2026-10-31",
+   "value": 7.63,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_mei",
+   "source_url": "https://www.bb.org.bd/pub/monthly/selectedecooind/2026_october.pdf",
+   "release_date": null,
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "MEI October 2026 edition",
+   "original_value": "7.63",
+   "original_unit": "percent",
+   "previous": {
+    "period_date": "2026-09-30",
+    "value": 7.9
+   },
+   "change": -0.27,
+   "days_since_retrieved": 0,
+   "period_age_days": 34,
+   "gaps": [],
+   "n_points": 16,
    "sources": [
     "bbs_cpi_wri",
     "bb_mei"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "wri_index",
@@ -100,10 +276,32 @@
    "category": "prices",
    "unit": "index",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "monthly",
+   "period_date": "2026-10-31",
+   "value": 142.29,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_mei",
+   "source_url": "https://www.bb.org.bd/pub/monthly/selectedecooind/2026_october.pdf",
+   "release_date": null,
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "MEI October 2026 edition",
+   "original_value": "142.29",
+   "original_unit": "index",
+   "previous": {
+    "period_date": "2026-09-30",
+    "value": 141.27
+   },
+   "change": 1.02,
+   "days_since_retrieved": 0,
+   "period_age_days": 34,
+   "gaps": [],
+   "n_points": 16,
    "sources": [
     "bb_mei"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "policy_rate_repo",
@@ -111,10 +309,29 @@
    "category": "policy",
    "unit": "percent",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "on_change",
+   "period_date": "2026-12-04",
+   "value": 9.5,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_homepage_rates",
+   "source_url": "https://www.bb.org.bd/en/index.php",
+   "release_date": null,
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "rate in force on retrieval date; page label 'last update 15.02.2026'",
+   "original_value": "9.5",
+   "original_unit": "percent",
+   "previous": null,
+   "change": null,
+   "days_since_retrieved": 0,
+   "period_age_days": 0,
+   "gaps": [],
+   "n_points": 1,
    "sources": [
     "bb_homepage_rates"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "policy_rate_slf",
@@ -122,10 +339,29 @@
    "category": "policy",
    "unit": "percent",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "on_change",
+   "period_date": "2026-12-04",
+   "value": 11.0,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_homepage_rates",
+   "source_url": "https://www.bb.org.bd/en/index.php",
+   "release_date": null,
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "rate in force on retrieval date; page label 'last update 15.02.2026'",
+   "original_value": "11",
+   "original_unit": "percent",
+   "previous": null,
+   "change": null,
+   "days_since_retrieved": 0,
+   "period_age_days": 0,
+   "gaps": [],
+   "n_points": 1,
    "sources": [
     "bb_homepage_rates"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "policy_rate_sdf",
@@ -133,10 +369,29 @@
    "category": "policy",
    "unit": "percent",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "on_change",
+   "period_date": "2026-12-04",
+   "value": 7.5,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_homepage_rates",
+   "source_url": "https://www.bb.org.bd/en/index.php",
+   "release_date": null,
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "rate in force on retrieval date; page label 'last update 15.02.2026'",
+   "original_value": "7.5",
+   "original_unit": "percent",
+   "previous": null,
+   "change": null,
+   "days_since_retrieved": 0,
+   "period_age_days": 0,
+   "gaps": [],
+   "n_points": 1,
    "sources": [
     "bb_homepage_rates"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "bank_rate",
@@ -144,10 +399,29 @@
    "category": "policy",
    "unit": "percent",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "on_change",
+   "period_date": "2026-12-04",
+   "value": 4.0,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_homepage_rates",
+   "source_url": "https://www.bb.org.bd/en/index.php",
+   "release_date": null,
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "rate in force on retrieval date; page label 'last update 15.02.2026'",
+   "original_value": "4",
+   "original_unit": "percent",
+   "previous": null,
+   "change": null,
+   "days_since_retrieved": 0,
+   "period_age_days": 0,
+   "gaps": [],
+   "n_points": 1,
    "sources": [
     "bb_homepage_rates"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "call_money_war_daily",
@@ -155,10 +429,29 @@
    "category": "policy",
    "unit": "percent",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "daily",
+   "period_date": "2026-12-03",
+   "value": 9.29,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_homepage_rates",
+   "source_url": "https://www.bb.org.bd/en/index.php",
+   "release_date": "2026-12-03",
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "",
+   "original_value": "9.29",
+   "original_unit": "percent",
+   "previous": null,
+   "change": null,
+   "days_since_retrieved": 0,
+   "period_age_days": 1,
+   "gaps": [],
+   "n_points": 1,
    "sources": [
     "bb_homepage_rates"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "dommr_on",
@@ -166,10 +459,29 @@
    "category": "policy",
    "unit": "percent",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "daily",
+   "period_date": "2026-12-03",
+   "value": 9.26,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_homepage_rates",
+   "source_url": "https://www.bb.org.bd/en/index.php",
+   "release_date": "2026-12-03",
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "",
+   "original_value": "9.26",
+   "original_unit": "percent",
+   "previous": null,
+   "change": null,
+   "days_since_retrieved": 0,
+   "period_age_days": 1,
+   "gaps": [],
+   "n_points": 1,
    "sources": [
     "bb_homepage_rates"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "bofr_on",
@@ -177,10 +489,29 @@
    "category": "policy",
    "unit": "percent",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "daily",
+   "period_date": "2026-12-03",
+   "value": 9.34,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_homepage_rates",
+   "source_url": "https://www.bb.org.bd/en/index.php",
+   "release_date": "2026-12-03",
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "",
+   "original_value": "9.34",
+   "original_unit": "percent",
+   "previous": null,
+   "change": null,
+   "days_since_retrieved": 0,
+   "period_age_days": 1,
+   "gaps": [],
+   "n_points": 1,
    "sources": [
     "bb_homepage_rates"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "call_on_avg",
@@ -188,10 +519,29 @@
    "category": "policy",
    "unit": "percent",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "daily",
+   "period_date": "2026-12-03",
+   "value": 9.29,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_call_money",
+   "source_url": "https://www.bb.org.bd/en/index.php/monetaryactivity/call_money_market",
+   "release_date": "2026-12-03",
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "",
+   "original_value": "9.29",
+   "original_unit": "percent",
+   "previous": null,
+   "change": null,
+   "days_since_retrieved": 0,
+   "period_age_days": 1,
+   "gaps": [],
+   "n_points": 1,
    "sources": [
     "bb_call_money"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "call_on_high",
@@ -199,10 +549,29 @@
    "category": "policy",
    "unit": "percent",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "daily",
+   "period_date": "2026-12-03",
+   "value": 11.0,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_call_money",
+   "source_url": "https://www.bb.org.bd/en/index.php/monetaryactivity/call_money_market",
+   "release_date": "2026-12-03",
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "",
+   "original_value": "11",
+   "original_unit": "percent",
+   "previous": null,
+   "change": null,
+   "days_since_retrieved": 0,
+   "period_age_days": 1,
+   "gaps": [],
+   "n_points": 1,
    "sources": [
     "bb_call_money"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "call_on_low",
@@ -210,10 +579,29 @@
    "category": "policy",
    "unit": "percent",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "daily",
+   "period_date": "2026-12-03",
+   "value": 9.15,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_call_money",
+   "source_url": "https://www.bb.org.bd/en/index.php/monetaryactivity/call_money_market",
+   "release_date": "2026-12-03",
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "",
+   "original_value": "9.15",
+   "original_unit": "percent",
+   "previous": null,
+   "change": null,
+   "days_since_retrieved": 0,
+   "period_age_days": 1,
+   "gaps": [],
+   "n_points": 1,
    "sources": [
     "bb_call_money"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "call_on_volume",
@@ -221,10 +609,29 @@
    "category": "policy",
    "unit": "bdt_bn",
    "decimals": 1,
-   "status": "NO_DATA",
+   "frequency": "daily",
+   "period_date": "2026-12-03",
+   "value": 43.7791,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_call_money",
+   "source_url": "https://www.bb.org.bd/en/index.php/monetaryactivity/call_money_market",
+   "release_date": "2026-12-03",
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "",
+   "original_value": "4377.91",
+   "original_unit": "crore_bdt",
+   "previous": null,
+   "change": null,
+   "days_since_retrieved": 0,
+   "period_age_days": 1,
+   "gaps": [],
+   "n_points": 1,
    "sources": [
     "bb_call_money"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "call_money_wavg_m",
@@ -232,11 +639,36 @@
    "category": "policy",
    "unit": "percent",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "monthly",
+   "period_date": "2026-10-31",
+   "value": 8.6,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_mei",
+   "source_url": "https://www.bb.org.bd/pub/monthly/selectedecooind/2026_october.pdf",
+   "release_date": null,
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "MEI October 2026 edition",
+   "original_value": "8.6",
+   "original_unit": "percent",
+   "previous": {
+    "period_date": "2026-09-30",
+    "value": 8.84
+   },
+   "change": -0.24,
+   "days_since_retrieved": 0,
+   "period_age_days": 34,
+   "gaps": [
+    "2025-11",
+    "2025-12"
+   ],
+   "n_points": 20,
    "sources": [
     "bb_interest_rates",
     "bb_mei"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "tbill_14d_cutoff",
@@ -244,10 +676,29 @@
    "category": "treasury",
    "unit": "percent",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "per_auction",
+   "period_date": "2026-10-29",
+   "value": 8.9707,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_tbill",
+   "source_url": "https://www.bb.org.bd/en/index.php/monetaryactivity/treasury",
+   "release_date": "2026-10-29",
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "auction(s): 14 days T.Bill",
+   "original_value": "8.9707",
+   "original_unit": "percent",
+   "previous": null,
+   "change": null,
+   "days_since_retrieved": 0,
+   "period_age_days": 36,
+   "gaps": [],
+   "n_points": 1,
    "sources": [
     "bb_tbill"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "tbill_91d_cutoff",
@@ -255,10 +706,29 @@
    "category": "treasury",
    "unit": "percent",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "per_auction",
+   "period_date": "2026-11-30",
+   "value": 8.1193,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_tbill",
+   "source_url": "https://www.bb.org.bd/en/index.php/monetaryactivity/treasury",
+   "release_date": "2026-11-30",
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "auction(s): 91 days T.Bill",
+   "original_value": "8.1193",
+   "original_unit": "percent",
+   "previous": null,
+   "change": null,
+   "days_since_retrieved": 0,
+   "period_age_days": 4,
+   "gaps": [],
+   "n_points": 1,
    "sources": [
     "bb_tbill"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "tbill_182d_cutoff",
@@ -266,10 +736,29 @@
    "category": "treasury",
    "unit": "percent",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "per_auction",
+   "period_date": "2026-11-30",
+   "value": 8.39,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_tbill",
+   "source_url": "https://www.bb.org.bd/en/index.php/monetaryactivity/treasury",
+   "release_date": "2026-11-30",
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "auction(s): 182 days T.Bill",
+   "original_value": "8.39",
+   "original_unit": "percent",
+   "previous": null,
+   "change": null,
+   "days_since_retrieved": 0,
+   "period_age_days": 4,
+   "gaps": [],
+   "n_points": 1,
    "sources": [
     "bb_tbill"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "tbill_364d_cutoff",
@@ -277,10 +766,29 @@
    "category": "treasury",
    "unit": "percent",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "per_auction",
+   "period_date": "2026-11-30",
+   "value": 8.4298,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_tbill",
+   "source_url": "https://www.bb.org.bd/en/index.php/monetaryactivity/treasury",
+   "release_date": "2026-11-30",
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "auction(s): 364 days T.Bill",
+   "original_value": "8.4298",
+   "original_unit": "percent",
+   "previous": null,
+   "change": null,
+   "days_since_retrieved": 0,
+   "period_age_days": 4,
+   "gaps": [],
+   "n_points": 1,
    "sources": [
     "bb_tbill"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "bgtb_2y_cutoff",
@@ -288,10 +796,29 @@
    "category": "treasury",
    "unit": "percent",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "per_auction",
+   "period_date": "2026-12-02",
+   "value": 8.3499,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_tbill",
+   "source_url": "https://www.bb.org.bd/en/index.php/monetaryactivity/treasury",
+   "release_date": "2026-12-02",
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "auction(s): 10yr T.Bond",
+   "original_value": "8.3499",
+   "original_unit": "percent",
+   "previous": null,
+   "change": null,
+   "days_since_retrieved": 0,
+   "period_age_days": 2,
+   "gaps": [],
+   "n_points": 1,
    "sources": [
     "bb_tbill"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "bgtb_5y_cutoff",
@@ -299,10 +826,29 @@
    "category": "treasury",
    "unit": "percent",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "per_auction",
+   "period_date": "2026-11-11",
+   "value": 8.375,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_tbill",
+   "source_url": "https://www.bb.org.bd/en/index.php/monetaryactivity/treasury",
+   "release_date": "2026-11-11",
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "auction(s): 10yr T.Bond",
+   "original_value": "8.375",
+   "original_unit": "percent",
+   "previous": null,
+   "change": null,
+   "days_since_retrieved": 0,
+   "period_age_days": 23,
+   "gaps": [],
+   "n_points": 1,
    "sources": [
     "bb_tbill"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "bgtb_10y_cutoff",
@@ -310,10 +856,29 @@
    "category": "treasury",
    "unit": "percent",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "per_auction",
+   "period_date": "2026-11-18",
+   "value": 9.33,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_tbill",
+   "source_url": "https://www.bb.org.bd/en/index.php/monetaryactivity/treasury",
+   "release_date": "2026-11-18",
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "auction(s): 15yr T.Bond",
+   "original_value": "9.33",
+   "original_unit": "percent",
+   "previous": null,
+   "change": null,
+   "days_since_retrieved": 0,
+   "period_age_days": 16,
+   "gaps": [],
+   "n_points": 1,
    "sources": [
     "bb_tbill"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "bgtb_15y_cutoff",
@@ -321,10 +886,29 @@
    "category": "treasury",
    "unit": "percent",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "per_auction",
+   "period_date": "2026-11-25",
+   "value": 9.568,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_tbill",
+   "source_url": "https://www.bb.org.bd/en/index.php/monetaryactivity/treasury",
+   "release_date": "2026-11-25",
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "auction(s): 20yr T.Bond",
+   "original_value": "9.568",
+   "original_unit": "percent",
+   "previous": null,
+   "change": null,
+   "days_since_retrieved": 0,
+   "period_age_days": 9,
+   "gaps": [],
+   "n_points": 1,
    "sources": [
     "bb_tbill"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "bgtb_20y_cutoff",
@@ -332,10 +916,29 @@
    "category": "treasury",
    "unit": "percent",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "per_auction",
+   "period_date": "2026-11-25",
+   "value": 9.6,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_tbill",
+   "source_url": "https://www.bb.org.bd/en/index.php/monetaryactivity/treasury",
+   "release_date": "2026-11-25",
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "auction(s): 20yr T.Bond",
+   "original_value": "9.6",
+   "original_unit": "percent",
+   "previous": null,
+   "change": null,
+   "days_since_retrieved": 0,
+   "period_age_days": 9,
+   "gaps": [],
+   "n_points": 1,
    "sources": [
     "bb_tbill"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "frtb_3y_cutoff",
@@ -343,10 +946,29 @@
    "category": "treasury",
    "unit": "percent",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "per_auction",
+   "period_date": "2026-12-02",
+   "value": 9.0,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_tbill",
+   "source_url": "https://www.bb.org.bd/en/index.php/monetaryactivity/treasury",
+   "release_date": "2026-12-02",
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "auction(s): 3yr FRT.Bond",
+   "original_value": "9",
+   "original_unit": "percent",
+   "previous": null,
+   "change": null,
+   "days_since_retrieved": 0,
+   "period_age_days": 2,
+   "gaps": [],
+   "n_points": 1,
    "sources": [
     "bb_tbill"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "bgtb_std_2y",
@@ -354,10 +976,29 @@
    "category": "treasury",
    "unit": "percent",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "daily",
+   "period_date": "2026-12-04",
+   "value": 8.35,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_tbill",
+   "source_url": "https://www.bb.org.bd/en/index.php/monetaryactivity/treasury",
+   "release_date": null,
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "BB standard-tenor yield as shown on retrieval date",
+   "original_value": "8.35",
+   "original_unit": "percent",
+   "previous": null,
+   "change": null,
+   "days_since_retrieved": 0,
+   "period_age_days": 0,
+   "gaps": [],
+   "n_points": 1,
    "sources": [
     "bb_tbill"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "bgtb_std_5y",
@@ -365,10 +1006,29 @@
    "category": "treasury",
    "unit": "percent",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "daily",
+   "period_date": "2026-12-04",
+   "value": 8.22,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_tbill",
+   "source_url": "https://www.bb.org.bd/en/index.php/monetaryactivity/treasury",
+   "release_date": null,
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "BB standard-tenor yield as shown on retrieval date",
+   "original_value": "8.22",
+   "original_unit": "percent",
+   "previous": null,
+   "change": null,
+   "days_since_retrieved": 0,
+   "period_age_days": 0,
+   "gaps": [],
+   "n_points": 1,
    "sources": [
     "bb_tbill"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "bgtb_std_10y",
@@ -376,10 +1036,29 @@
    "category": "treasury",
    "unit": "percent",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "daily",
+   "period_date": "2026-12-04",
+   "value": 9.32,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_tbill",
+   "source_url": "https://www.bb.org.bd/en/index.php/monetaryactivity/treasury",
+   "release_date": null,
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "BB standard-tenor yield as shown on retrieval date",
+   "original_value": "9.32",
+   "original_unit": "percent",
+   "previous": null,
+   "change": null,
+   "days_since_retrieved": 0,
+   "period_age_days": 0,
+   "gaps": [],
+   "n_points": 1,
    "sources": [
     "bb_tbill"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "bgtb_std_15y",
@@ -387,10 +1066,29 @@
    "category": "treasury",
    "unit": "percent",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "daily",
+   "period_date": "2026-12-04",
+   "value": 9.55,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_tbill",
+   "source_url": "https://www.bb.org.bd/en/index.php/monetaryactivity/treasury",
+   "release_date": null,
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "BB standard-tenor yield as shown on retrieval date",
+   "original_value": "9.55",
+   "original_unit": "percent",
+   "previous": null,
+   "change": null,
+   "days_since_retrieved": 0,
+   "period_age_days": 0,
+   "gaps": [],
+   "n_points": 1,
    "sources": [
     "bb_tbill"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "bgtb_std_20y",
@@ -398,10 +1096,29 @@
    "category": "treasury",
    "unit": "percent",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "daily",
+   "period_date": "2026-12-04",
+   "value": 9.61,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_tbill",
+   "source_url": "https://www.bb.org.bd/en/index.php/monetaryactivity/treasury",
+   "release_date": null,
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "BB standard-tenor yield as shown on retrieval date",
+   "original_value": "9.61",
+   "original_unit": "percent",
+   "previous": null,
+   "change": null,
+   "days_since_retrieved": 0,
+   "period_age_days": 0,
+   "gaps": [],
+   "n_points": 1,
    "sources": [
     "bb_tbill"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "tbill_14d_wavg_m",
@@ -409,10 +1126,47 @@
    "category": "treasury",
    "unit": "percent",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "monthly",
+   "period_date": "2026-10-31",
+   "value": 8.83,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_mei",
+   "source_url": "https://www.bb.org.bd/pub/monthly/selectedecooind/2026_october.pdf",
+   "release_date": null,
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "MEI October 2026 edition",
+   "original_value": "8.83",
+   "original_unit": "percent",
+   "previous": {
+    "period_date": "2025-09-30",
+    "value": 10.05
+   },
+   "change": -1.22,
+   "days_since_retrieved": 0,
+   "period_age_days": 34,
+   "gaps": [
+    "2025-02",
+    "2025-04",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09"
+   ],
+   "n_points": 8,
    "sources": [
     "bb_mei"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "tbill_91d_wavg_m",
@@ -420,10 +1174,47 @@
    "category": "treasury",
    "unit": "percent",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "monthly",
+   "period_date": "2026-10-31",
+   "value": 8.1,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_mei",
+   "source_url": "https://www.bb.org.bd/pub/monthly/selectedecooind/2026_october.pdf",
+   "release_date": null,
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "MEI October 2026 edition",
+   "original_value": "8.1",
+   "original_unit": "percent",
+   "previous": {
+    "period_date": "2025-09-30",
+    "value": 9.96
+   },
+   "change": -1.86,
+   "days_since_retrieved": 0,
+   "period_age_days": 34,
+   "gaps": [
+    "2025-02",
+    "2025-04",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09"
+   ],
+   "n_points": 8,
    "sources": [
     "bb_mei"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "tbill_182d_wavg_m",
@@ -431,10 +1222,47 @@
    "category": "treasury",
    "unit": "percent",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "monthly",
+   "period_date": "2026-10-31",
+   "value": 8.3,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_mei",
+   "source_url": "https://www.bb.org.bd/pub/monthly/selectedecooind/2026_october.pdf",
+   "release_date": null,
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "MEI October 2026 edition",
+   "original_value": "8.3",
+   "original_unit": "percent",
+   "previous": {
+    "period_date": "2025-09-30",
+    "value": 9.93
+   },
+   "change": -1.63,
+   "days_since_retrieved": 0,
+   "period_age_days": 34,
+   "gaps": [
+    "2025-02",
+    "2025-04",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09"
+   ],
+   "n_points": 8,
    "sources": [
     "bb_mei"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "tbill_364d_wavg_m",
@@ -442,10 +1270,47 @@
    "category": "treasury",
    "unit": "percent",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "monthly",
+   "period_date": "2026-10-31",
+   "value": 8.41,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_mei",
+   "source_url": "https://www.bb.org.bd/pub/monthly/selectedecooind/2026_october.pdf",
+   "release_date": null,
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "MEI October 2026 edition",
+   "original_value": "8.41",
+   "original_unit": "percent",
+   "previous": {
+    "period_date": "2025-09-30",
+    "value": 9.88
+   },
+   "change": -1.47,
+   "days_since_retrieved": 0,
+   "period_age_days": 34,
+   "gaps": [
+    "2025-02",
+    "2025-04",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09"
+   ],
+   "n_points": 8,
    "sources": [
     "bb_mei"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "bgtb_2y_wavg_m",
@@ -453,10 +1318,47 @@
    "category": "treasury",
    "unit": "percent",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "monthly",
+   "period_date": "2026-10-31",
+   "value": 8.21,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_mei",
+   "source_url": "https://www.bb.org.bd/pub/monthly/selectedecooind/2026_october.pdf",
+   "release_date": null,
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "MEI October 2026 edition",
+   "original_value": "8.21",
+   "original_unit": "percent",
+   "previous": {
+    "period_date": "2025-09-30",
+    "value": 10.06
+   },
+   "change": -1.85,
+   "days_since_retrieved": 0,
+   "period_age_days": 34,
+   "gaps": [
+    "2025-02",
+    "2025-04",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09"
+   ],
+   "n_points": 8,
    "sources": [
     "bb_mei"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "bgtb_5y_wavg_m",
@@ -464,10 +1366,47 @@
    "category": "treasury",
    "unit": "percent",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "monthly",
+   "period_date": "2026-10-31",
+   "value": 8.34,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_mei",
+   "source_url": "https://www.bb.org.bd/pub/monthly/selectedecooind/2026_october.pdf",
+   "release_date": null,
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "MEI October 2026 edition",
+   "original_value": "8.34",
+   "original_unit": "percent",
+   "previous": {
+    "period_date": "2025-09-30",
+    "value": 10.01
+   },
+   "change": -1.67,
+   "days_since_retrieved": 0,
+   "period_age_days": 34,
+   "gaps": [
+    "2025-02",
+    "2025-04",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09"
+   ],
+   "n_points": 8,
    "sources": [
     "bb_mei"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "bgtb_10y_wavg_m",
@@ -475,10 +1414,47 @@
    "category": "treasury",
    "unit": "percent",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "monthly",
+   "period_date": "2026-10-31",
+   "value": 9.18,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_mei",
+   "source_url": "https://www.bb.org.bd/pub/monthly/selectedecooind/2026_october.pdf",
+   "release_date": null,
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "MEI October 2026 edition",
+   "original_value": "9.18",
+   "original_unit": "percent",
+   "previous": {
+    "period_date": "2025-09-30",
+    "value": 9.86
+   },
+   "change": -0.68,
+   "days_since_retrieved": 0,
+   "period_age_days": 34,
+   "gaps": [
+    "2025-02",
+    "2025-04",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09"
+   ],
+   "n_points": 8,
    "sources": [
     "bb_mei"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "bgtb_15y_wavg_m",
@@ -486,10 +1462,47 @@
    "category": "treasury",
    "unit": "percent",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "monthly",
+   "period_date": "2026-10-31",
+   "value": 9.32,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_mei",
+   "source_url": "https://www.bb.org.bd/pub/monthly/selectedecooind/2026_october.pdf",
+   "release_date": null,
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "MEI October 2026 edition",
+   "original_value": "9.32",
+   "original_unit": "percent",
+   "previous": {
+    "period_date": "2025-09-30",
+    "value": 9.6
+   },
+   "change": -0.28,
+   "days_since_retrieved": 0,
+   "period_age_days": 34,
+   "gaps": [
+    "2025-02",
+    "2025-04",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09"
+   ],
+   "n_points": 8,
    "sources": [
     "bb_mei"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "bgtb_20y_wavg_m",
@@ -497,10 +1510,47 @@
    "category": "treasury",
    "unit": "percent",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "monthly",
+   "period_date": "2026-10-31",
+   "value": 9.31,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_mei",
+   "source_url": "https://www.bb.org.bd/pub/monthly/selectedecooind/2026_october.pdf",
+   "release_date": null,
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "MEI October 2026 edition",
+   "original_value": "9.31",
+   "original_unit": "percent",
+   "previous": {
+    "period_date": "2025-09-30",
+    "value": 9.64
+   },
+   "change": -0.33,
+   "days_since_retrieved": 0,
+   "period_age_days": 34,
+   "gaps": [
+    "2025-02",
+    "2025-04",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09"
+   ],
+   "n_points": 8,
    "sources": [
     "bb_mei"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "fx_usd_bdt_war",
@@ -508,10 +1558,32 @@
    "category": "fx",
    "unit": "bdt_per_usd",
    "decimals": 4,
-   "status": "NO_DATA",
+   "frequency": "daily",
+   "period_date": "2026-12-03",
+   "value": 124.75,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_fx",
+   "source_url": "https://www.bb.org.bd/en/index.php/econdata/exchangerate",
+   "release_date": "2026-12-03",
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "BB Exchange Rate of Taka page; bid/ask/WAR as published: [124.75, 124.75, 124.75]",
+   "original_value": "124.75",
+   "original_unit": "bdt_per_usd",
+   "previous": {
+    "period_date": "2026-12-02",
+    "value": 124.75
+   },
+   "change": 0.0,
+   "days_since_retrieved": 0,
+   "period_age_days": 1,
+   "gaps": [],
+   "n_points": 44,
    "sources": [
     "bb_fx"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "fx_usd_bdt_reference",
@@ -519,10 +1591,29 @@
    "category": "fx",
    "unit": "bdt_per_usd",
    "decimals": 4,
-   "status": "NO_DATA",
+   "frequency": "daily",
+   "period_date": "2026-12-02",
+   "value": 125.697,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_homepage_rates",
+   "source_url": "https://www.bb.org.bd/en/index.php",
+   "release_date": "2026-12-02",
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "FX market spot reference rate as shown on BB home page",
+   "original_value": "125.697",
+   "original_unit": "bdt_per_usd",
+   "previous": null,
+   "change": null,
+   "days_since_retrieved": 0,
+   "period_age_days": 2,
+   "gaps": [],
+   "n_points": 1,
    "sources": [
     "bb_homepage_rates"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "fx_eur_bdt",
@@ -530,10 +1621,32 @@
    "category": "fx",
    "unit": "bdt_per_unit",
    "decimals": 4,
-   "status": "NO_DATA",
+   "frequency": "daily",
+   "period_date": "2026-12-03",
+   "value": 135.2103,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_fx",
+   "source_url": "https://www.bb.org.bd/en/index.php/econdata/exchangerate",
+   "release_date": "2026-12-03",
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "BB Exchange Rate of Taka page; mid of bid 135.1916 / ask 135.229",
+   "original_value": "135.2103",
+   "original_unit": "bdt_per_unit",
+   "previous": {
+    "period_date": "2026-12-02",
+    "value": 135.45355
+   },
+   "change": -0.24325,
+   "days_since_retrieved": 0,
+   "period_age_days": 1,
+   "gaps": [],
+   "n_points": 44,
    "sources": [
     "bb_fx"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "fx_gbp_bdt",
@@ -541,10 +1654,32 @@
    "category": "fx",
    "unit": "bdt_per_unit",
    "decimals": 4,
-   "status": "NO_DATA",
+   "frequency": "daily",
+   "period_date": "2026-12-03",
+   "value": 162.33715,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_fx",
+   "source_url": "https://www.bb.org.bd/en/index.php/econdata/exchangerate",
+   "release_date": "2026-12-03",
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "BB Exchange Rate of Taka page; mid of bid 162.3122 / ask 162.3621",
+   "original_value": "162.33715",
+   "original_unit": "bdt_per_unit",
+   "previous": {
+    "period_date": "2026-12-02",
+    "value": 162.3933
+   },
+   "change": -0.05615,
+   "days_since_retrieved": 0,
+   "period_age_days": 1,
+   "gaps": [],
+   "n_points": 44,
    "sources": [
     "bb_fx"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "fx_jpy_bdt",
@@ -552,10 +1687,32 @@
    "category": "fx",
    "unit": "bdt_per_unit",
    "decimals": 4,
-   "status": "NO_DATA",
+   "frequency": "daily",
+   "period_date": "2026-12-03",
+   "value": 0.77565,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_fx",
+   "source_url": "https://www.bb.org.bd/en/index.php/econdata/exchangerate",
+   "release_date": "2026-12-03",
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "BB Exchange Rate of Taka page; mid of bid 0.7756 / ask 0.7757",
+   "original_value": "0.77565",
+   "original_unit": "bdt_per_unit",
+   "previous": {
+    "period_date": "2026-12-02",
+    "value": 0.7757
+   },
+   "change": -5e-05,
+   "days_since_retrieved": 0,
+   "period_age_days": 1,
+   "gaps": [],
+   "n_points": 44,
    "sources": [
     "bb_fx"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "fx_cnh_bdt",
@@ -563,10 +1720,32 @@
    "category": "fx",
    "unit": "bdt_per_unit",
    "decimals": 4,
-   "status": "NO_DATA",
+   "frequency": "daily",
+   "period_date": "2026-12-03",
+   "value": 18.7218,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_fx",
+   "source_url": "https://www.bb.org.bd/en/index.php/econdata/exchangerate",
+   "release_date": "2026-12-03",
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "BB Exchange Rate of Taka page; mid of bid 18.7214 / ask 18.7222",
+   "original_value": "18.7218",
+   "original_unit": "bdt_per_unit",
+   "previous": {
+    "period_date": "2026-12-02",
+    "value": 18.7187
+   },
+   "change": 0.0031,
+   "days_since_retrieved": 0,
+   "period_age_days": 1,
+   "gaps": [],
+   "n_points": 44,
    "sources": [
     "bb_fx"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "fx_inr_bdt",
@@ -574,10 +1753,32 @@
    "category": "fx",
    "unit": "bdt_per_unit",
    "decimals": 4,
-   "status": "NO_DATA",
+   "frequency": "daily",
+   "period_date": "2026-12-03",
+   "value": 1.3416,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_fx",
+   "source_url": "https://www.bb.org.bd/en/index.php/econdata/exchangerate",
+   "release_date": "2026-12-03",
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "BB Exchange Rate of Taka page; mid of bid 1.3415 / ask 1.3417",
+   "original_value": "1.3416",
+   "original_unit": "bdt_per_unit",
+   "previous": {
+    "period_date": "2026-12-02",
+    "value": 1.34855
+   },
+   "change": -0.00695,
+   "days_since_retrieved": 0,
+   "period_age_days": 1,
+   "gaps": [],
+   "n_points": 44,
    "sources": [
     "bb_fx"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "reserves_gross",
@@ -585,10 +1786,32 @@
    "category": "fx",
    "unit": "usd_bn",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "monthly",
+   "period_date": "2026-10-31",
+   "value": 36.3275,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_reserves",
+   "source_url": "https://www.bb.org.bd/en/index.php/econdata/intreserve",
+   "release_date": null,
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "",
+   "original_value": "36327.5",
+   "original_unit": "million_usd",
+   "previous": {
+    "period_date": "2026-09-30",
+    "value": 36.0148
+   },
+   "change": 0.3127,
+   "days_since_retrieved": 0,
+   "period_age_days": 34,
+   "gaps": [],
+   "n_points": 24,
    "sources": [
     "bb_reserves"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "reserves_bpm6",
@@ -596,10 +1819,32 @@
    "category": "fx",
    "unit": "usd_bn",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "monthly",
+   "period_date": "2026-10-31",
+   "value": 31.4613,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_reserves",
+   "source_url": "https://www.bb.org.bd/en/index.php/econdata/intreserve",
+   "release_date": null,
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "",
+   "original_value": "31461.3",
+   "original_unit": "million_usd",
+   "previous": {
+    "period_date": "2026-09-30",
+    "value": 31.1989
+   },
+   "change": 0.2624,
+   "days_since_retrieved": 0,
+   "period_age_days": 34,
+   "gaps": [],
+   "n_points": 24,
    "sources": [
     "bb_reserves"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "remittance_monthly",
@@ -607,11 +1852,33 @@
    "category": "external",
    "unit": "usd_mn",
    "decimals": 1,
-   "status": "NO_DATA",
+   "frequency": "monthly",
+   "period_date": "2026-11-30",
+   "value": 2940.5,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_remittance",
+   "source_url": "https://www.bb.org.bd/econdata/provisionalwrem/premittances.pdf",
+   "release_date": null,
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "FY2026-27 row; release 'November, 2026'",
+   "original_value": "2940.5",
+   "original_unit": "million_usd",
+   "previous": {
+    "period_date": "2026-10-31",
+    "value": 2879.09
+   },
+   "change": 61.41,
+   "days_since_retrieved": 0,
+   "period_age_days": 4,
+   "gaps": [],
+   "n_points": 89,
    "sources": [
     "bb_remittance",
     "bb_mei"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "broad_money_yoy",
@@ -619,10 +1886,41 @@
    "category": "money",
    "unit": "percent",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "monthly",
+   "period_date": "2026-09-30",
+   "value": 12.97,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_mei",
+   "source_url": "https://www.bb.org.bd/pub/monthly/selectedecooind/2026_october.pdf",
+   "release_date": null,
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "MEI October 2026 edition",
+   "original_value": "12.97",
+   "original_unit": "percent",
+   "previous": {
+    "period_date": "2026-08-31",
+    "value": 12.4
+   },
+   "change": 0.57,
+   "days_since_retrieved": 0,
+   "period_age_days": 65,
+   "gaps": [
+    "2022-07",
+    "2022-08",
+    "2024-10",
+    "2024-12",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-07"
+   ],
+   "n_points": 44,
    "sources": [
     "bb_mei"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "private_credit_yoy",
@@ -630,10 +1928,41 @@
    "category": "money",
    "unit": "percent",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "monthly",
+   "period_date": "2026-09-30",
+   "value": 4.09,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_mei",
+   "source_url": "https://www.bb.org.bd/pub/monthly/selectedecooind/2026_october.pdf",
+   "release_date": null,
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "MEI October 2026 edition",
+   "original_value": "4.09",
+   "original_unit": "percent",
+   "previous": {
+    "period_date": "2026-08-31",
+    "value": 4.75
+   },
+   "change": -0.66,
+   "days_since_retrieved": 0,
+   "period_age_days": 65,
+   "gaps": [
+    "2022-07",
+    "2022-08",
+    "2024-10",
+    "2024-12",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-07"
+   ],
+   "n_points": 44,
    "sources": [
     "bb_mei"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "broad_money_level",
@@ -641,10 +1970,41 @@
    "category": "money",
    "unit": "bdt_bn",
    "decimals": 0,
-   "status": "NO_DATA",
+   "frequency": "monthly",
+   "period_date": "2026-09-30",
+   "value": 24741.36,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_mei",
+   "source_url": "https://www.bb.org.bd/pub/monthly/selectedecooind/2026_october.pdf",
+   "release_date": null,
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "MEI October 2026 edition",
+   "original_value": "2474136",
+   "original_unit": "crore_bdt",
+   "previous": {
+    "period_date": "2026-08-31",
+    "value": 24521.97
+   },
+   "change": 219.39,
+   "days_since_retrieved": 0,
+   "period_age_days": 65,
+   "gaps": [
+    "2022-07",
+    "2022-08",
+    "2024-10",
+    "2024-12",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-07"
+   ],
+   "n_points": 44,
    "sources": [
     "bb_mei"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "private_credit_level",
@@ -652,10 +2012,41 @@
    "category": "money",
    "unit": "bdt_bn",
    "decimals": 0,
-   "status": "NO_DATA",
+   "frequency": "monthly",
+   "period_date": "2026-09-30",
+   "value": 18279.42,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_mei",
+   "source_url": "https://www.bb.org.bd/pub/monthly/selectedecooind/2026_october.pdf",
+   "release_date": null,
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "MEI October 2026 edition",
+   "original_value": "1827942",
+   "original_unit": "crore_bdt",
+   "previous": {
+    "period_date": "2026-08-31",
+    "value": 18300.62
+   },
+   "change": -21.2,
+   "days_since_retrieved": 0,
+   "period_age_days": 65,
+   "gaps": [
+    "2022-07",
+    "2022-08",
+    "2024-10",
+    "2024-12",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-07"
+   ],
+   "n_points": 44,
    "sources": [
     "bb_mei"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "deposit_rate_wavg_banks",
@@ -663,10 +2054,35 @@
    "category": "banking",
    "unit": "percent",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "monthly",
+   "period_date": "2026-09-30",
+   "value": 6.09,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_interest_rates",
+   "source_url": "https://www.bb.org.bd/en/index.php/econdata/intrate",
+   "release_date": null,
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "",
+   "original_value": "6.09",
+   "original_unit": "percent",
+   "previous": {
+    "period_date": "2026-08-31",
+    "value": 6.16
+   },
+   "change": -0.07,
+   "days_since_retrieved": 0,
+   "period_age_days": 65,
+   "gaps": [
+    "2025-11",
+    "2025-12"
+   ],
+   "n_points": 19,
    "sources": [
     "bb_interest_rates"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "lending_rate_wavg_banks",
@@ -674,10 +2090,35 @@
    "category": "banking",
    "unit": "percent",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "monthly",
+   "period_date": "2026-09-30",
+   "value": 11.8,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_interest_rates",
+   "source_url": "https://www.bb.org.bd/en/index.php/econdata/intrate",
+   "release_date": null,
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "",
+   "original_value": "11.8",
+   "original_unit": "percent",
+   "previous": {
+    "period_date": "2026-08-31",
+    "value": 11.83
+   },
+   "change": -0.03,
+   "days_since_retrieved": 0,
+   "period_age_days": 65,
+   "gaps": [
+    "2025-11",
+    "2025-12"
+   ],
+   "n_points": 19,
    "sources": [
     "bb_interest_rates"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "spread_banks",
@@ -685,10 +2126,35 @@
    "category": "banking",
    "unit": "percent",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "monthly",
+   "period_date": "2026-09-30",
+   "value": 5.71,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_interest_rates",
+   "source_url": "https://www.bb.org.bd/en/index.php/econdata/intrate",
+   "release_date": null,
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "",
+   "original_value": "5.71",
+   "original_unit": "percent",
+   "previous": {
+    "period_date": "2026-08-31",
+    "value": 5.67
+   },
+   "change": 0.04,
+   "days_since_retrieved": 0,
+   "period_age_days": 65,
+   "gaps": [
+    "2025-11",
+    "2025-12"
+   ],
+   "n_points": 19,
    "sources": [
     "bb_interest_rates"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "nbfi_cofi",
@@ -696,10 +2162,32 @@
    "category": "banking",
    "unit": "percent",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "monthly",
+   "period_date": "2026-09-30",
+   "value": 8.05,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_cofi_nbfi",
+   "source_url": "https://www.bb.org.bd/en/index.php/econdata/costofindex",
+   "release_date": null,
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "unit not stated by source; percent assumed",
+   "original_value": "8.05",
+   "original_unit": "percent",
+   "previous": {
+    "period_date": "2026-08-31",
+    "value": 8.32
+   },
+   "change": -0.27,
+   "days_since_retrieved": 0,
+   "period_age_days": 65,
+   "gaps": [],
+   "n_points": 13,
    "sources": [
     "bb_cofi_nbfi"
-   ]
+   ],
+   "newer_unconfirmed": null
   },
   {
    "indicator_id": "nbfi_cofi_adjusted",
@@ -707,10 +2195,32 @@
    "category": "banking",
    "unit": "percent",
    "decimals": 2,
-   "status": "NO_DATA",
+   "frequency": "monthly",
+   "period_date": "2026-09-30",
+   "value": 10.07,
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bb_cofi_nbfi",
+   "source_url": "https://www.bb.org.bd/en/index.php/econdata/costofindex",
+   "release_date": null,
+   "retrieved_at": "2026-12-04T10:42:22Z",
+   "vintage": "2026-12-04T10:42Z",
+   "notes": "unit not stated by source; percent assumed",
+   "original_value": "10.07",
+   "original_unit": "percent",
+   "previous": {
+    "period_date": "2026-08-31",
+    "value": 9.97
+   },
+   "change": 0.1,
+   "days_since_retrieved": 0,
+   "period_age_days": 65,
+   "gaps": [],
+   "n_points": 13,
    "sources": [
     "bb_cofi_nbfi"
-   ]
+   ],
+   "newer_unconfirmed": null
   }
  ]
 }

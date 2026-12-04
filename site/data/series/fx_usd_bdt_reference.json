@@ -1,0 +1,18 @@
+{
+ "indicator_id": "fx_usd_bdt_reference",
+ "name": "USD/BDT FX market spot reference rate",
+ "unit": "bdt_per_usd",
+ "frequency": "daily",
+ "decimals": 4,
+ "definition": "BB's FX market spot reference rate shown on its home page.",
+ "points": [
+  [
+   "2026-12-02",
+   125.697,
+   "VERIFIED",
+   "bb_homepage_rates"
+  ]
+ ],
+ "transformations": {},
+ "generated_at": "2026-12-04T11:14:06Z"
+}

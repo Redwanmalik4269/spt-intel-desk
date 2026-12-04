@@ -1,0 +1,60 @@
+{
+ "indicator_id": "bgtb_5y_wavg_m",
+ "name": "5-year BGTB yield, monthly weighted average (%)",
+ "unit": "percent",
+ "frequency": "monthly",
+ "decimals": 2,
+ "definition": "From MEI section 4.1.",
+ "points": [
+  [
+   "2025-01-31",
+   12.06,
+   "VERIFIED",
+   "bb_mei"
+  ],
+  [
+   "2025-03-31",
+   11.89,
+   "VERIFIED",
+   "bb_mei"
+  ],
+  [
+   "2025-05-31",
+   11.73,
+   "VERIFIED",
+   "bb_mei"
+  ],
+  [
+   "2025-06-30",
+   12.28,
+   "VERIFIED",
+   "bb_mei"
+  ],
+  [
+   "2025-07-31",
+   11.0,
+   "VERIFIED",
+   "bb_mei"
+  ],
+  [
+   "2025-08-31",
+   10.15,
+   "VERIFIED",
+   "bb_mei"
+  ],
+  [
+   "2025-09-30",
+   10.01,
+   "VERIFIED",
+   "bb_mei"
+  ],
+  [
+   "2026-10-31",
+   8.34,
+   "VERIFIED",
+   "bb_mei"
+  ]
+ ],
+ "transformations": {},
+ "generated_at": "2026-12-04T11:14:06Z"
+}
