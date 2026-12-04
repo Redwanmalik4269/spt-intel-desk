@@ -1,0 +1,5 @@
+indicator_id,indicator_name,category,frequency,period_date,value,unit,original_value,original_unit,source_id,source_url,release_date,retrieved_at,vintage,status,notes
+call_on_avg,"Overnight call money, average (%)",policy,daily,2026-12-03,9.29,percent,9.29,percent,bb_call_money,https://www.bb.org.bd/en/index.php/monetaryactivity/call_money_market,2026-12-03,2026-12-04T10:42:22Z,2026-12-04T10:42Z,VERIFIED,
+call_on_high,"Overnight call money, highest (%)",policy,daily,2026-12-03,11,percent,11,percent,bb_call_money,https://www.bb.org.bd/en/index.php/monetaryactivity/call_money_market,2026-12-03,2026-12-04T10:42:22Z,2026-12-04T10:42Z,VERIFIED,
+call_on_low,"Overnight call money, lowest (%)",policy,daily,2026-12-03,9.15,percent,9.15,percent,bb_call_money,https://www.bb.org.bd/en/index.php/monetaryactivity/call_money_market,2026-12-03,2026-12-04T10:42:22Z,2026-12-04T10:42Z,VERIFIED,
+call_on_volume,Overnight call money volume (BDT bn),policy,daily,2026-12-03,43.7791,bdt_bn,4377.91,crore_bdt,bb_call_money,https://www.bb.org.bd/en/index.php/monetaryactivity/call_money_market,2026-12-03,2026-12-04T10:42:22Z,2026-12-04T10:42Z,VERIFIED,
