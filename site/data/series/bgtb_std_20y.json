@@ -1,1 +1,1 @@
-{"indicator_id":"bgtb_std_20y","name":"Standard-tenor yield, 20-year (%)","unit":"percent","frequency":"daily","decimals":2,"definition":"As above, 20-year.","points":[["2026-12-04",9.61,"VERIFIED","bb_tbill"]],"transformations":{},"generated_at":"2026-12-04T11:44:15Z"}
+{"indicator_id":"bgtb_std_20y","name":"Standard-tenor yield, 20-year (%)","unit":"percent","frequency":"daily","decimals":2,"definition":"As above, 20-year.","points":[["2026-12-04",9.61,"VERIFIED","bb_tbill"]],"transformations":{},"generated_at":"2026-12-04T11:45:22Z"}
