@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T11:14:06Z",
+ "generated_at": "2026-12-04T11:15:57Z",
  "last_run_finished_at": "2026-12-04T11:13:57Z",
  "runs": {
   "github": {
@@ -209,13 +209,13 @@
   }
  },
  "counts": {
-  "connected": 11,
+  "connected": 10,
   "ok": 7,
   "needs_review": 3,
   "failed": 0,
-  "stale": 1,
+  "stale": 0,
   "never_run": 0,
-  "registered_not_built": 9
+  "registered_not_built": 10
  },
  "sources": [
   {
@@ -587,29 +587,18 @@
    "feasibility": "Fully automatable",
    "max_age_days": 120,
    "feasibility_reason": "Direct .xlsx download. Sheet layout could NOT be inspected in Phase 1 (the web reader cannot open binary files), so the harvester is generic and its output must be reviewed after the first run before curated indicators are mapped to it.",
-   "live_check": "2026-12-03 Links found on Economic Data page; file contents not readable by the web reader.",
-   "connected": true,
-   "health": "STALE",
-   "last_status": "SUCCESS",
-   "last_success_at": "2026-12-04T10:42:22Z",
-   "last_attempt_at": "2026-12-04T10:42:22Z",
-   "latest_period": "2025-06-30",
-   "next_expected_release": "2025-09-29",
+   "live_check": "2026-12-04 GitHub runner: both workbooks download (41 and 46 sheets); the generic harvester read ~50,000 values but some month rows got wrong years (no year on the row). Paused until Phase 2 maps the needed tables explicitly; the sheet inventory is kept in data/probe/bb_met_excel.json.",
+   "connected": false,
+   "health": "NOT_BUILT",
+   "last_status": null,
+   "last_success_at": null,
+   "last_attempt_at": null,
+   "latest_period": null,
+   "next_expected_release": null,
    "error": null,
-   "warnings": [
-    "duplicate in same run dropped: ('met_cur_table_ib_forex_reserves_exchange_rate_w_13', '2021-06-30', 'bb_met_excel')",
-    "duplicate in same run dropped: ('met_cur_table_ib_forex_reserves_exchange_rate_w_14', '2019-06-30', 'bb_met_excel')",
-    "duplicate in same run dropped: ('met_cur_table_ib_forex_reserves_exchange_rate_w_14', '2020-06-30', 'bb_met_excel')",
-    "duplicate in same run dropped: ('met_cur_table_ib_forex_reserves_exchange_rate_w_14', '2021-06-30', 'bb_met_excel')",
-    "duplicate in same run dropped: ('met_cur_table_ib_rate_of_inflation_in_banglades_1', '2019-06-30', 'bb_met_excel')",
-    "duplicate in same run dropped: ('met_cur_table_ib_rate_of_inflation_in_banglades_1', '2020-06-30', 'bb_met_excel')",
-    "duplicate in same run dropped: ('met_cur_table_ib_rate_of_inflation_in_banglades_1', '2021-06-30', 'bb_met_excel')",
-    "duplicate in same run dropped: ('met_cur_table_ib_rate_of_inflation_in_banglades_3', '2019-06-30', 'bb_met_excel')",
-    "duplicate in same run dropped: ('met_cur_table_ib_rate_of_inflation_in_banglades_3', '2020-06-30', 'bb_met_excel')",
-    "duplicate in same run dropped: ('met_cur_table_ib_rate_of_inflation_in_banglades_3', '2021-06-30', 'bb_met_excel')"
-   ],
+   "warnings": [],
    "consecutive_failures": 0,
-   "rows_stored": 50860,
+   "rows_stored": 0,
    "indicators": []
   },
   {
@@ -842,8 +831,8 @@
    "connected": true,
    "health": "OK",
    "last_status": "NO_CHANGE",
-   "last_success_at": "2026-12-04T10:42:22Z",
-   "last_attempt_at": "2026-12-04T10:42:22Z",
+   "last_success_at": "2026-12-04T11:15:56Z",
+   "last_attempt_at": "2026-12-04T11:15:56Z",
    "latest_period": null,
    "next_expected_release": null,
    "error": null,
@@ -1077,7 +1066,23 @@
    "latest_period": "",
    "duration_s": "0.0",
    "error": ""
+  },
+  {
+   "run_id": "20261204T1115Z-rebuild",
+   "run_time": "2026-12-04T11:15:56Z",
+   "runner": "rebuild",
+   "source_id": "manual_inputs",
+   "status": "NO_CHANGE",
+   "rows_parsed": "0",
+   "rows_added": "0",
+   "rows_revised": "0",
+   "rows_flagged": "0",
+   "rows_unchanged": "0",
+   "rows_rejected": "0",
+   "latest_period": "",
+   "duration_s": "0.1",
+   "error": ""
   }
  ],
- "raw_series_count": 1759
+ "raw_series_count": 0
 }
