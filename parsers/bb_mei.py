@@ -256,6 +256,7 @@ def run(ctx: Context) -> ParseResult:
         targets = [_prev(*_prev(y, m)), _prev(y, m), (y, m)]
 
     found_any = False
+    unchanged = 0
     for ty, tm in targets:
         url = edition_url(ty, tm)
         key = f"{ty}-{tm:02d}"
@@ -271,6 +272,7 @@ def run(ctx: Context) -> ParseResult:
         found_any = True
         h = sha(resp.content)
         if done.get(key) == h and not ctx.backfill:
+            unchanged += 1
             continue
         try:
             items, notes = parse_edition(resp.content, ty, tm, cfg)
@@ -287,6 +289,8 @@ def run(ctx: Context) -> ParseResult:
             res.needs_review = True
         done[key] = h
     res.observations = _newest_edition_wins(res.observations)
+    if found_any and not res.observations and unchanged:
+        res.unchanged = True                            # every edition found was already processed
     res.state_updates["mei_editions"] = done
     if not found_any:
         raise LayoutChanged(f"no MEI edition found for {targets[0]}..{targets[-1]} under {edition_url(y, m)}")
