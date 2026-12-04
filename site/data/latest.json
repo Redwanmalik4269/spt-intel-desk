@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T11:15:57Z",
+ "generated_at": "2026-12-04T11:38:28Z",
  "indicators": [
   {
    "indicator_id": "cpi_general_p2p",
@@ -1876,6 +1876,7 @@
    "n_points": 89,
    "sources": [
     "bb_remittance",
+    "bb_remit_html",
     "bb_mei"
    ],
    "newer_unconfirmed": null
@@ -2080,7 +2081,8 @@
    ],
    "n_points": 19,
    "sources": [
-    "bb_interest_rates"
+    "bb_interest_rates",
+    "bb_inst_rates_bank"
    ],
    "newer_unconfirmed": null
   },
@@ -2116,7 +2118,8 @@
    ],
    "n_points": 19,
    "sources": [
-    "bb_interest_rates"
+    "bb_interest_rates",
+    "bb_inst_rates_bank"
    ],
    "newer_unconfirmed": null
   },
@@ -2152,9 +2155,43 @@
    ],
    "n_points": 19,
    "sources": [
-    "bb_interest_rates"
+    "bb_interest_rates",
+    "bb_inst_rates_bank"
    ],
    "newer_unconfirmed": null
+  },
+  {
+   "indicator_id": "nbfi_deposit_rate_wavg",
+   "name": "NBFIs' weighted average deposit rate (%)",
+   "category": "banking",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_inst_rates_nbfi"
+   ]
+  },
+  {
+   "indicator_id": "nbfi_lending_rate_wavg",
+   "name": "NBFIs' weighted average lending rate (%)",
+   "category": "banking",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_inst_rates_nbfi"
+   ]
+  },
+  {
+   "indicator_id": "nbfi_spread",
+   "name": "NBFIs' interest rate spread (pp)",
+   "category": "banking",
+   "unit": "percent",
+   "decimals": 2,
+   "status": "NO_DATA",
+   "sources": [
+    "bb_inst_rates_nbfi"
+   ]
   },
   {
    "indicator_id": "nbfi_cofi",

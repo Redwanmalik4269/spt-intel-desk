@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T11:15:57Z",
+ "generated_at": "2026-12-04T11:38:28Z",
  "categories": {
   "prices": "Prices and wages",
   "policy": "Policy and money market rates",
@@ -971,6 +971,7 @@
    "definition": "Monthly inward remittance. BB provisional PDF first; MEI used as cross-check.",
    "sources": [
     "bb_remittance",
+    "bb_remit_html",
     "bb_mei"
    ],
    "transformations": [
@@ -1065,7 +1066,8 @@
    "unit": "percent",
    "definition": "Weighted average interest rate on deposits of scheduled banks.",
    "sources": [
-    "bb_interest_rates"
+    "bb_interest_rates",
+    "bb_inst_rates_bank"
    ],
    "transformations": [
     "level",
@@ -1085,7 +1087,8 @@
    "unit": "percent",
    "definition": "Weighted average interest rate on advances of scheduled banks.",
    "sources": [
-    "bb_interest_rates"
+    "bb_interest_rates",
+    "bb_inst_rates_bank"
    ],
    "transformations": [
     "level",
@@ -1104,13 +1107,71 @@
    "unit": "percent",
    "definition": "Lending rate minus deposit rate.",
    "sources": [
-    "bb_interest_rates"
+    "bb_interest_rates",
+    "bb_inst_rates_bank"
    ],
    "transformations": [
     "level"
    ],
    "modules": [
     "data_centre"
+   ],
+   "decimals": 2
+  },
+  "nbfi_deposit_rate_wavg": {
+   "name": "NBFIs' weighted average deposit rate (%)",
+   "category": "banking",
+   "frequency": "monthly",
+   "unit": "percent",
+   "definition": "Industry ('ALL NBFIs') row of Bangladesh Bank's NBFI-wise rate table.",
+   "sources": [
+    "bb_inst_rates_nbfi"
+   ],
+   "transformations": [
+    "level",
+    "diff_1"
+   ],
+   "modules": [
+    "executive",
+    "competitor",
+    "scenario"
+   ],
+   "decimals": 2
+  },
+  "nbfi_lending_rate_wavg": {
+   "name": "NBFIs' weighted average lending rate (%)",
+   "category": "banking",
+   "frequency": "monthly",
+   "unit": "percent",
+   "definition": "Industry ('ALL NBFIs') row of Bangladesh Bank's NBFI-wise rate table.",
+   "sources": [
+    "bb_inst_rates_nbfi"
+   ],
+   "transformations": [
+    "level",
+    "diff_1"
+   ],
+   "modules": [
+    "executive",
+    "competitor",
+    "scenario"
+   ],
+   "decimals": 2
+  },
+  "nbfi_spread": {
+   "name": "NBFIs' interest rate spread (pp)",
+   "category": "banking",
+   "frequency": "monthly",
+   "unit": "percent",
+   "definition": "Lending minus deposit rate, industry row of the NBFI-wise table.",
+   "sources": [
+    "bb_inst_rates_nbfi"
+   ],
+   "transformations": [
+    "level"
+   ],
+   "modules": [
+    "competitor"
    ],
    "decimals": 2
   },
@@ -1352,6 +1413,496 @@
    "feasibility": "Manual only",
    "feasibility_reason": "For figures with no machine-readable public source (e.g. app-only digital deposit rates). Marked MANUAL on the site.",
    "extraction_method": "Read CSV rows; every row needs an evidence URL"
+  },
+  {
+   "source_id": "bb_nsdp_nag",
+   "publisher": "Bangladesh Bank (NSDP, IMF e-GDDS)",
+   "dataset": "National accounts (GDP, GVA by sector)",
+   "url": "https://www.bb.org.bd/econdata/nsdp/xml/bgd/nag_bgd.xml",
+   "frequency": "quarterly",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Machine-readable SDMX published for the IMF; stable codes; full history in each file.",
+   "extraction_method": "SDMX 2.1 XML (StructureSpecificData); names from IMF code lists"
+  },
+  {
+   "source_id": "bb_nsdp_cpi",
+   "publisher": "Bangladesh Bank (NSDP, IMF e-GDDS)",
+   "dataset": "Consumer price index by COICOP group",
+   "url": "https://www.bb.org.bd/econdata/nsdp/xml/bgd/cpi_bgd.xml",
+   "frequency": "monthly",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Machine-readable SDMX published for the IMF; stable codes; full history in each file.",
+   "extraction_method": "SDMX 2.1 XML (StructureSpecificData); names from IMF code lists"
+  },
+  {
+   "source_id": "bb_nsdp_cgo",
+   "publisher": "Bangladesh Bank (NSDP, IMF e-GDDS)",
+   "dataset": "Central government operations (revenue, expenditure, financing)",
+   "url": "https://www.bb.org.bd/econdata/nsdp/xml/bgd/cgo_bgd.xml",
+   "frequency": "monthly",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Machine-readable SDMX published for the IMF; stable codes; full history in each file.",
+   "extraction_method": "SDMX 2.1 XML (StructureSpecificData); names from IMF code lists"
+  },
+  {
+   "source_id": "bb_nsdp_cgd",
+   "publisher": "Bangladesh Bank (NSDP, IMF e-GDDS)",
+   "dataset": "Central government gross debt",
+   "url": "https://www.bb.org.bd/econdata/nsdp/xml/bgd/cgd_bgd.xml",
+   "frequency": "quarterly",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Machine-readable SDMX published for the IMF; stable codes; full history in each file.",
+   "extraction_method": "SDMX 2.1 XML (StructureSpecificData); names from IMF code lists"
+  },
+  {
+   "source_id": "bb_nsdp_dcs",
+   "publisher": "Bangladesh Bank (NSDP, IMF e-GDDS)",
+   "dataset": "Depository corporations survey (broad money, domestic credit)",
+   "url": "https://www.bb.org.bd/econdata/nsdp/xml/bgd/dcs_bgd.xml",
+   "frequency": "monthly",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Machine-readable SDMX published for the IMF; stable codes; full history in each file.",
+   "extraction_method": "SDMX 2.1 XML (StructureSpecificData); names from IMF code lists"
+  },
+  {
+   "source_id": "bb_nsdp_cbs",
+   "publisher": "Bangladesh Bank (NSDP, IMF e-GDDS)",
+   "dataset": "Central bank survey (reserve money)",
+   "url": "https://www.bb.org.bd/econdata/nsdp/xml/bgd/cbs_bgd.xml",
+   "frequency": "monthly",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Machine-readable SDMX published for the IMF; stable codes; full history in each file.",
+   "extraction_method": "SDMX 2.1 XML (StructureSpecificData); names from IMF code lists"
+  },
+  {
+   "source_id": "bb_nsdp_inr",
+   "publisher": "Bangladesh Bank (NSDP, IMF e-GDDS)",
+   "dataset": "Interest rates (policy, money market, T-bills, deposit and lending)",
+   "url": "https://www.bb.org.bd/econdata/nsdp/xml/bgd/inr_bgd.xml",
+   "frequency": "monthly",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Machine-readable SDMX published for the IMF; stable codes; full history in each file.",
+   "extraction_method": "SDMX 2.1 XML (StructureSpecificData); names from IMF code lists"
+  },
+  {
+   "source_id": "bb_nsdp_spi",
+   "publisher": "Bangladesh Bank (NSDP, IMF e-GDDS)",
+   "dataset": "Share price index (DSEX)",
+   "url": "https://www.bb.org.bd/econdata/nsdp/xml/bgd/spi_bgd.xml",
+   "frequency": "monthly",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Machine-readable SDMX published for the IMF; stable codes; full history in each file.",
+   "extraction_method": "SDMX 2.1 XML (StructureSpecificData); names from IMF code lists"
+  },
+  {
+   "source_id": "bb_nsdp_bop6",
+   "publisher": "Bangladesh Bank (NSDP, IMF e-GDDS)",
+   "dataset": "Balance of payments (BPM6), detailed",
+   "url": "https://www.bb.org.bd/econdata/nsdp/xml/bgd/bop6_bgd.xml",
+   "frequency": "quarterly",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Machine-readable SDMX published for the IMF; stable codes; full history in each file.",
+   "extraction_method": "SDMX 2.1 XML (StructureSpecificData); names from IMF code lists"
+  },
+  {
+   "source_id": "bb_nsdp_exd",
+   "publisher": "Bangladesh Bank (NSDP, IMF e-GDDS)",
+   "dataset": "External debt",
+   "url": "https://www.bb.org.bd/econdata/nsdp/xml/bgd/exd_bgd.xml",
+   "frequency": "quarterly",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Machine-readable SDMX published for the IMF; stable codes; full history in each file.",
+   "extraction_method": "SDMX 2.1 XML (StructureSpecificData); names from IMF code lists"
+  },
+  {
+   "source_id": "bb_nsdp_ora",
+   "publisher": "Bangladesh Bank (NSDP, IMF e-GDDS)",
+   "dataset": "Official reserve assets",
+   "url": "https://www.bb.org.bd/econdata/nsdp/xml/bgd/ora_bgd.xml",
+   "frequency": "monthly",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Machine-readable SDMX published for the IMF; stable codes; full history in each file.",
+   "extraction_method": "SDMX 2.1 XML (StructureSpecificData); names from IMF code lists"
+  },
+  {
+   "source_id": "bb_nsdp_mt",
+   "publisher": "Bangladesh Bank (NSDP, IMF e-GDDS)",
+   "dataset": "Merchandise trade by product",
+   "url": "https://www.bb.org.bd/econdata/nsdp/xml/bgd/mt_bgd.xml",
+   "frequency": "monthly",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Machine-readable SDMX published for the IMF; stable codes; full history in each file.",
+   "extraction_method": "SDMX 2.1 XML (StructureSpecificData); names from IMF code lists"
+  },
+  {
+   "source_id": "bb_nsdp_iip6",
+   "publisher": "Bangladesh Bank (NSDP, IMF e-GDDS)",
+   "dataset": "International investment position",
+   "url": "https://www.bb.org.bd/econdata/nsdp/xml/bgd/iip6_bgd.xml",
+   "frequency": "quarterly",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Machine-readable SDMX published for the IMF; stable codes; full history in each file.",
+   "extraction_method": "SDMX 2.1 XML (StructureSpecificData); names from IMF code lists"
+  },
+  {
+   "source_id": "bb_nsdp_exr",
+   "publisher": "Bangladesh Bank (NSDP, IMF e-GDDS)",
+   "dataset": "Exchange rates (end-period and average)",
+   "url": "https://www.bb.org.bd/econdata/nsdp/xml/bgd/exr_bgd.xml",
+   "frequency": "monthly",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Machine-readable SDMX published for the IMF; stable codes; full history in each file.",
+   "extraction_method": "SDMX 2.1 XML (StructureSpecificData); names from IMF code lists"
+  },
+  {
+   "source_id": "bb_nsdp_pi",
+   "publisher": "Bangladesh Bank (NSDP, IMF e-GDDS)",
+   "dataset": "Industrial production index",
+   "url": "https://www.bb.org.bd/econdata/nsdp/xml/bgd/pi_bgd.xml",
+   "frequency": "monthly",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Machine-readable SDMX published for the IMF; stable codes; full history in each file.",
+   "extraction_method": "SDMX 2.1 XML (StructureSpecificData); names from IMF code lists"
+  },
+  {
+   "source_id": "bb_nsdp_lmi",
+   "publisher": "Bangladesh Bank (NSDP, IMF e-GDDS)",
+   "dataset": "Labour market (labour force, employment, unemployment)",
+   "url": "https://www.bb.org.bd/econdata/nsdp/xml/bgd/lmi_bgd.xml",
+   "frequency": "quarterly",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Machine-readable SDMX published for the IMF; stable codes; full history in each file.",
+   "extraction_method": "SDMX 2.1 XML (StructureSpecificData); names from IMF code lists"
+  },
+  {
+   "source_id": "bb_nsdp_ppi",
+   "publisher": "Bangladesh Bank (NSDP, IMF e-GDDS)",
+   "dataset": "Producer price index (manufacturing)",
+   "url": "https://www.bb.org.bd/econdata/nsdp/xml/bgd/ppi_bgd.xml",
+   "frequency": "monthly",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Machine-readable SDMX published for the IMF; stable codes; full history in each file.",
+   "extraction_method": "SDMX 2.1 XML (StructureSpecificData); names from IMF code lists"
+  },
+  {
+   "source_id": "bb_nsdp_fsd",
+   "publisher": "Bangladesh Bank (NSDP, IMF e-GDDS)",
+   "dataset": "Financial soundness indicators",
+   "url": "https://www.bb.org.bd/econdata/nsdp/xml/bgd/fsd_bgd.xml",
+   "frequency": "quarterly",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Machine-readable SDMX published for the IMF; stable codes; full history in each file.",
+   "extraction_method": "SDMX 2.1 XML (StructureSpecificData); names from IMF code lists"
+  },
+  {
+   "source_id": "bb_nsdp_fs2",
+   "publisher": "Bangladesh Bank (NSDP, IMF e-GDDS)",
+   "dataset": "Financial soundness indicators, additional",
+   "url": "https://www.bb.org.bd/econdata/nsdp/xml/bgd/fs2_bgd.xml",
+   "frequency": "quarterly",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Machine-readable SDMX published for the IMF; stable codes; full history in each file.",
+   "extraction_method": "SDMX 2.1 XML (StructureSpecificData); names from IMF code lists"
+  },
+  {
+   "source_id": "bb_nsdp_woe",
+   "publisher": "Bangladesh Bank (NSDP, IMF e-GDDS)",
+   "dataset": "Wage rate index by sector",
+   "url": "https://www.bb.org.bd/econdata/nsdp/xml/bgd/woe_bgd.xml",
+   "frequency": "monthly",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Machine-readable SDMX published for the IMF; stable codes; full history in each file.",
+   "extraction_method": "SDMX 2.1 XML (StructureSpecificData); names from IMF code lists"
+  },
+  {
+   "source_id": "bb_nsdp_pop",
+   "publisher": "Bangladesh Bank (NSDP, IMF e-GDDS)",
+   "dataset": "Population",
+   "url": "https://www.bb.org.bd/econdata/nsdp/xml/bgd/pop_bgd.xml",
+   "frequency": "annual",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Machine-readable SDMX published for the IMF; stable codes; full history in each file.",
+   "extraction_method": "SDMX 2.1 XML (StructureSpecificData); names from IMF code lists"
+  },
+  {
+   "source_id": "bb_nsdp_sei",
+   "publisher": "Bangladesh Bank (NSDP, IMF e-GDDS)",
+   "dataset": "Socio-demographic indicators",
+   "url": "https://www.bb.org.bd/econdata/nsdp/xml/bgd/sei_bgd.xml",
+   "frequency": "annual",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Machine-readable SDMX published for the IMF; stable codes; full history in each file.",
+   "extraction_method": "SDMX 2.1 XML (StructureSpecificData); names from IMF code lists"
+  },
+  {
+   "source_id": "bb_nsdp_bopanltcl",
+   "publisher": "Bangladesh Bank (NSDP, IMF e-GDDS)",
+   "dataset": "Balance of payments, analytical presentation (fiscal years)",
+   "url": "https://www.bb.org.bd/econdata/nsdp/xml/bgd/bopanltcl_bgd.xml",
+   "frequency": "annual",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Machine-readable SDMX published for the IMF; stable codes; full history in each file.",
+   "extraction_method": "SDMX 2.1 XML (StructureSpecificData); names from IMF code lists"
+  },
+  {
+   "source_id": "bb_nsdp_5sr",
+   "publisher": "Bangladesh Bank (NSDP, IMF e-GDDS)",
+   "dataset": "Monetary aggregates (M1, M2, reserve money)",
+   "url": "https://www.bb.org.bd/econdata/nsdp/xml/bgd/5sr_bgd.xml",
+   "frequency": "monthly",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Machine-readable SDMX published for the IMF; stable codes; full history in each file.",
+   "extraction_method": "SDMX 2.1 XML (StructureSpecificData); names from IMF code lists"
+  },
+  {
+   "source_id": "bb_nsdp_fas",
+   "publisher": "Bangladesh Bank (NSDP, IMF e-GDDS)",
+   "dataset": "Financial access survey (accounts, branches, ATMs, mobile money)",
+   "url": "https://www.bb.org.bd/econdata/nsdp/xml/bgd/fas_bgd.xml",
+   "frequency": "annual",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Machine-readable SDMX published for the IMF; stable codes; full history in each file.",
+   "extraction_method": "SDMX 2.1 XML (StructureSpecificData); names from IMF code lists"
+  },
+  {
+   "source_id": "bb_nsdp_ir",
+   "publisher": "Bangladesh Bank (NSDP, IMF e-GDDS)",
+   "dataset": "Reserves and foreign currency liquidity template",
+   "url": "https://www.bb.org.bd/econdata/nsdp/xml/bgd/ir_bgd.xml",
+   "frequency": "monthly",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Machine-readable SDMX published for the IMF; stable codes; full history in each file.",
+   "extraction_method": "SDMX 2.1 XML (StructureSpecificData); names from IMF code lists"
+  },
+  {
+   "source_id": "bb_nsdp_remit",
+   "publisher": "Bangladesh Bank (NSDP, IMF e-GDDS)",
+   "dataset": "Remittances (monthly)",
+   "url": "https://www.bb.org.bd/econdata/nsdp/xml/bgd/remit_bgd.xml",
+   "frequency": "monthly",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Machine-readable SDMX published for the IMF; stable codes; full history in each file.",
+   "extraction_method": "SDMX 2.1 XML (StructureSpecificData); names from IMF code lists"
+  },
+  {
+   "source_id": "bb_nsdp_10g",
+   "publisher": "Bangladesh Bank (NSDP, IMF e-GDDS)",
+   "dataset": "Bangladesh Bank balance sheet, detailed (224 series)",
+   "url": "https://www.bb.org.bd/econdata/nsdp/xml/bgd/10g_bgd.xml",
+   "frequency": "monthly",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Machine-readable SDMX published for the IMF; stable codes; full history in each file.",
+   "extraction_method": "SDMX 2.1 XML (StructureSpecificData); names from IMF code lists"
+  },
+  {
+   "source_id": "bb_nsdp_20g",
+   "publisher": "Bangladesh Bank (NSDP, IMF e-GDDS)",
+   "dataset": "Deposit money banks balance sheet, detailed (334 series)",
+   "url": "https://www.bb.org.bd/econdata/nsdp/xml/bgd/20g_bgd.xml",
+   "frequency": "monthly",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Machine-readable SDMX published for the IMF; stable codes; full history in each file.",
+   "extraction_method": "SDMX 2.1 XML (StructureSpecificData); names from IMF code lists"
+  },
+  {
+   "source_id": "bb_nsdp_dots",
+   "publisher": "Bangladesh Bank (NSDP, IMF e-GDDS)",
+   "dataset": "Direction of trade by partner country (417 series)",
+   "url": "https://www.bb.org.bd/econdata/nsdp/xml/bgd/dots_bgd.xml",
+   "frequency": "monthly",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Machine-readable SDMX published for the IMF; stable codes; full history in each file.",
+   "extraction_method": "SDMX 2.1 XML (StructureSpecificData); names from IMF code lists"
+  },
+  {
+   "source_id": "bbh_bankdeposit",
+   "publisher": "Bangladesh Bank",
+   "dataset": "Scheduled banks' deposits (demand, time) and bank credit",
+   "url": "https://www.bb.org.bd/en/index.php/econdata/bankdeposit",
+   "frequency": "monthly",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Plain HTML table; checked from a GitHub runner on 2026-12-04.",
+   "extraction_method": "Generic Items x periods reader (parsers/bb_html_items.py)"
+  },
+  {
+   "source_id": "bbh_moneysupply",
+   "publisher": "Bangladesh Bank",
+   "dataset": "Money supply components (M1, M2)",
+   "url": "https://www.bb.org.bd/en/index.php/econdata/moneysupply",
+   "frequency": "monthly",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Plain HTML table; checked from a GitHub runner on 2026-12-04.",
+   "extraction_method": "Generic Items x periods reader (parsers/bb_html_items.py)"
+  },
+  {
+   "source_id": "bbh_monetarysurvey",
+   "publisher": "Bangladesh Bank",
+   "dataset": "Monetary survey (NFA, NDA, domestic credit)",
+   "url": "https://www.bb.org.bd/en/index.php/econdata/monetarysurvey",
+   "frequency": "monthly",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Plain HTML table; checked from a GitHub runner on 2026-12-04.",
+   "extraction_method": "Generic Items x periods reader (parsers/bb_html_items.py)"
+  },
+  {
+   "source_id": "bbh_inflation",
+   "publisher": "Bangladesh Bank",
+   "dataset": "CPI inflation (point to point, 12-month average)",
+   "url": "https://www.bb.org.bd/en/index.php/econdata/inflation",
+   "frequency": "monthly",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Plain HTML table; checked from a GitHub runner on 2026-12-04.",
+   "extraction_method": "Generic Items x periods reader (parsers/bb_html_items.py)"
+  },
+  {
+   "source_id": "bbh_nationalincome",
+   "publisher": "Bangladesh Bank",
+   "dataset": "National income aggregates (GDP, GNI, per capita)",
+   "url": "https://www.bb.org.bd/en/index.php/econdata/nationalincome",
+   "frequency": "fiscal_year",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Plain HTML table; checked from a GitHub runner on 2026-12-04.",
+   "extraction_method": "Generic Items x periods reader (parsers/bb_html_items.py)"
+  },
+  {
+   "source_id": "bbh_bop",
+   "publisher": "Bangladesh Bank",
+   "dataset": "Balance of payments summary, fiscal year to date",
+   "url": "https://www.bb.org.bd/en/index.php/econdata/bop",
+   "frequency": "monthly",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Plain HTML table; checked from a GitHub runner on 2026-12-04.",
+   "extraction_method": "Generic Items x periods reader (parsers/bb_html_items.py)"
+  },
+  {
+   "source_id": "bbh_bop_service",
+   "publisher": "Bangladesh Bank",
+   "dataset": "Services and income account, fiscal year to date",
+   "url": "https://www.bb.org.bd/en/index.php/econdata/bop_service",
+   "frequency": "monthly",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Plain HTML table; checked from a GitHub runner on 2026-12-04.",
+   "extraction_method": "Generic Items x periods reader (parsers/bb_html_items.py)"
+  },
+  {
+   "source_id": "bbh_bop_exp",
+   "publisher": "Bangladesh Bank",
+   "dataset": "Export shipments by commodity, fiscal year to date",
+   "url": "https://www.bb.org.bd/en/index.php/econdata/bop_exp_shipment",
+   "frequency": "monthly",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Plain HTML table; checked from a GitHub runner on 2026-12-04.",
+   "extraction_method": "Generic Items x periods reader (parsers/bb_html_items.py)"
+  },
+  {
+   "source_id": "bbh_bop_imp",
+   "publisher": "Bangladesh Bank",
+   "dataset": "Imports by commodity (customs), fiscal year to date",
+   "url": "https://www.bb.org.bd/en/index.php/econdata/bop_imp_statistics",
+   "frequency": "monthly",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Plain HTML table; checked from a GitHub runner on 2026-12-04.",
+   "extraction_method": "Generic Items x periods reader (parsers/bb_html_items.py)"
+  },
+  {
+   "source_id": "bbh_bop_remit",
+   "publisher": "Bangladesh Bank",
+   "dataset": "Remittances by country and by bank, fiscal year to date",
+   "url": "https://www.bb.org.bd/en/index.php/econdata/bop_remittance/1",
+   "frequency": "monthly",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Plain HTML table; checked from a GitHub runner on 2026-12-04.",
+   "extraction_method": "Generic Items x periods reader (parsers/bb_html_items.py)"
+  },
+  {
+   "source_id": "bbh_debtserv",
+   "publisher": "Bangladesh Bank",
+   "dataset": "Foreign aid receipts and debt repayments",
+   "url": "https://www.bb.org.bd/en/index.php/econdata/debtserv",
+   "frequency": "fiscal_year",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Plain HTML table; checked from a GitHub runner on 2026-12-04.",
+   "extraction_method": "Generic Items x periods reader (parsers/bb_html_items.py)"
+  },
+  {
+   "source_id": "bb_inst_rates_bank",
+   "publisher": "Bangladesh Bank",
+   "dataset": "Bank-wise weighted average deposit and lending rates and spread",
+   "url": "https://www.bb.org.bd/en/index.php/econdata/w_avg_interest",
+   "frequency": "monthly",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Plain HTML table; checked from a GitHub runner on 2026-12-04.",
+   "extraction_method": "Institution rows with deposit/advances/spread columns"
+  },
+  {
+   "source_id": "bb_inst_rates_nbfi",
+   "publisher": "Bangladesh Bank",
+   "dataset": "NBFI-wise weighted average deposit and lending rates and spread",
+   "url": "https://www.bb.org.bd/en/index.php/econdata/w_avg_interest_nbfi",
+   "frequency": "monthly",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Plain HTML table; checked from a GitHub runner on 2026-12-04.",
+   "extraction_method": "Institution rows with FI ID, deposit/lending/spread columns"
+  },
+  {
+   "source_id": "bb_fx_interbank",
+   "publisher": "Bangladesh Bank",
+   "dataset": "Interbank FX market: spot, forward, swap deals and volume; spot high/low/WAR",
+   "url": "https://www.bb.org.bd/en/index.php/fxmarket/interbank_fxmarket",
+   "frequency": "daily",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Plain HTML table; checked from a GitHub runner on 2026-12-04.",
+   "extraction_method": "HTML table read row by row"
+  },
+  {
+   "source_id": "bb_fx_auction",
+   "publisher": "Bangladesh Bank",
+   "dataset": "Bangladesh Bank FX auction results (buy/sell)",
+   "url": "https://www.bb.org.bd/en/index.php/fxmarket/fx_auction_result",
+   "frequency": "per_auction",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Plain HTML table; checked from a GitHub runner on 2026-12-04.",
+   "extraction_method": "HTML table read row by row"
+  },
+  {
+   "source_id": "bb_fx_refrate",
+   "publisher": "Bangladesh Bank",
+   "dataset": "FX reference rate USD/BDT (11:00 and 17:00)",
+   "url": "https://www.bb.org.bd/en/index.php/econdata/rfrexrate",
+   "frequency": "daily",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Plain HTML table; checked from a GitHub runner on 2026-12-04.",
+   "extraction_method": "HTML table read row by row"
+  },
+  {
+   "source_id": "bb_mmrr",
+   "publisher": "Bangladesh Bank",
+   "dataset": "Money market reference rates: DOMMR and BOFR (rate, volume, deals)",
+   "url": "https://www.bb.org.bd/en/index.php/monetaryactivity/money_market_ref_rate",
+   "frequency": "daily",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Plain HTML table; checked from a GitHub runner on 2026-12-04.",
+   "extraction_method": "HTML table read row by row"
+  },
+  {
+   "source_id": "bb_remit_html",
+   "publisher": "Bangladesh Bank",
+   "dataset": "Wage earners' remittance, monthly (USD and BDT)",
+   "url": "https://www.bb.org.bd/en/index.php/econdata/wageremitance",
+   "frequency": "monthly",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Plain HTML table; checked from a GitHub runner on 2026-12-04.",
+   "extraction_method": "HTML table read row by row"
+  },
+  {
+   "source_id": "bb_bankwise_rates_fnansys",
+   "publisher": "Bangladesh Bank",
+   "dataset": "Bank-wise product deposit and lending rates (fnansys pages)",
+   "url": "https://www.bb.org.bd/fnansys/interestdeposit.php",
+   "frequency": "monthly",
+   "feasibility": "Semi-automatic",
+   "feasibility_reason": "The site's firewall returns 'Request Rejected' to GitHub's servers. Needs the desktop fallback; useful for competitor analysis in Phase 3.",
+   "extraction_method": "Not built"
   }
  ]
 }
