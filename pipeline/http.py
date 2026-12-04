@@ -80,6 +80,8 @@ class PoliteClient:
                 self.requests_made += 1
                 if r.status_code == 200:
                     return Response(r.url, r.status_code, r.content, {k.lower(): v for k, v in r.headers.items()})
+                if r.status_code in (404, 410):
+                    raise FetchError(f"HTTP {r.status_code} for {url}")      # missing: retrying will not help
                 if r.status_code in (401, 403, 429):
                     # Do not hammer or work around access controls.
                     raise FetchError(f"HTTP {r.status_code} from {host} (access refused or rate-limited; not retried)")
