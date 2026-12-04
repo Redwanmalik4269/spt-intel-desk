@@ -1,1 +1,1 @@
-{"indicator_id":"bank_rate","name":"Bank rate (%)","unit":"percent","frequency":"on_change","decimals":2,"definition":"Bangladesh Bank bank rate.","points":[["2026-12-04",4.0,"VERIFIED","bb_homepage_rates"]],"transformations":{},"generated_at":"2026-12-04T11:45:50Z"}
+{"indicator_id":"bank_rate","name":"Bank rate (%)","unit":"percent","frequency":"on_change","decimals":2,"definition":"Bangladesh Bank bank rate.","points":[["2026-12-04",4.0,"VERIFIED","bb_homepage_rates"]],"transformations":{},"generated_at":"2026-12-04T11:46:23Z"}

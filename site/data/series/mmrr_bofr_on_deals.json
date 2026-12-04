@@ -1,1 +1,1 @@
-{"indicator_id":"mmrr_bofr_on_deals","name":"BOFR overnight deals","unit":"number","frequency":"daily","decimals":2,"definition":null,"points":[["2026-12-03",38.0,"VERIFIED","bb_mmrr"]],"transformations":{},"generated_at":"2026-12-04T11:45:50Z"}
+{"indicator_id":"mmrr_bofr_on_deals","name":"BOFR overnight deals","unit":"number","frequency":"daily","decimals":2,"definition":null,"points":[["2026-12-03",38.0,"VERIFIED","bb_mmrr"]],"transformations":{},"generated_at":"2026-12-04T11:46:23Z"}
