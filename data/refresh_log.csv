@@ -13,3 +13,4 @@ run_id,run_time,runner,source_id,status,rows_parsed,rows_added,rows_revised,rows
 20261204T1042Z-github,2026-12-04T10:42:22Z,github,bb_mei,SUCCESS,428,428,0,0,0,0,2026-10-31,1681.2,
 20261204T1042Z-github,2026-12-04T10:42:22Z,github,bb_met_excel,SUCCESS,51894,50860,0,50860,0,1034,2025-06-30,34.6,
 20261204T1042Z-github,2026-12-04T10:42:22Z,github,manual_inputs,NO_CHANGE,0,0,0,0,0,0,,0.0,
+20261204T1115Z-rebuild,2026-12-04T11:15:56Z,rebuild,manual_inputs,NO_CHANGE,0,0,0,0,0,0,,0.1,

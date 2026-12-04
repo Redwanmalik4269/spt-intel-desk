@@ -1,7 +1,7 @@
 {
-  "run_id": "20261204T1041Z-rebuild",
+  "run_id": "20261204T1115Z-rebuild",
   "runner": "rebuild",
-  "started_at": "2026-12-04T10:41:59Z",
+  "started_at": "2026-12-04T11:15:56Z",
   "sources": {
     "bb_homepage_rates": {
       "status": "SKIPPED",
@@ -39,10 +39,6 @@
       "status": "SKIPPED",
       "reason": "requested"
     },
-    "bb_met_excel": {
-      "status": "SKIPPED",
-      "reason": "requested"
-    },
     "manual_inputs": {
       "status": "NO_CHANGE",
       "error": "",
@@ -53,9 +49,9 @@
       "latest_period": "",
       "warnings": [],
       "consecutive_failures": 0,
-      "duration_s": 0.0
+      "duration_s": 0.1
     }
   },
-  "finished_at": "2026-12-04T10:41:59Z",
+  "finished_at": "2026-12-04T11:15:57Z",
   "http_requests": 0
 }
