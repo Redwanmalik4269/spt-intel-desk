@@ -1,1 +1,2 @@
 run_id,run_time,runner,source_id,status,rows_parsed,rows_added,rows_revised,rows_flagged,rows_unchanged,rows_rejected,latest_period,duration_s,error
+20261204T0955Z-github,2026-12-04T09:55:44Z,github,manual_inputs,NO_CHANGE,0,0,0,0,0,0,,0.1,

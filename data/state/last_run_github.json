@@ -1,0 +1,65 @@
+{
+  "run_id": "20261204T0955Z-github",
+  "runner": "github",
+  "started_at": "2026-12-04T09:55:44Z",
+  "sources": {
+    "bb_homepage_rates": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bb_fx": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bb_call_money": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bb_interest_rates": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bb_tbill": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bb_reserves": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bb_remittance": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bb_cofi_nbfi": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bb_mei": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bb_met_excel": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "bbs_cpi_wri": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "manual_inputs": {
+      "status": "NO_CHANGE",
+      "error": "",
+      "rows_added": 0,
+      "rows_revised": 0,
+      "rows_flagged": 0,
+      "rows_rejected": 0,
+      "latest_period": "",
+      "warnings": [],
+      "consecutive_failures": 0,
+      "duration_s": 0.1
+    }
+  },
+  "finished_at": "2026-12-04T09:55:45Z",
+  "http_requests": 0
+}
