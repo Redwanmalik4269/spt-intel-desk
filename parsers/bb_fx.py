@@ -39,7 +39,7 @@ def _page_date(text: str) -> date | None:
 
 
 def _rows_to_obs(ctx: Context, rows: list[list[str]], d: date, url: str, note: str) -> list[dict]:
-    out = []
+    out, seen = [], set()
     for cells in rows:
         cells = [c for c in cells if c != ""]
         if not cells:
@@ -47,11 +47,15 @@ def _rows_to_obs(ctx: Context, rows: list[list[str]], d: date, url: str, note: s
         code = cells[0].upper().strip()
         nums = [num(c) for c in cells[1:]]
         nums = [n for n in nums if n is not None]
+        if code in seen:                 # some files list a currency twice; keep the first (main) table
+            continue
         if code == "USD" and nums:
+            seen.add(code)
             war = nums[2] if len(nums) >= 3 else (sum(nums[:2]) / 2 if len(nums) >= 2 else nums[0])
             out.append(ctx.obs("fx_usd_bdt_war", d, war, "bdt_per_usd", source_url=url, release_date=d,
                                notes=f"{note}; bid/ask/WAR as published: {nums[:3]}"))
         elif code in CROSS and len(nums) >= 2:
+            seen.add(code)
             mid = (nums[0] + nums[1]) / 2
             out.append(ctx.obs(CROSS[code], d, round(mid, 6), "bdt_per_unit", source_url=url, release_date=d,
                                notes=f"{note}; mid of bid {nums[0]} / ask {nums[1]}"))

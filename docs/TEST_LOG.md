@@ -30,6 +30,14 @@ replay their commit on top of any newer one (fresh data wins on a clash) and reb
 after that; the run was restarted. Missing-file (404) responses are no longer retried, which
 shortens the history backfill.
 
+**Second collection run (restarted, 16:42-17:14 Dhaka): saved.** Stored: home-page rates 8, FX 264
+(BB's archive only goes back to 1 Oct 2026, so 44 days), call money 4, interest rates 76 months,
+T-bills 15, reserves 48 months, remittance 89 months, CoFI 26, MEI 428 values from 41 editions
+(Jul 2023 - Oct 2026; older editions lay out WRI/remittance differently, so those sections come only
+from recent editions). Duplicate currency rows inside archive files are now ignored.
+The workbook harvester was paused and its 50,860 raw values removed: some month rows had been given
+the wrong year.
+
 ---
 
 # Original Phase 1 log (3 December 2026)

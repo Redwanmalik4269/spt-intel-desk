@@ -230,8 +230,8 @@ sources:
     max_age_days: 120
     feasibility: Fully automatable
     feasibility_reason: Direct .xlsx download. Sheet layout could NOT be inspected in Phase 1 (the web reader cannot open binary files), so the harvester is generic and its output must be reviewed after the first run before curated indicators are mapped to it.
-    live_check: "2026-12-03 Links found on Economic Data page; file contents not readable by the web reader."
-    enabled: true
+    live_check: "2026-12-04 GitHub runner: both workbooks download (41 and 46 sheets); the generic harvester read ~50,000 values but some month rows got wrong years (no year on the row). Paused until Phase 2 maps the needed tables explicitly; the sheet inventory is kept in data/probe/bb_met_excel.json."
+    enabled: false
 
   - source_id: bbs_cpi_wri
     publisher: Bangladesh Bureau of Statistics

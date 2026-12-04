@@ -5,8 +5,8 @@ every version, and publishes a **Data Refresh Centre** web page your team opens 
 No servers, no paid services, no AI at runtime, no company data.
 
 **What Phase 1 delivers**
-* 11 connected sources (10 Bangladesh Bank sources + manual inputs), 64 curated indicators,
-  plus every series in BB's Monthly Economic Trends workbooks as raw series for later mapping.
+* 10 connected sources (9 Bangladesh Bank sources + manual inputs) feeding 64 curated indicators.
+  The Monthly Economic Trends workbook harvester is built but paused until Phase 2 maps its tables.
 * Validation, unit normalisation, revision tracking, STALE handling, automatic GitHub Issues.
 * Scheduled GitHub Actions workflow, desktop fallback for Windows, geo-block probe.
 * The Data Refresh Centre page (status of every source + latest figures with source links).
@@ -191,10 +191,14 @@ pip install reportlab && python tests/fixtures/make_fixtures.py && python -m pyt
 * **Parsers not yet run on live sources** (build environment had no access). Expect one or two
   small fixes after the first Live parser test. The comment at the top of each parser says what
   layout it expects.
-* **Monthly Economic Trends workbooks**: layout unseen, so every column is stored as a raw `met_*`
-  series and FLAGGED until someone maps the useful ones (`docs/ADD_A_SOURCE.md`).
-* **BBS CPI/WRI**: best effort; values stay FLAGGED until `layout_confirmed: true` is set in
-  `config/parsers/bbs_cpi_wri.yaml`. Verified CPI/WRI arrive via the MEI PDF about a month later.
+* **Monthly Economic Trends workbooks**: harvester paused. On the live files it read ~50,000 values
+  but gave some month rows the wrong year, so its output was removed. Phase 2 maps the needed tables
+  explicitly (inventory in `data/probe/bb_met_excel.json`).
+* **BBS CPI/WRI**: parked. The BBS portal's name does not resolve from GitHub. CPI/WRI arrive via the
+  MEI PDF about a month after BBS publishes them.
+* **Flags need a human**: e.g. June 2025 BPM6 reserves (+30% in a month, genuine after official
+  inflows) is FLAGGED by the 25% jump rule. Raise `max_jump_pct` in `config/validation.yaml` if you
+  judge such moves normal; a stored flag stays until the value is revised.
 * **MEI WRI table (section 7.2)** layout was not visible; the parser assumes 2 or 4 numbers per month
   row and rejects implausible rows.
 * **Call money and policy-rate history** start on the first run (no history download exists);

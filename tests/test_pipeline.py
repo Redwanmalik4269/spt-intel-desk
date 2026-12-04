@@ -136,4 +136,4 @@ def test_export_transformations(sandbox):
     d1 = dict(s["transformations"]["diff_1"])
     assert round(d1["2026-02-28"], 2) == -0.06
     ref = json.loads((root / "site/data/refresh_status.json").read_text())
-    assert ref["counts"]["connected"] == 11 and ref["last_run_finished_at"]
+    assert ref["counts"]["connected"] == 10 and ref["last_run_finished_at"]
