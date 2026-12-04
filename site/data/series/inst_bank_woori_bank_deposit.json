@@ -1,0 +1,1 @@
+{"indicator_id":"inst_bank_woori_bank_deposit","name":"Woori Bank: weighted average deposit rate (%)","unit":"percent","frequency":"monthly","decimals":2,"definition":null,"points":[["2026-09-30",1.1,"VERIFIED","bb_inst_rates_bank"]],"transformations":{},"generated_at":"2026-12-04T11:42:17Z"}
