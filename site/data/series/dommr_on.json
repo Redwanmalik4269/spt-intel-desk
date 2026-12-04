@@ -1,1 +1,1 @@
-{"indicator_id":"dommr_on","name":"DOMMR overnight (%)","unit":"percent","frequency":"daily","decimals":2,"definition":"Dhaka Overnight Money Market Rate.","points":[["2026-12-03",9.26,"VERIFIED","bb_homepage_rates"]],"transformations":{},"generated_at":"2026-12-04T11:45:22Z"}
+{"indicator_id":"dommr_on","name":"DOMMR overnight (%)","unit":"percent","frequency":"daily","decimals":2,"definition":"Dhaka Overnight Money Market Rate.","points":[["2026-12-03",9.26,"VERIFIED","bb_homepage_rates"]],"transformations":{},"generated_at":"2026-12-04T11:45:30Z"}

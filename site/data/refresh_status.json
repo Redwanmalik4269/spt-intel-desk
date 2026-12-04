@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T11:45:22Z",
+ "generated_at": "2026-12-04T11:45:30Z",
  "last_run_finished_at": "2026-12-04T11:44:13Z",
  "runs": {
   "github": {
@@ -852,8 +852,8 @@
    "connected": true,
    "health": "OK",
    "last_status": "NO_CHANGE",
-   "last_success_at": "2026-12-04T11:38:51Z",
-   "last_attempt_at": "2026-12-04T11:38:51Z",
+   "last_success_at": "2026-12-04T11:45:29Z",
+   "last_attempt_at": "2026-12-04T11:45:29Z",
    "latest_period": null,
    "next_expected_release": null,
    "error": null,
@@ -2152,22 +2152,6 @@
    "run_id": "20261204T1042Z-github",
    "run_time": "2026-12-04T10:42:22Z",
    "runner": "github",
-   "source_id": "bb_met_excel",
-   "status": "SUCCESS",
-   "rows_parsed": "51894",
-   "rows_added": "50860",
-   "rows_revised": "0",
-   "rows_flagged": "50860",
-   "rows_unchanged": "0",
-   "rows_rejected": "1034",
-   "latest_period": "2025-06-30",
-   "duration_s": "34.6",
-   "error": ""
-  },
-  {
-   "run_id": "20261204T1042Z-github",
-   "run_time": "2026-12-04T10:42:22Z",
-   "runner": "github",
    "source_id": "manual_inputs",
    "status": "NO_CHANGE",
    "rows_parsed": "0",
@@ -3106,6 +3090,22 @@
    "rows_rejected": "0",
    "latest_period": "2026-10-31",
    "duration_s": "24.6",
+   "error": ""
+  },
+  {
+   "run_id": "20261204T1145Z-rebuild",
+   "run_time": "2026-12-04T11:45:29Z",
+   "runner": "rebuild",
+   "source_id": "manual_inputs",
+   "status": "NO_CHANGE",
+   "rows_parsed": "0",
+   "rows_added": "0",
+   "rows_revised": "0",
+   "rows_flagged": "0",
+   "rows_unchanged": "0",
+   "rows_rejected": "0",
+   "latest_period": "",
+   "duration_s": "0.0",
    "error": ""
   }
  ],
