@@ -73,39 +73,51 @@ def harvest_sheet(name: str, df: pd.DataFrame, max_series: int, prefix: str = "m
     pc = best[0]
     info["period_column"] = pc
 
-    # first period row -> header rows above it
-    first_row, ctx_year = None, None
-    rows_periods = []
+    # period rows; a sheet may stack several tables, so start a new block when a period repeats
+    blocks, cur, seen, ctx_year = [], [], set(), None
     for i, v in enumerate(df.iloc[:, pc].tolist()):
         d, f, cy = classify_period(v, ctx_year)
         if cy is not None:
             ctx_year = cy
-        if d is not None:
-            rows_periods.append((i, d, f))
-            if first_row is None:
-                first_row = i
-    hdr = df.iloc[max(0, first_row - 6): first_row]
-    hdr = hdr[hdr.notna().sum(axis=1) > 1].ffill(axis=1)        # drop title rows (one filled cell)
-    labels = []
-    for c in range(df.shape[1]):
-        parts = [str(x).strip() for x in hdr.iloc[:, c].tolist() if isinstance(x, str) and x.strip()]
-        labels.append(" / ".join(dict.fromkeys(parts)) or f"col{c}")
+        if d is None:
+            continue
+        if (d, f) in seen:
+            blocks.append(cur)
+            cur, seen = [], set()
+        seen.add((d, f))
+        cur.append((i, d, f))
+    if cur:
+        blocks.append(cur)
+    info["blocks"] = len(blocks)
 
     out = []
-    for c in range(df.shape[1]):
-        if c == pc:
-            continue
-        vals = [(d, f, num(df.iat[i, c])) for i, d, f in rows_periods]
-        good = [(d, f, v) for d, f, v in vals if v is not None]
-        if len(good) < max(3, 0.5 * len(vals)):
-            continue
-        sid = f"{prefix}_{_slug(name, 20)}_{_slug(labels[c], 30)}_{c}"
-        for d, f, v in good:
-            out.append({"indicator_id": sid, "period_date": d, "value": v, "original_unit": "as_published",
-                        "indicator_name": f"{name}: {labels[c]}", "category": "met_raw", "frequency": f})
-        info["series"] += 1
-        if info["series"] >= max_series:
-            break
+    for b, rows_periods in enumerate(blocks):
+        first_row = rows_periods[0][0]
+        period_rows = {i for i, _, _ in rows_periods}
+        prev_end = blocks[b - 1][-1][0] + 1 if b else 0
+        hdr = df.iloc[max(prev_end, first_row - 6): first_row]
+        hdr = hdr[[i not in period_rows for i in hdr.index]] if len(hdr) else hdr
+        hdr = hdr[hdr.notna().sum(axis=1) > 1].ffill(axis=1)        # drop title rows (one filled cell)
+        labels = []
+        for c in range(df.shape[1]):
+            parts = [str(x).strip() for x in hdr.iloc[:, c].tolist() if isinstance(x, str) and x.strip()] if len(hdr) else []
+            labels.append(" / ".join(dict.fromkeys(parts)) or f"col{c}")
+        for c in range(df.shape[1]):
+            if c == pc:
+                continue
+            vals = [(d, f, num(df.iat[i, c])) for i, d, f in rows_periods]
+            good = [(d, f, v) for d, f, v in vals if v is not None]
+            if len(good) < max(3, 0.5 * len(vals)):
+                continue
+            blk = f"b{b + 1}_" if len(blocks) > 1 else ""
+            sid = f"{prefix}_{_slug(name, 20)}_{blk}{_slug(labels[c], 30)}_{c}"
+            for d, f, v in good:
+                out.append({"indicator_id": sid, "period_date": d, "value": v, "original_unit": "as_published",
+                            "indicator_name": f"{name}: {labels[c]}" + (f" (table {b + 1})" if blk else ""),
+                            "category": "met_raw", "frequency": f})
+            info["series"] += 1
+            if info["series"] >= max_series:
+                return out, info
     return out, info
 
 

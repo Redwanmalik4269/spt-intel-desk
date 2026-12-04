@@ -99,12 +99,12 @@ def parse_cpi(text: str, pub_end: date, cfg: dict) -> list[tuple[str, date, floa
 
 def parse_wri(text: str, pub_end: date, cfg: dict) -> list[tuple[str, date, float]]:
     for block in _regions(text, r"Wage\s+Rate\s+Index\s*\(\s*FY\s*22", r"Industrial\s+Production|Food\s+Situation"):
-        rows = _month_rows(block, {2, 4})
+        rows = _month_rows(block, {2, 4, 8})
         if not rows:
             continue
         out = []
         for d, nums in _dated(rows, pub_end):
-            cols = cfg["wri_columns_2"] if len(nums) == 2 else cfg["wri_columns_4"]
+            cols = cfg.get(f"wri_columns_{len(nums)}") or cfg["wri_columns_2"]
             vals = dict(zip(cols, nums))
             if 50 <= vals.get("wri_index", 0) <= 500 and -5 <= vals.get("wri_growth_p2p", 99) <= 30:
                 out += [("wri_index", d, vals["wri_index"]), ("wri_growth_p2p", d, vals["wri_growth_p2p"])]
@@ -130,34 +130,49 @@ def parse_yields(text: str, pub_end: date, cfg: dict) -> list[tuple[str, date, f
     return []
 
 
+def money_header_dates(lines: list[str]) -> list[date]:
+    """'Particulars June 2025R September June 2026P September July-September ...' with the missing
+    years wrapped onto the next line ('2025R 2026P FY26R FY27P'). Returns the 4 dated columns."""
+    for i, line in enumerate(lines):
+        if not re.search(r"\bParticulars\b", line):
+            continue
+        toks = []
+        for m in re.finditer(MONTH_RE + r"(?:[,\s]*(\d{4}))?", line, flags=re.I):
+            a, b = m.start(), m.end()
+            if (a > 0 and line[a - 1] == "-") or line[b:b + 1] == "-":
+                continue                                    # 'July-September' range columns
+            toks.append([month_num(m.group(1)), int(m.group(2)) if m.group(2) else None])
+        toks = toks[:4]
+        extra = [int(y) for y in re.findall(r"\b((?:19|20)\d{2})[RP]?\b", lines[i + 1] if i + 1 < len(lines) else "")]
+        for t in toks:
+            if t[1] is None and extra:
+                t[1] = extra.pop(0)
+        if len(toks) == 4 and all(t[1] for t in toks):
+            return [month_end(y, m) for m, y in toks]
+    return []
+
+
 def parse_money(text: str) -> list[tuple[str, date, float, str]]:
     """Broad money and private-sector credit: 4 dated level columns, y-o-y % on the next line."""
     lines = text.splitlines()
+    dates = money_header_dates(lines)
+    if len(dates) != 4:
+        return []
     out = []
-    targets = [(r"Broad\s+money", "broad_money"), (r"Private\s+Sector", "private_credit")]
-    last_dates: list[date] = []
+    targets = [(r"^\s*Broad\s+money", "broad_money"), (r"Private\s+Sector\s+-?\d", "private_credit"),
+               (r"^\s*ii\)\s*Private\s+Sector", "private_credit")]
     for i, line in enumerate(lines):
         for pat, key in targets:
             if not re.search(pat, line, flags=re.I):
                 continue
-            nums = numbers_in(re.split(pat, line, flags=re.I)[-1])
-            nums = [n for n in nums if abs(n) >= 1000]          # levels are in crore (6-7 digits)
+            nums = [n for n in numbers_in(re.split(r"Sector|money\s*(?:\(A\+B\))?", line, flags=re.I)[-1]) if abs(n) >= 1000]
             if len(nums) < 4 or i + 1 >= len(lines):
                 continue
             growth = re.findall(r"\(([+\-]?\d+\.?\d*)\)", lines[i + 1])
-            # dated column headers (may wrap over several lines): month-year tokens above this line
-            hdr = " ".join(lines[max(0, i - 12): i])
-            dates = [month_end(int(y), month_num(mn)) for mn, y in
-                     re.findall(MONTH_RE + r"[,\s]*(?:R|P)?\s*(\d{4})", hdr, flags=re.I)]
-            if len(dates) >= 4:
-                last_dates = dates[-4:]
-            if len(last_dates) < 4:
-                continue
             for j in range(4):
-                out.append((f"{key}_level", last_dates[j], nums[j], "crore_bdt"))
+                out.append((f"{key}_level", dates[j], nums[j], "crore_bdt"))
                 if j < len(growth):
-                    out.append((f"{key}_yoy", last_dates[j], float(growth[j]), "percent"))
-    # keep first occurrence of each (indicator, date) - the table, not later mentions
+                    out.append((f"{key}_yoy", dates[j], float(growth[j]), "percent"))
     seen, uniq = set(), []
     for o in out:
         if (o[0], o[1]) not in seen:
@@ -167,12 +182,12 @@ def parse_money(text: str) -> list[tuple[str, date, float, str]]:
 
 
 def parse_remittance(text: str) -> list[tuple[str, date, float]]:
-    for block in _regions(text, r"Inward\s+Workers'?\s*\.?\s*Remittance", r"Top\s+Ten|Foreign\s+Exchange\s+Reserves"):
-        fys = [fy_start_from_label(f"FY{x}") for x in re.findall(r"FY\s*(\d{2})\s*[RP]?\b", block)]
+    for block in _regions(text, r"Inward\s+Workers.?\s*Remittance", r"Top\s+Ten|Foreign\s+Exchange\s+Reserves"):
+        hdr = re.search(r"Month\s+FY\s*(\d{2})\s*[RP]?\s+FY\s*(\d{2})", block)   # 'Month FY26R FY27P'
         rows = _month_rows(block, {2})
-        if len(fys) < 2 or not rows:
+        if not hdr or not rows:
             continue
-        prev_fy, cur_fy = fys[-2], fys[-1]
+        prev_fy, cur_fy = (fy_start_from_label(f"FY{x}") for x in hdr.groups())
         if cur_fy != prev_fy + 1:
             continue
         out = []

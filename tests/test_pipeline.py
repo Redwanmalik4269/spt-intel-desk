@@ -84,6 +84,14 @@ def test_one_failure_does_not_stop_run_and_marks_stale(sandbox, monkeypatch):
 
 def test_flagged_values_and_headline_choice(sandbox):
     root = sandbox["root"]
+    import yaml
+    p = root / "config/sources.yaml"
+    d = yaml.safe_load(p.read_text())
+    for s in d["sources"]:
+        if s["source_id"] == "bbs_cpi_wri":
+            s["enabled"], s["runner"] = True, "github"          # parked in production; switched on to test
+    p.write_text(yaml.safe_dump(d, sort_keys=False))
+    sandbox["config"].clear_caches()
     run.main(["--force"])
     rem = [r for r in _rows(root, "bb_remittance") if r["period_date"].startswith("2019-0")]
     assert rem and all(r["status"] == "FLAGGED" for r in rem)
@@ -128,4 +136,4 @@ def test_export_transformations(sandbox):
     d1 = dict(s["transformations"]["diff_1"])
     assert round(d1["2026-02-28"], 2) == -0.06
     ref = json.loads((root / "site/data/refresh_status.json").read_text())
-    assert ref["counts"]["connected"] == 12 and ref["last_run_finished_at"]
+    assert ref["counts"]["connected"] == 11 and ref["last_run_finished_at"]

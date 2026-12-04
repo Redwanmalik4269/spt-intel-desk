@@ -21,9 +21,9 @@ cpi_columns:
   - cpi_nonfood_p2p
 cpi_store: [cpi_general_12ma, cpi_food_12ma, cpi_nonfood_12ma, cpi_general_index, cpi_general_p2p, cpi_food_p2p, cpi_nonfood_p2p]
 
-# Section 7.2 Wage Rate Index (national). Layout NOT seen in Phase 1 checks.
-# Assumed: month row with (index, growth) for point-to-point. If the row has 4 numbers the
-# parser assumes 12-month-average (index, growth) then point-to-point (index, growth).
+# Section 7.2 Wage Rate Index (national). October 2026 edition: each month row has 8 numbers,
+# (index, growth) for General, Agriculture, Industry, Service. Only General is stored.
+wri_columns_8: [wri_index, wri_growth_p2p, wri_agri_index, wri_agri_growth, wri_ind_index, wri_ind_growth, wri_serv_index, wri_serv_growth]
 wri_columns_2: [wri_index, wri_growth_p2p]
 wri_columns_4: [wri_12ma_index, wri_growth_12ma, wri_index, wri_growth_p2p]
 

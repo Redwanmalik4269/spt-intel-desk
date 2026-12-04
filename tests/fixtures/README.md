@@ -10,6 +10,9 @@ These files exist only so the parsers and the pipeline can be tested offline.
   text renderings (remittance PDF, MEI PDF) or are **purely synthetic** (Monthly Economic Trends
   workbook, BBS workbook), because those layouts could not be seen at all.
 
+Files named `*_live_*` are **real captures** downloaded by a GitHub runner on 2026-12-04 (public
+Bangladesh Bank pages), kept so parsers stay tested against the real layout.
+
 Nothing in this folder is ever read by the scheduled pipeline. Passing tests here proves the
 pipeline logic (validation, revisions, stale handling, failure isolation, exports) and that the
 parsers handle the layouts *as far as they were seen*; it does **not** prove the parsers work on

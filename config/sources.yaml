@@ -124,7 +124,7 @@ sources:
   - source_id: bb_tbill
     publisher: Bangladesh Bank
     dataset: Treasury Bill/Bond auction results
-    indicators: [tbill_14d_cutoff, tbill_91d_cutoff, tbill_182d_cutoff, tbill_364d_cutoff, bgtb_2y_cutoff, bgtb_5y_cutoff, bgtb_10y_cutoff, bgtb_15y_cutoff, bgtb_20y_cutoff, frtb_3y_cutoff]
+    indicators: [tbill_14d_cutoff, tbill_91d_cutoff, tbill_182d_cutoff, tbill_364d_cutoff, bgtb_2y_cutoff, bgtb_5y_cutoff, bgtb_10y_cutoff, bgtb_15y_cutoff, bgtb_20y_cutoff, frtb_3y_cutoff, bgtb_std_2y, bgtb_std_5y, bgtb_std_10y, bgtb_std_15y, bgtb_std_20y]
     url: https://www.bb.org.bd/en/index.php/monetaryactivity/treasury
     format: html
     extraction_method: HTML table (Issue date, Tenor and name, Remaining maturity, bids, cut-off yield); bucketed by remaining maturity
@@ -244,12 +244,12 @@ sources:
     expected_release_lag: 10
     parser: bbs_cpi_wri
     schedule: window:1-20
-    runner: github
+    runner: desktop
     max_age_days: 50
     feasibility: Semi-automatic
     feasibility_reason: The new BBS portal page lists PDF/Excel per month, but link URLs are hashed and the page may be rendered by JavaScript. Parser is best-effort; the same CPI/WRI figures arrive about a month later through bb_mei (fully automated), which is the fallback.
-    live_check: "2026-12-03 Page reachable; shows 'Monthly Release on Price & Wage Statistics' with PDF/Excel per month, but the web reader could not see link targets. The page's month list appeared to stop at February 2026 - BBS may be updating elsewhere."
-    enabled: true
+    live_check: "2026-12-04 GitHub runner: host name does not resolve (DNS NameResolutionError), so it cannot run on GitHub. Parked: CPI/WRI come from bb_mei. To use it, set enabled: true here and run it on the desktop fallback (runner: desktop, runner_mode: both). Earlier, 2026-12-03 Page reachable; shows 'Monthly Release on Price & Wage Statistics' with PDF/Excel per month, but the web reader could not see link targets. The page's month list appeared to stop at February 2026 - BBS may be updating elsewhere."
+    enabled: false
 
   - source_id: mcci_pmi
     publisher: MCCI and Policy Exchange of Bangladesh

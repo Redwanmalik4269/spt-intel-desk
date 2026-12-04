@@ -127,3 +127,46 @@ def test_bbs_best_effort(sandbox):
     r = _run(sandbox, "bbs_cpi_wri")
     assert _val(r, "cpi_general_p2p", date(2026, 11, 30)) == 8.20
     assert all(o.get("flag") for o in r.observations)                      # unconfirmed layout -> flagged
+
+
+def test_met_stacked_tables_are_split():
+    import pandas as pd
+    from parsers.bb_met_excel import harvest_sheet
+    rows = [["Table A"], ["Year", "Exports", "Imports"], ["2022-23", 1, 2], ["2023-24", 3, 4], ["2024-25", 5, 6],
+            [None], ["Table B"], ["Year", "Reserves", "Rate"], ["2022-23", 7, 8], ["2023-24", 9, 10], ["2024-25", 11, 12]]
+    df = pd.DataFrame(rows)
+    obs, info = harvest_sheet("S", df, 80)
+    assert info["blocks"] == 2
+    ids = {o["indicator_id"] for o in obs}
+    assert any("b2_" in i and "reserves" in i for i in ids)
+    assert len(obs) == len({(o["indicator_id"], o["period_date"]) for o in obs})   # no duplicates
+
+
+def test_tbill_on_live_capture(sandbox):
+    """Real page saved from a GitHub runner on 2026-12-04."""
+    import json
+    fx = sandbox["fixtures"]
+    idx = json.loads((fx / "index.json").read_text())
+    idx["https://www.bb.org.bd/en/index.php/monetaryactivity/treasury"] = "treasury_live_20261204.html"
+    (fx / "index.json").write_text(json.dumps(idx))
+    r = _run(sandbox, "bb_tbill")
+    assert _val(r, "tbill_91d_cutoff", date(2026, 11, 30)) == 8.1193
+    assert _val(r, "tbill_14d_cutoff", date(2026, 10, 29)) == 8.9707
+    assert _val(r, "bgtb_std_10y", date(2026, 12, 3)) == 9.32          # snapshot on retrieval date (Dhaka)
+
+
+def test_mei_on_live_capture(sandbox):
+    """Real October 2026 edition, downloaded by a GitHub runner on 2026-12-04."""
+    from pipeline import config
+    from parsers import bb_mei
+    content = (sandbox["fixtures"] / "mei_live_2026_october.pdf").read_bytes()
+    items, notes = bb_mei.parse_edition(content, 2026, 10, config.parser_config("bb_mei"))
+    assert notes == []
+    v = {(i, d): x for i, d, x, _ in items}
+    assert v[("cpi_general_p2p", date(2026, 10, 31))] == 8.27
+    assert v[("cpi_food_p2p", date(2026, 10, 31))] == 6.40
+    assert v[("wri_growth_p2p", date(2026, 10, 31))] == 7.63
+    assert v[("private_credit_yoy", date(2026, 9, 30))] == 4.09
+    assert v[("broad_money_yoy", date(2026, 9, 30))] == 12.97
+    assert v[("remittance_monthly", date(2026, 10, 31))] == 2874
+    assert v[("tbill_91d_wavg_m", date(2026, 10, 31))] == 8.10
