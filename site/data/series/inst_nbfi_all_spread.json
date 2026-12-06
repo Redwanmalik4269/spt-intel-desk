@@ -1,1 +1,1 @@
-{"indicator_id":"inst_nbfi_all_spread","name":"ALL NBFIs: spread (%)","unit":"percent","frequency":"monthly","decimals":2,"definition":null,"points":[["2026-10-31",3.81,"VERIFIED","bb_inst_rates_nbfi"]],"transformations":{},"generated_at":"2026-12-06T16:28:08Z"}
+{"indicator_id":"inst_nbfi_all_spread","name":"ALL NBFIs: spread (%)","unit":"percent","frequency":"monthly","decimals":2,"definition":null,"points":[["2026-10-31",3.81,"VERIFIED","bb_inst_rates_nbfi"]],"transformations":{},"generated_at":"2026-12-06T21:00:23Z"}
