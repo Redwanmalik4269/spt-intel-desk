@@ -1,43 +1,43 @@
 {
-  "run_id": "20261206T1626Z-github",
+  "run_id": "20261206T2058Z-github",
   "runner": "github",
-  "started_at": "2026-12-06T16:26:15Z",
+  "started_at": "2026-12-06T20:58:28Z",
   "sources": {
     "bb_homepage_rates": {
-      "status": "SUCCESS",
-      "error": "",
-      "rows_added": 8,
-      "rows_revised": 0,
-      "rows_flagged": 0,
-      "rows_rejected": 0,
-      "latest_period": "2026-12-06",
-      "warnings": [],
-      "consecutive_failures": 0,
-      "duration_s": 5.1
-    },
-    "bb_fx": {
-      "status": "SUCCESS",
-      "error": "",
-      "rows_added": 6,
-      "rows_revised": 0,
-      "rows_flagged": 0,
-      "rows_rejected": 0,
-      "latest_period": "2026-12-06",
-      "warnings": [],
-      "consecutive_failures": 0,
-      "duration_s": 1.5
-    },
-    "bb_call_money": {
       "status": "SUCCESS",
       "error": "",
       "rows_added": 4,
       "rows_revised": 0,
       "rows_flagged": 0,
       "rows_rejected": 0,
+      "latest_period": "2026-12-07",
+      "warnings": [],
+      "consecutive_failures": 0,
+      "duration_s": 4.6
+    },
+    "bb_fx": {
+      "status": "NO_CHANGE",
+      "error": "",
+      "rows_added": 0,
+      "rows_revised": 0,
+      "rows_flagged": 0,
+      "rows_rejected": 0,
       "latest_period": "2026-12-06",
       "warnings": [],
       "consecutive_failures": 0,
-      "duration_s": 2.7
+      "duration_s": 1.9
+    },
+    "bb_call_money": {
+      "status": "NO_CHANGE",
+      "error": "",
+      "rows_added": 0,
+      "rows_revised": 0,
+      "rows_flagged": 0,
+      "rows_rejected": 0,
+      "latest_period": "2026-12-06",
+      "warnings": [],
+      "consecutive_failures": 0,
+      "duration_s": 2.9
     },
     "bb_interest_rates": {
       "status": "SKIPPED",
@@ -46,7 +46,7 @@
     "bb_tbill": {
       "status": "SUCCESS",
       "error": "",
-      "rows_added": 8,
+      "rows_added": 5,
       "rows_revised": 0,
       "rows_flagged": 0,
       "rows_rejected": 0,
@@ -64,16 +64,8 @@
       "reason": "outside window / already updated: weekly check"
     },
     "bb_cofi_nbfi": {
-      "status": "NO_CHANGE",
-      "error": "",
-      "rows_added": 0,
-      "rows_revised": 0,
-      "rows_flagged": 0,
-      "rows_rejected": 0,
-      "latest_period": "2026-09-30",
-      "warnings": [],
-      "consecutive_failures": 0,
-      "duration_s": 2.8
+      "status": "SKIPPED",
+      "reason": "weekly:SUN"
     },
     "bb_mei": {
       "status": "SKIPPED",
@@ -101,7 +93,7 @@
       "latest_period": "2026-06-30",
       "warnings": [],
       "consecutive_failures": 0,
-      "duration_s": 3.5
+      "duration_s": 3.3
     },
     "bb_nsdp_cpi": {
       "status": "NO_CHANGE",
@@ -113,7 +105,7 @@
       "latest_period": "2026-10-31",
       "warnings": [],
       "consecutive_failures": 0,
-      "duration_s": 2.4
+      "duration_s": 2.5
     },
     "bb_nsdp_cgo": {
       "status": "NO_CHANGE",
@@ -125,7 +117,7 @@
       "latest_period": "2026-09-30",
       "warnings": [],
       "consecutive_failures": 0,
-      "duration_s": 4.3
+      "duration_s": 3.8
     },
     "bb_nsdp_cgd": {
       "status": "NO_CHANGE",
@@ -137,7 +129,7 @@
       "latest_period": "2026-06-30",
       "warnings": [],
       "consecutive_failures": 0,
-      "duration_s": 1.7
+      "duration_s": 2.1
     },
     "bb_nsdp_dcs": {
       "status": "NO_CHANGE",
@@ -173,7 +165,7 @@
       "latest_period": "2026-10-31",
       "warnings": [],
       "consecutive_failures": 0,
-      "duration_s": 5.1
+      "duration_s": 4.8
     },
     "bb_nsdp_spi": {
       "status": "NO_CHANGE",
@@ -185,7 +177,7 @@
       "latest_period": "2026-11-30",
       "warnings": [],
       "consecutive_failures": 0,
-      "duration_s": 0.8
+      "duration_s": 1.1
     },
     "bb_nsdp_bop6": {
       "status": "NO_CHANGE",
@@ -197,7 +189,7 @@
       "latest_period": "2026-09-30",
       "warnings": [],
       "consecutive_failures": 0,
-      "duration_s": 7.5
+      "duration_s": 6.3
     },
     "bb_nsdp_exd": {
       "status": "NO_CHANGE",
@@ -221,7 +213,7 @@
       "latest_period": "2026-10-31",
       "warnings": [],
       "consecutive_failures": 0,
-      "duration_s": 3.5
+      "duration_s": 3.3
     },
     "bb_nsdp_mt": {
       "status": "NO_CHANGE",
@@ -233,7 +225,7 @@
       "latest_period": "2026-09-30",
       "warnings": [],
       "consecutive_failures": 0,
-      "duration_s": 3.0
+      "duration_s": 3.2
     },
     "bb_nsdp_iip6": {
       "status": "NO_CHANGE",
@@ -245,7 +237,7 @@
       "latest_period": "2026-06-30",
       "warnings": [],
       "consecutive_failures": 0,
-      "duration_s": 3.5
+      "duration_s": 3.0
     },
     "bb_nsdp_exr": {
       "status": "NO_CHANGE",
@@ -257,7 +249,7 @@
       "latest_period": "2026-10-31",
       "warnings": [],
       "consecutive_failures": 0,
-      "duration_s": 1.9
+      "duration_s": 2.4
     },
     "bb_nsdp_pi": {
       "status": "NO_CHANGE",
@@ -293,7 +285,7 @@
       "latest_period": "2026-08-31",
       "warnings": [],
       "consecutive_failures": 0,
-      "duration_s": 3.0
+      "duration_s": 3.1
     },
     "bb_nsdp_fsd": {
       "status": "NO_CHANGE",
@@ -305,7 +297,7 @@
       "latest_period": "2026-06-30",
       "warnings": [],
       "consecutive_failures": 0,
-      "duration_s": 2.9
+      "duration_s": 10.6
     },
     "bb_nsdp_fs2": {
       "status": "NO_CHANGE",
@@ -317,7 +309,7 @@
       "latest_period": "2026-06-30",
       "warnings": [],
       "consecutive_failures": 0,
-      "duration_s": 3.0
+      "duration_s": 0.4
     },
     "bb_nsdp_woe": {
       "status": "NO_CHANGE",
@@ -329,7 +321,7 @@
       "latest_period": "2026-10-31",
       "warnings": [],
       "consecutive_failures": 0,
-      "duration_s": 3.0
+      "duration_s": 2.9
     },
     "bb_nsdp_pop": {
       "status": "NO_CHANGE",
@@ -353,7 +345,7 @@
       "latest_period": "2022-12-31",
       "warnings": [],
       "consecutive_failures": 0,
-      "duration_s": 3.1
+      "duration_s": 3.0
     },
     "bb_nsdp_bopanltcl": {
       "status": "NO_CHANGE",
@@ -365,7 +357,7 @@
       "latest_period": "2025-06-30",
       "warnings": [],
       "consecutive_failures": 0,
-      "duration_s": 2.9
+      "duration_s": 3.0
     },
     "bb_nsdp_5sr": {
       "status": "NO_CHANGE",
@@ -377,7 +369,7 @@
       "latest_period": "2026-10-31",
       "warnings": [],
       "consecutive_failures": 0,
-      "duration_s": 3.0
+      "duration_s": 4.1
     },
     "bb_nsdp_fas": {
       "status": "NO_CHANGE",
@@ -389,7 +381,7 @@
       "latest_period": "2025-12-31",
       "warnings": [],
       "consecutive_failures": 0,
-      "duration_s": 3.0
+      "duration_s": 2.8
     },
     "bb_nsdp_ir": {
       "status": "NO_CHANGE",
@@ -413,7 +405,7 @@
       "latest_period": "2026-10-31",
       "warnings": [],
       "consecutive_failures": 0,
-      "duration_s": 2.7
+      "duration_s": 1.9
     },
     "bbh_bankdeposit": {
       "status": "SKIPPED",
@@ -468,21 +460,21 @@
       "reason": "outside window / already updated: weekly check"
     },
     "bb_fx_interbank": {
-      "status": "SUCCESS",
+      "status": "NO_CHANGE",
       "error": "",
-      "rows_added": 9,
+      "rows_added": 0,
       "rows_revised": 0,
       "rows_flagged": 0,
       "rows_rejected": 0,
       "latest_period": "2026-12-03",
       "warnings": [],
       "consecutive_failures": 0,
-      "duration_s": 3.0
+      "duration_s": 3.1
     },
     "bb_fx_auction": {
-      "status": "SUCCESS",
+      "status": "NO_CHANGE",
       "error": "",
-      "rows_added": 12,
+      "rows_added": 0,
       "rows_revised": 0,
       "rows_flagged": 0,
       "rows_rejected": 0,
@@ -492,9 +484,9 @@
       "duration_s": 3.0
     },
     "bb_fx_refrate": {
-      "status": "SUCCESS",
+      "status": "NO_CHANGE",
       "error": "",
-      "rows_added": 4,
+      "rows_added": 0,
       "rows_revised": 0,
       "rows_flagged": 0,
       "rows_rejected": 0,
@@ -504,9 +496,9 @@
       "duration_s": 3.0
     },
     "bb_mmrr": {
-      "status": "SUCCESS",
+      "status": "NO_CHANGE",
       "error": "",
-      "rows_added": 6,
+      "rows_added": 0,
       "rows_revised": 0,
       "rows_flagged": 0,
       "rows_rejected": 0,
@@ -520,6 +512,6 @@
       "reason": "outside window / already updated: weekly check"
     }
   },
-  "finished_at": "2026-12-06T16:28:06Z",
-  "http_requests": 37
+  "finished_at": "2026-12-06T21:00:20Z",
+  "http_requests": 36
 }
