@@ -1,1 +1,1 @@
-{"indicator_id":"inst_bank_state_owned_banks_spread","name":"State Owned Banks: spread (%)","unit":"percent","frequency":"monthly","decimals":2,"definition":null,"points":[["2026-09-30",5.4,"VERIFIED","bb_inst_rates_bank"]],"transformations":{},"generated_at":"2026-12-06T21:00:23Z"}
+{"indicator_id":"inst_bank_state_owned_banks_spread","name":"State Owned Banks: spread (%)","unit":"percent","frequency":"monthly","decimals":2,"definition":null,"points":[["2026-09-30",5.4,"VERIFIED","bb_inst_rates_bank"]],"transformations":{},"generated_at":"2026-12-07T20:52:23Z"}
