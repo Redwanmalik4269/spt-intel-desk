@@ -1,7 +1,7 @@
 {
  "dataset": "ora_bgd",
  "series": 37,
- "observations": 5461,
- "prepared": "2026-11-05",
- "placeholders_skipped": 649
+ "observations": 5486,
+ "prepared": "2026-12-08",
+ "placeholders_skipped": 667
 }
