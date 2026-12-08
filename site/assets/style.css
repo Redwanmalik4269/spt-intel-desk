@@ -110,7 +110,7 @@ td.val { font-weight: 700; }
 tr.cat td { background: #EEF2F0; font-weight: 700; color: var(--brand); }
 .badge { display: inline-block; padding: .05rem .5rem; border-radius: var(--radius-s); font-size: .82rem; font-weight: 700; border: 1px solid currentColor; white-space: nowrap; }
 .s-VERIFIED { color: var(--ok); } .s-REVISED { color: var(--manual); } .s-FLAGGED { color: var(--review); }
-.s-STALE { color: var(--stale); } .s-MANUAL { color: var(--manual); background: #EEF4F9; } .s-NO_DATA { color: var(--idle); }
+.s-STALE { color: var(--stale); } .s-MANUAL { color: var(--manual); background: #EEF4F9; } .s-NO_DATA { color: var(--idle); } .s-PROVISIONAL { color: var(--review); background: #FBF3E6; }
 .newer { display: block; margin-top: .2rem; font-size: .83rem; color: var(--review); }
 .download { margin-top: .75rem; }
 .log td:nth-child(7) { color: var(--failed); max-width: 36ch; }

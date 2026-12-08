@@ -90,7 +90,7 @@ def build_rows(raw_obs: list[dict], source: dict, retrieved_at: datetime,
             seen.add(key)
 
             notes = [o["notes"]] if o.get("notes") else []
-            status = "MANUAL" if o.get("manual") else "VERIFIED"
+            status = "MANUAL" if o.get("manual") else "PROVISIONAL" if o.get("provisional") else "VERIFIED"
             if o.get("flag"):
                 status = "FLAGGED"
                 notes.append(str(o["flag"]))

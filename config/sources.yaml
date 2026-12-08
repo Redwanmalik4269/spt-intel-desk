@@ -1471,3 +1471,28 @@ sources:
     feasibility_reason: "Bangla PDF; the price sentence extracts readably. Checked on the December 2026 notice only."
     live_check: "2026-12-08 GitHub runner: public pages, HTTP 200."
     enabled: true
+
+  - source_id: news_cpi
+    publisher: "News reports of the BBS release"
+    dataset: "Provisional CPI inflation and wage growth until Bangladesh Bank publishes"
+    indicators: [cpi_general_p2p, cpi_food_p2p, cpi_nonfood_p2p, cpi_general_12ma, wri_growth_p2p]
+    url: https://www.tbsnews.net/economy
+    outlets:
+      - https://www.tbsnews.net/economy
+      - https://bdnews24.com/economy
+      - https://bangladeshpost.net/
+      - https://thefinancialexpress.com.bd/
+    min_outlets: 2
+    max_articles: 4
+    format: html
+    extraction_method: "Fixed sentence patterns; needs two outlets to agree (parsers/news_cpi.py)"
+    frequency: monthly
+    expected_release_lag: 7
+    parser: news_cpi
+    schedule: daily
+    runner: github
+    max_age_days: 400
+    feasibility: Semi-automatic
+    feasibility_reason: "News wording can change; nothing is stored unless two outlets agree."
+    live_check: "2026-12-08 GitHub runner: the four listed outlets readable; Dhaka Tribune, BSS and Ittefaq refuse (403) and are not used."
+    enabled: true

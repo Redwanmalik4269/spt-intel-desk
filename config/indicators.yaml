@@ -33,7 +33,7 @@ indicators:
     frequency: monthly
     unit: percent
     definition: "Year-on-year change in the national Consumer Price Index (base FY22=100)."
-    sources: [bbs_cpi_wri, bb_mei]
+    sources: [bbs_cpi_wri, bb_mei, news_cpi]
     transformations: [level, diff_1]
     modules: [executive, data_centre, purchasing_power, savings_index]
     decimals: 2
@@ -43,7 +43,7 @@ indicators:
     frequency: monthly
     unit: percent
     definition: "Year-on-year change in the food CPI."
-    sources: [bbs_cpi_wri, bb_mei]
+    sources: [bbs_cpi_wri, bb_mei, news_cpi]
     transformations: [level, diff_1]
     modules: [data_centre, purchasing_power]
     decimals: 2
@@ -53,7 +53,7 @@ indicators:
     frequency: monthly
     unit: percent
     definition: "Year-on-year change in the non-food CPI."
-    sources: [bbs_cpi_wri, bb_mei]
+    sources: [bbs_cpi_wri, bb_mei, news_cpi]
     transformations: [level, diff_1]
     modules: [data_centre]
     decimals: 2
@@ -63,7 +63,7 @@ indicators:
     frequency: monthly
     unit: percent
     definition: "Average of the last 12 months' index over the previous 12 months."
-    sources: [bbs_cpi_wri, bb_mei]
+    sources: [bbs_cpi_wri, bb_mei, news_cpi]
     transformations: [level]
     modules: [data_centre]
     decimals: 2
@@ -103,7 +103,7 @@ indicators:
     frequency: monthly
     unit: percent
     definition: "Year-on-year growth of the BBS Wage Rate Index (national). A proxy for low-skilled wages only; salaried workers are not covered."
-    sources: [bbs_cpi_wri, bb_mei]
+    sources: [bbs_cpi_wri, bb_mei, news_cpi]
     transformations: [level, diff_1]
     modules: [executive, purchasing_power]
     decimals: 2
