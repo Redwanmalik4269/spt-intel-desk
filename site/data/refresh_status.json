@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-08T10:02:01Z",
- "last_run_finished_at": "2026-12-08T09:57:39Z",
+ "generated_at": "2026-12-08T10:05:49Z",
+ "last_run_finished_at": "2026-12-08T10:05:45Z",
  "runs": {
   "github": {
-   "run_id": "20261208T0956Z-github",
+   "run_id": "20261208T1005Z-github",
    "runner": "github",
-   "started_at": "2026-12-08T09:56:58Z",
+   "started_at": "2026-12-08T10:05:33Z",
    "sources": {
     "bb_homepage_rates": {
      "status": "SKIPPED",
@@ -44,16 +44,8 @@
      "reason": "requested"
     },
     "manual_inputs": {
-     "status": "NO_CHANGE",
-     "error": "",
-     "rows_added": 0,
-     "rows_revised": 0,
-     "rows_flagged": 0,
-     "rows_rejected": 0,
-     "latest_period": "2026-12-01",
-     "warnings": [],
-     "consecutive_failures": 0,
-     "duration_s": 0.1
+     "status": "SKIPPED",
+     "reason": "requested"
     },
     "bb_nsdp_nag": {
      "status": "SKIPPED",
@@ -236,61 +228,41 @@
      "reason": "requested"
     },
     "fred_daily": {
-     "status": "NO_CHANGE",
-     "error": "",
-     "rows_added": 0,
-     "rows_revised": 0,
-     "rows_flagged": 0,
-     "rows_rejected": 0,
-     "latest_period": "2026-12-04",
-     "warnings": [],
-     "consecutive_failures": 0,
-     "duration_s": 12.1
+     "status": "SKIPPED",
+     "reason": "requested"
     },
     "fred_monthly": {
-     "status": "NO_CHANGE",
-     "error": "",
-     "rows_added": 0,
-     "rows_revised": 0,
-     "rows_flagged": 0,
-     "rows_rejected": 0,
-     "latest_period": "2026-10-31",
-     "warnings": [],
-     "consecutive_failures": 0,
-     "duration_s": 2.9
+     "status": "SKIPPED",
+     "reason": "requested"
     },
     "eia_daily": {
-     "status": "NO_CHANGE",
+     "status": "SKIPPED",
+     "reason": "requested"
+    },
+    "wb_pinksheet": {
+     "status": "SKIPPED",
+     "reason": "requested"
+    },
+    "bd_fuel_notice": {
+     "status": "SUCCESS",
      "error": "",
-     "rows_added": 0,
+     "rows_added": 4,
      "rows_revised": 0,
      "rows_flagged": 0,
      "rows_rejected": 0,
      "latest_period": "2026-12-01",
      "warnings": [],
      "consecutive_failures": 0,
-     "duration_s": 18.2
-    },
-    "wb_pinksheet": {
-     "status": "NO_CHANGE",
-     "error": "",
-     "rows_added": 0,
-     "rows_revised": 0,
-     "rows_flagged": 0,
-     "rows_rejected": 0,
-     "latest_period": "2026-11-30",
-     "warnings": [],
-     "consecutive_failures": 0,
-     "duration_s": 6.5
+     "duration_s": 11.1
     }
    },
-   "finished_at": "2026-12-08T09:57:39Z",
-   "http_requests": 17
+   "finished_at": "2026-12-08T10:05:45Z",
+   "http_requests": 5
   }
  },
  "counts": {
-  "connected": 59,
-  "ok": 58,
+  "connected": 60,
+  "ok": 59,
   "needs_review": 1,
   "failed": 0,
   "stale": 0,
@@ -2341,25 +2313,40 @@
     "wb_sugar",
     "wb_cotton"
    ]
+  },
+  {
+   "source_id": "bd_fuel_notice",
+   "publisher": "Energy and Mineral Resources Division",
+   "dataset": "Monthly pump price notice (diesel, octane, petrol, kerosene)",
+   "url": "https://emrd.gov.bd/",
+   "format": "pdf",
+   "frequency": "monthly",
+   "schedule": "daily",
+   "runner": "github",
+   "feasibility": "Automatable with PDF parsing",
+   "max_age_days": 40,
+   "feasibility_reason": "Bangla PDF; the price sentence extracts readably. Checked on the December 2026 notice only.",
+   "live_check": "2026-12-08 GitHub runner: public pages, HTTP 200.",
+   "connected": true,
+   "health": "OK",
+   "last_status": "SUCCESS",
+   "last_success_at": "2026-12-08T10:05:33Z",
+   "last_attempt_at": "2026-12-08T10:05:33Z",
+   "latest_period": "2026-12-01",
+   "next_expected_release": "2027-01-31",
+   "error": null,
+   "warnings": [],
+   "consecutive_failures": 0,
+   "rows_stored": 4,
+   "indicators": [
+    "bd_diesel_retail",
+    "bd_octane_retail",
+    "bd_petrol_retail",
+    "bd_kerosene_retail"
+   ]
   }
  ],
  "log_tail": [
-  {
-   "run_id": "20261206T2058Z-github",
-   "run_time": "2026-12-06T20:58:28Z",
-   "runner": "github",
-   "source_id": "bb_nsdp_remit",
-   "status": "NO_CHANGE",
-   "rows_parsed": "0",
-   "rows_added": "0",
-   "rows_revised": "0",
-   "rows_flagged": "0",
-   "rows_unchanged": "0",
-   "rows_rejected": "0",
-   "latest_period": "2026-10-31",
-   "duration_s": "1.9",
-   "error": ""
-  },
   {
    "run_id": "20261206T2058Z-github",
    "run_time": "2026-12-06T20:58:28Z",
@@ -3302,6 +3289,22 @@
    "rows_rejected": "0",
    "latest_period": "2026-12-01",
    "duration_s": "0.1",
+   "error": ""
+  },
+  {
+   "run_id": "20261208T1005Z-github",
+   "run_time": "2026-12-08T10:05:33Z",
+   "runner": "github",
+   "source_id": "bd_fuel_notice",
+   "status": "SUCCESS",
+   "rows_parsed": "4",
+   "rows_added": "4",
+   "rows_revised": "0",
+   "rows_flagged": "0",
+   "rows_unchanged": "0",
+   "rows_rejected": "0",
+   "latest_period": "2026-12-01",
+   "duration_s": "11.1",
    "error": ""
   }
  ],

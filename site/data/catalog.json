@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T10:02:01Z",
+ "generated_at": "2026-12-08T10:05:49Z",
  "categories": {
   "prices": "Prices and wages",
   "policy": "Policy and money market rates",
@@ -1878,6 +1878,7 @@
    "unit": "bdt_per_litre",
    "definition": "Government-set consumer price per litre (Energy and Mineral Resources Division).",
    "sources": [
+    "bd_fuel_notice",
     "manual_inputs"
    ],
    "transformations": [
@@ -1895,6 +1896,7 @@
    "unit": "bdt_per_litre",
    "definition": "Government-set consumer price per litre (Energy and Mineral Resources Division).",
    "sources": [
+    "bd_fuel_notice",
     "manual_inputs"
    ],
    "transformations": [
@@ -1912,6 +1914,7 @@
    "unit": "bdt_per_litre",
    "definition": "Government-set consumer price per litre (Energy and Mineral Resources Division).",
    "sources": [
+    "bd_fuel_notice",
     "manual_inputs"
    ],
    "transformations": [
@@ -1929,6 +1932,7 @@
    "unit": "bdt_per_litre",
    "definition": "Government-set consumer price per litre (Energy and Mineral Resources Division).",
    "sources": [
+    "bd_fuel_notice",
     "manual_inputs"
    ],
    "transformations": [
@@ -2670,6 +2674,16 @@
    "feasibility": "Fully automatable",
    "feasibility_reason": "Public XLSX download.",
    "extraction_method": "Find the monthly workbook link on the page, read sheet 'Monthly Prices'"
+  },
+  {
+   "source_id": "bd_fuel_notice",
+   "publisher": "Energy and Mineral Resources Division",
+   "dataset": "Monthly pump price notice (diesel, octane, petrol, kerosene)",
+   "url": "https://emrd.gov.bd/",
+   "frequency": "monthly",
+   "feasibility": "Automatable with PDF parsing",
+   "feasibility_reason": "Bangla PDF; the price sentence extracts readably. Checked on the December 2026 notice only.",
+   "extraction_method": "Find the notice on the home page, read the four per-litre prices from its PDF"
   }
  ]
 }

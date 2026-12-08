@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T10:02:01Z",
+ "generated_at": "2026-12-08T10:05:49Z",
  "fx": {
   "value": 124.75,
   "period_date": "2026-12-07",
@@ -1786,7 +1786,7 @@
    "name": "Diesel, Bangladesh pump price",
    "value": 135.0,
    "period_date": "2026-12-01",
-   "status": "MANUAL",
+   "status": "VERIFIED",
    "source_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-emrd/2026/10/c930b1ce-f137-4b25-88da-230d80daa767.pdf",
    "check_for_new_notice": false
   },
@@ -1795,7 +1795,7 @@
    "name": "Octane, Bangladesh pump price",
    "value": 165.0,
    "period_date": "2026-12-01",
-   "status": "MANUAL",
+   "status": "VERIFIED",
    "source_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-emrd/2026/10/c930b1ce-f137-4b25-88da-230d80daa767.pdf",
    "check_for_new_notice": false
   },
@@ -1804,7 +1804,7 @@
    "name": "Petrol, Bangladesh pump price",
    "value": 160.0,
    "period_date": "2026-12-01",
-   "status": "MANUAL",
+   "status": "VERIFIED",
    "source_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-emrd/2026/10/c930b1ce-f137-4b25-88da-230d80daa767.pdf",
    "check_for_new_notice": false
   },
@@ -1813,7 +1813,7 @@
    "name": "Kerosene, Bangladesh pump price",
    "value": 155.0,
    "period_date": "2026-12-01",
-   "status": "MANUAL",
+   "status": "VERIFIED",
    "source_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-emrd/2026/10/c930b1ce-f137-4b25-88da-230d80daa767.pdf",
    "check_for_new_notice": false
   }

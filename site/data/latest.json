@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T10:02:01Z",
+ "generated_at": "2026-12-08T10:05:49Z",
  "indicators": [
   {
    "indicator_id": "cpi_general_p2p",
@@ -3542,14 +3542,14 @@
    "frequency": "periodic",
    "period_date": "2026-12-01",
    "value": 135.0,
-   "status": "MANUAL",
-   "stored_status": "MANUAL",
-   "source_id": "manual_inputs",
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bd_fuel_notice",
    "source_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-emrd/2026/10/c930b1ce-f137-4b25-88da-230d80daa767.pdf",
    "release_date": null,
-   "retrieved_at": "2026-12-08T09:50:55Z",
-   "vintage": "2026-12-08T09:50Z",
-   "notes": "manual entry (data/manual/bd_fuel_prices.csv, by Claude); Energy Division memo of 30 Nov 2026: price set on 20 Sep 2026 kept unchanged for December",
+   "retrieved_at": "2026-12-08T10:05:33Z",
+   "vintage": "2026-12-08T10:05Z",
+   "notes": "read from the Energy Division notice",
    "original_value": "135",
    "original_unit": "bdt_per_litre",
    "previous": null,
@@ -3559,6 +3559,7 @@
    "gaps": [],
    "n_points": 1,
    "sources": [
+    "bd_fuel_notice",
     "manual_inputs"
    ],
    "newer_unconfirmed": null
@@ -3572,14 +3573,14 @@
    "frequency": "periodic",
    "period_date": "2026-12-01",
    "value": 165.0,
-   "status": "MANUAL",
-   "stored_status": "MANUAL",
-   "source_id": "manual_inputs",
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bd_fuel_notice",
    "source_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-emrd/2026/10/c930b1ce-f137-4b25-88da-230d80daa767.pdf",
    "release_date": null,
-   "retrieved_at": "2026-12-08T09:50:55Z",
-   "vintage": "2026-12-08T09:50Z",
-   "notes": "manual entry (data/manual/bd_fuel_prices.csv, by Claude); Energy Division memo of 30 Nov 2026: price set on 20 Sep 2026 kept unchanged for December",
+   "retrieved_at": "2026-12-08T10:05:33Z",
+   "vintage": "2026-12-08T10:05Z",
+   "notes": "read from the Energy Division notice",
    "original_value": "165",
    "original_unit": "bdt_per_litre",
    "previous": null,
@@ -3589,6 +3590,7 @@
    "gaps": [],
    "n_points": 1,
    "sources": [
+    "bd_fuel_notice",
     "manual_inputs"
    ],
    "newer_unconfirmed": null
@@ -3602,14 +3604,14 @@
    "frequency": "periodic",
    "period_date": "2026-12-01",
    "value": 160.0,
-   "status": "MANUAL",
-   "stored_status": "MANUAL",
-   "source_id": "manual_inputs",
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bd_fuel_notice",
    "source_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-emrd/2026/10/c930b1ce-f137-4b25-88da-230d80daa767.pdf",
    "release_date": null,
-   "retrieved_at": "2026-12-08T09:50:55Z",
-   "vintage": "2026-12-08T09:50Z",
-   "notes": "manual entry (data/manual/bd_fuel_prices.csv, by Claude); Energy Division memo of 30 Nov 2026: price set on 20 Sep 2026 kept unchanged for December",
+   "retrieved_at": "2026-12-08T10:05:33Z",
+   "vintage": "2026-12-08T10:05Z",
+   "notes": "read from the Energy Division notice",
    "original_value": "160",
    "original_unit": "bdt_per_litre",
    "previous": null,
@@ -3619,6 +3621,7 @@
    "gaps": [],
    "n_points": 1,
    "sources": [
+    "bd_fuel_notice",
     "manual_inputs"
    ],
    "newer_unconfirmed": null
@@ -3632,14 +3635,14 @@
    "frequency": "periodic",
    "period_date": "2026-12-01",
    "value": 155.0,
-   "status": "MANUAL",
-   "stored_status": "MANUAL",
-   "source_id": "manual_inputs",
+   "status": "VERIFIED",
+   "stored_status": "VERIFIED",
+   "source_id": "bd_fuel_notice",
    "source_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-emrd/2026/10/c930b1ce-f137-4b25-88da-230d80daa767.pdf",
    "release_date": null,
-   "retrieved_at": "2026-12-08T09:50:55Z",
-   "vintage": "2026-12-08T09:50Z",
-   "notes": "manual entry (data/manual/bd_fuel_prices.csv, by Claude); Energy Division memo of 30 Nov 2026: price set on 20 Sep 2026 kept unchanged for December",
+   "retrieved_at": "2026-12-08T10:05:33Z",
+   "vintage": "2026-12-08T10:05Z",
+   "notes": "read from the Energy Division notice",
    "original_value": "155",
    "original_unit": "bdt_per_litre",
    "previous": null,
@@ -3649,6 +3652,7 @@
    "gaps": [],
    "n_points": 1,
    "sources": [
+    "bd_fuel_notice",
     "manual_inputs"
    ],
    "newer_unconfirmed": null
