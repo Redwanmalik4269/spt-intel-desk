@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T10:38:38Z",
+ "generated_at": "2026-12-08T19:39:15Z",
  "fx": {
-  "value": 124.75,
-  "period_date": "2026-12-07",
+  "value": 124.66,
+  "period_date": "2026-12-08",
   "status": "VERIFIED",
   "source_url": "https://www.bb.org.bd/en/index.php/econdata/exchangerate"
  },
@@ -396,7 +396,7 @@
       92.88,
       96.11
      ],
-     "bdt_value": 12260.43,
+     "bdt_value": 12251.58,
      "bdt_change_12m": 56.01
     },
     {
@@ -466,8 +466,8 @@
       89.53,
       82.24
      ],
-     "bdt_value": 10818.32,
-     "bdt_change_12m": 48.66
+     "bdt_value": 10810.52,
+     "bdt_change_12m": 48.65
     },
     {
      "indicator_id": "gas_henryhub_d",
@@ -536,7 +536,7 @@
       3.1,
       3.3
      ],
-     "bdt_value": 391.72,
+     "bdt_value": 391.43,
      "bdt_change_12m": -36.99
     },
     {
@@ -606,7 +606,7 @@
       4.093,
       3.793
      ],
-     "bdt_value": 477.04,
+     "bdt_value": 476.7,
      "bdt_change_12m": 62.84
     },
     {
@@ -676,7 +676,7 @@
       2.328,
       2.237
      ],
-     "bdt_value": 292.79,
+     "bdt_value": 292.58,
      "bdt_change_12m": 27.4
     },
     {
@@ -746,8 +746,8 @@
       3.763,
       3.397
      ],
-     "bdt_value": 416.42,
-     "bdt_change_12m": 62.9
+     "bdt_value": 416.12,
+     "bdt_change_12m": 62.89
     }
    ]
   },
@@ -793,8 +793,8 @@
       125.0,
       95.3
      ],
-     "bdt_value": 11888.67,
-     "bdt_change_12m": 52.62
+     "bdt_value": 11880.1,
+     "bdt_change_12m": 52.63
     },
     {
      "indicator_id": "wb_dubai",
@@ -835,8 +835,8 @@
       102.7,
       90.2
      ],
-     "bdt_value": 11252.45,
-     "bdt_change_12m": 44.0
+     "bdt_value": 11244.33,
+     "bdt_change_12m": 44.01
     },
     {
      "indicator_id": "wb_wti",
@@ -877,7 +877,7 @@
       97.7,
       86.9
      ],
-     "bdt_value": 10840.78,
+     "bdt_value": 10832.95,
      "bdt_change_12m": 48.51
     },
     {
@@ -919,7 +919,7 @@
       152.3,
       146.4
      ],
-     "bdt_value": 18263.4,
+     "bdt_value": 18250.22,
      "bdt_change_12m": 32.43
     },
     {
@@ -961,7 +961,7 @@
       100.0,
       100.8
      ],
-     "bdt_value": 12574.8,
+     "bdt_value": 12565.73,
      "bdt_change_12m": 12.09
     },
     {
@@ -1003,7 +1003,7 @@
       2.96,
       2.94
      ],
-     "bdt_value": 366.76,
+     "bdt_value": 366.5,
      "bdt_change_12m": -20.99
     },
     {
@@ -1045,7 +1045,7 @@
       28.5,
       28.37
      ],
-     "bdt_value": 3539.16,
+     "bdt_value": 3536.6,
      "bdt_change_12m": 177.32
     },
     {
@@ -1087,7 +1087,7 @@
       16.2,
       16.66
      ],
-     "bdt_value": 2078.34,
+     "bdt_value": 2076.84,
      "bdt_change_12m": 52.19
     }
    ]
@@ -1134,7 +1134,7 @@
       420.0,
       414.4
      ],
-     "bdt_value": 51696.4,
+     "bdt_value": 51659.1,
      "bdt_change_12m": 3.13
     },
     {
@@ -1176,7 +1176,7 @@
       803.1,
       779.8
      ],
-     "bdt_value": 97280.05,
+     "bdt_value": 97209.87,
      "bdt_change_12m": 12.14
     },
     {
@@ -1218,7 +1218,7 @@
       692.0,
       675.6
      ],
-     "bdt_value": 84281.1,
+     "bdt_value": 84220.3,
      "bdt_change_12m": 8.15
     },
     {
@@ -1260,7 +1260,7 @@
       357.5,
       354.3
      ],
-     "bdt_value": 44198.93,
+     "bdt_value": 44167.04,
      "bdt_change_12m": 2.0
     },
     {
@@ -1302,7 +1302,7 @@
       170.0,
       130.0
      ],
-     "bdt_value": 16217.5,
+     "bdt_value": 16205.8,
      "bdt_change_12m": -13.17
     }
    ]
@@ -1349,7 +1349,7 @@
       4105.0,
       3821.0
      ],
-     "bdt_value": 476669.75,
+     "bdt_value": 476325.86,
      "bdt_change_12m": -4.77
     },
     {
@@ -1391,8 +1391,8 @@
       57.0,
       47.4
      ],
-     "bdt_value": 5913.15,
-     "bdt_change_12m": -4.21
+     "bdt_value": 5908.88,
+     "bdt_change_12m": -4.2
     },
     {
      "indicator_id": "wb_copper",
@@ -1433,7 +1433,7 @@
       14508.0,
       13109.0
      ],
-     "bdt_value": 1635347.75,
+     "bdt_value": 1634167.94,
      "bdt_change_12m": 23.5
     }
    ]
@@ -1480,7 +1480,7 @@
       2029.0,
       2134.0
      ],
-     "bdt_value": 266216.5,
+     "bdt_value": 266024.44,
      "bdt_change_12m": -10.92
     },
     {
@@ -1522,7 +1522,7 @@
       1125.0,
       1086.0
      ],
-     "bdt_value": 135478.5,
+     "bdt_value": 135380.76,
      "bdt_change_12m": 12.53
     },
     {
@@ -1564,8 +1564,8 @@
       1546.0,
       1420.0
      ],
-     "bdt_value": 177145.0,
-     "bdt_change_12m": 28.22
+     "bdt_value": 177017.2,
+     "bdt_change_12m": 28.23
     },
     {
      "indicator_id": "wb_rice_thai5",
@@ -1606,8 +1606,8 @@
       489.0,
       512.0
      ],
-     "bdt_value": 63872.0,
-     "bdt_change_12m": 41.71
+     "bdt_value": 63825.92,
+     "bdt_change_12m": 41.72
     },
     {
      "indicator_id": "wb_wheat_hrw",
@@ -1648,7 +1648,7 @@
       317.0,
       281.0
      ],
-     "bdt_value": 35054.75,
+     "bdt_value": 35029.46,
      "bdt_change_12m": 16.4
     },
     {
@@ -1690,7 +1690,7 @@
       220.3,
       211.8
      ],
-     "bdt_value": 26422.05,
+     "bdt_value": 26402.99,
      "bdt_change_12m": 6.8
     },
     {
@@ -1732,7 +1732,7 @@
       0.43,
       0.39
      ],
-     "bdt_value": 48.65,
+     "bdt_value": 48.62,
      "bdt_change_12m": 24.14
     },
     {
@@ -1774,7 +1774,7 @@
       2.0,
       1.99
      ],
-     "bdt_value": 248.25,
+     "bdt_value": 248.07,
      "bdt_change_12m": 22.11
     }
    ]
