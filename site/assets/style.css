@@ -155,3 +155,12 @@ tr.cat td { background: #EEF2F0; font-weight: 700; color: var(--brand); }
 .lib-more { margin-top: .6rem; }
 .lib-more button { font: inherit; padding: .35rem .9rem; border: 1px solid var(--rule); background: var(--surface); border-radius: var(--radius-s); cursor: pointer; }
 @media (max-width: 760px) { .lib-detail-inner { grid-template-columns: 1fr; } }
+
+/* Global and commodities page */
+.pump { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: .75rem; margin: 0 0 .75rem; }
+.pump div { background: var(--surface); border: 1px solid var(--rule); border-radius: var(--radius-m); padding: .75rem 1rem; }
+.pump dt { color: var(--muted); font-size: .9rem; }
+.pump dd { margin: 0; font-size: 1.6rem; font-weight: 700; }
+table.global td, table.global th { vertical-align: middle; }
+table.global svg { width: 110px; height: 26px; display: block; }
+.warnline { color: var(--review); }

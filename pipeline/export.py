@@ -6,6 +6,7 @@ Outputs
   latest.json            newest value per indicator with status, source link, release and retrieval time
   series/<id>.json       full current-vintage series plus derived views (yoy, mom, diff)
   refresh_status.json    source health for the Data Refresh Centre
+  global.json            global economy and commodity prices in USD and BDT
   catalog.json           indicator and source definitions (Methodology page, later phases)
   raw_series_index.json  list of auto-harvested met_* series awaiting mapping
   observations_current.csv  download of all current values (curated + manual)
@@ -23,7 +24,7 @@ import sys
 from datetime import date, datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
-from . import config, state, store
+from . import config, global_view, state, store
 from .periods import month_end
 from .validate import find_gaps
 
@@ -255,6 +256,7 @@ def build() -> dict:
         d["latest_period"] = max(d["latest_period"], x["period_date"])
     return {"latest": {"generated_at": gen, "indicators": latest_list}, "series": series_out,
             "library": {"generated_at": gen, "datasets": list(datasets.values()), "series": library},
+            "global": {"generated_at": gen, **global_view.build(series_out, latest_list, today)},
             "refresh": refresh, "catalog": catalog, "raw_index": {"generated_at": gen, "series": raw_index},
             "csv_rows": csv_rows}
 
@@ -267,6 +269,7 @@ def main(argv=None) -> int:
     _write_json(d / "catalog.json", out["catalog"])
     _write_json(d / "raw_series_index.json", out["raw_index"])
     _write_json(d / "library.json", out["library"])
+    _write_json(d / "global.json", out["global"])
     sd = d / "series"
     sd.mkdir(parents=True, exist_ok=True)
     keep = set()

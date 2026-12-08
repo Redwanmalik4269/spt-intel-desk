@@ -10,7 +10,7 @@
     NEVER_RUN: "Not run yet",
   };
   const STATUS = { VERIFIED: "Verified", REVISED: "Revised", FLAGGED: "Flagged", STALE: "Stale", MANUAL: "Manual", NO_DATA: "No data yet" };
-  const UNIT = { percent: "%", bdt_per_usd: "BDT", bdt_per_unit: "BDT", usd_bn: "USD bn", usd_mn: "USD mn", bdt_bn: "BDT bn", index: "" };
+  const UNIT = { percent: "%", bdt_per_usd: "BDT", bdt_per_unit: "BDT", usd_bn: "USD bn", usd_mn: "USD mn", bdt_bn: "BDT bn", index: "", usd_per_bbl: "USD/bbl", usd_per_gal: "USD/gal", usd_per_mmbtu: "USD/MMBtu", usd_per_mt: "USD/t", usd_per_kg: "USD/kg", usd_per_troy_oz: "USD/oz", bdt_per_litre: "BDT/litre" };
   const $ = (s) => document.querySelector(s);
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 

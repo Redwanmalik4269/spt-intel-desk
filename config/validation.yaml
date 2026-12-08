@@ -23,12 +23,20 @@ unit_bounds:
   usd_mn:       {min: 0, max: 20000}
   usd_bn:       {min: 0, max: 100}
   bdt_bn:       {min: 0, max: 10000000}
+  usd_per_bbl:     {min: 5, max: 300}
+  usd_per_gal:     {min: 0.1, max: 12}
+  usd_per_mmbtu:   {min: 0.2, max: 150}
+  usd_per_mt:      {min: 10, max: 5000}
+  usd_per_kg:      {min: 0.05, max: 20}
+  usd_per_troy_oz: {min: 3, max: 15000}
+  bdt_per_litre:   {min: 20, max: 500}
 
 # Per-indicator rules (override the unit bounds).
 #   min/max        plausibility bounds
 #   max_jump_abs   largest believable change from the previous period (same units)
 #   max_jump_pct   largest believable % change from the previous period
 indicator_rules:
+  wb_copper:              {min: 1000, max: 30000}
   cpi_general_p2p:        {min: -5, max: 25, max_jump_abs: 3.0}
   cpi_food_p2p:           {min: -10, max: 30, max_jump_abs: 5.0}
   cpi_nonfood_p2p:        {min: -5, max: 25, max_jump_abs: 3.0}

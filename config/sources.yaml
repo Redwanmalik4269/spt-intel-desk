@@ -380,7 +380,7 @@ sources:
   - source_id: manual_inputs
     publisher: Analyst entry with evidence link
     dataset: data/manual/*.csv and optional published Google Sheet
-    indicators: []
+    indicators: [bd_diesel_retail, bd_octane_retail, bd_petrol_retail, bd_kerosene_retail]
     url: data/manual/
     format: csv
     extraction_method: Read CSV rows; every row needs an evidence URL
@@ -1336,3 +1336,120 @@ sources:
     feasibility_reason: "The site's firewall returns 'Request Rejected' to GitHub's servers. Needs the desktop fallback; useful for competitor analysis in Phase 3."
     live_check: "2026-12-04 GitHub runner: 'The requested URL was rejected' (web application firewall)."
     enabled: false
+
+  # ---------- Global economy and commodities - added 2026-12-08 ----------
+
+  - source_id: fred_daily
+    publisher: "Federal Reserve Bank of St. Louis (FRED)"
+    dataset: "US policy rate, Treasury yields and broad dollar index"
+    indicators: [us_fed_funds, us_treasury_2y, us_treasury_10y, us_dollar_index]
+    url: https://fred.stlouisfed.org/graph/fredgraph.csv
+    format: csv
+    extraction_method: "One CSV download per series"
+    frequency: daily
+    expected_release_lag: 3
+    parser: global_fred
+    schedule: daily
+    runner: github
+    max_age_days: 14
+    feasibility: Fully automatable
+    feasibility_reason: "Public CSV download."
+    live_check: "2026-12-08 GitHub runner: public download, no key needed."
+    start: "2015-01-01"
+    enabled: true
+    series:
+      us_fed_funds: DFF
+      us_treasury_2y: DGS2
+      us_treasury_10y: DGS10
+      us_dollar_index: DTWEXBGS
+
+  - source_id: fred_monthly
+    publisher: "Federal Reserve Bank of St. Louis (FRED)"
+    dataset: "US consumer price index"
+    indicators: [us_cpi_index]
+    url: https://fred.stlouisfed.org/graph/fredgraph.csv
+    format: csv
+    extraction_method: "One CSV download per series"
+    frequency: monthly
+    expected_release_lag: 15
+    parser: global_fred
+    schedule: window:10-18
+    runner: github
+    max_age_days: 80
+    feasibility: Fully automatable
+    feasibility_reason: "Public CSV download."
+    live_check: "2026-12-08 GitHub runner: public download, no key needed."
+    start: "2015-01-01"
+    enabled: true
+    series:
+      us_cpi_index: CPIAUCSL
+
+  - source_id: eia_daily
+    publisher: "US Energy Information Administration"
+    dataset: "Daily spot prices: crude, natural gas, diesel, gasoline, jet fuel"
+    indicators: [oil_brent_d, oil_wti_d, gas_henryhub_d, diesel_nyh_d, gasoline_nyh_d, jetfuel_usgc_d]
+    url: https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm
+    format: xls
+    extraction_method: "Daily history workbook per series"
+    frequency: daily
+    expected_release_lag: 7
+    parser: global_eia
+    schedule: daily
+    runner: github
+    max_age_days: 16
+    feasibility: Fully automatable
+    feasibility_reason: "Public XLS download."
+    live_check: "2026-12-08 GitHub runner: public download, no key needed."
+    start: "2015-01-01"
+    enabled: true
+    series:
+      oil_brent_d: {key: RBRTE, url: "https://www.eia.gov/dnav/pet/hist_xls/RBRTEd.xls"}
+      oil_wti_d: {key: RWTC, url: "https://www.eia.gov/dnav/pet/hist_xls/RWTCd.xls"}
+      gas_henryhub_d: {key: RNGWHHD, url: "https://www.eia.gov/dnav/ng/hist_xls/RNGWHHDd.xls"}
+      diesel_nyh_d: {key: EER_EPD2DXL0_PF4_Y35NY_DPG, url: "https://www.eia.gov/dnav/pet/hist_xls/EER_EPD2DXL0_PF4_Y35NY_DPGd.xls"}
+      gasoline_nyh_d: {key: EER_EPMRU_PF4_Y35NY_DPG, url: "https://www.eia.gov/dnav/pet/hist_xls/EER_EPMRU_PF4_Y35NY_DPGd.xls"}
+      jetfuel_usgc_d: {key: EER_EPJK_PF4_RGC_DPG, url: "https://www.eia.gov/dnav/pet/hist_xls/EER_EPJK_PF4_RGC_DPGd.xls"}
+
+  - source_id: wb_pinksheet
+    publisher: "World Bank"
+    dataset: "Commodity Markets 'Pink Sheet' monthly prices"
+    indicators: [wb_brent, wb_dubai, wb_wti, wb_coal_aus, wb_coal_saf, wb_gas_us, wb_gas_europe, wb_lng_japan, wb_urea, wb_dap, wb_tsp, wb_mop, wb_phosrock, wb_gold, wb_silver, wb_copper, wb_coconut_oil, wb_palm_oil, wb_soybean_oil, wb_rice_thai5, wb_wheat_hrw, wb_maize, wb_sugar, wb_cotton]
+    url: https://www.worldbank.org/en/research/commodity-markets
+    format: xlsx
+    extraction_method: "Find the monthly workbook link on the page, read sheet 'Monthly Prices'"
+    frequency: monthly
+    expected_release_lag: 5
+    parser: global_pinksheet
+    schedule: window:2-12
+    runner: github
+    max_age_days: 75
+    feasibility: Fully automatable
+    feasibility_reason: "Public XLSX download."
+    live_check: "2026-12-08 GitHub runner: public download, no key needed."
+    start: "2015-01-01"
+    enabled: true
+    series:
+      wb_brent: "Crude oil, Brent"
+      wb_dubai: "Crude oil, Dubai"
+      wb_wti: "Crude oil, WTI"
+      wb_coal_aus: "Coal, Australian"
+      wb_coal_saf: "Coal, South African"
+      wb_gas_us: "Natural gas, US"
+      wb_gas_europe: "Natural gas, Europe"
+      wb_lng_japan: "Liquefied natural gas, Japan"
+      wb_urea: "Urea"
+      wb_dap: "DAP"
+      wb_tsp: "TSP"
+      wb_mop: "Potassium chloride"
+      wb_phosrock: "Phosphate rock"
+      wb_gold: "Gold"
+      wb_silver: "Silver"
+      wb_copper: "Copper"
+      wb_coconut_oil: "Coconut oil"
+      wb_palm_oil: "Palm oil"
+      wb_soybean_oil: "Soybean oil"
+      wb_rice_thai5: "Rice, Thai 5%"
+      wb_wheat_hrw: "Wheat, US HRW"
+      wb_maize: "Maize"
+      wb_sugar: "Sugar, world"
+      wb_cotton: "Cotton, A Index"

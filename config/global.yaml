@@ -1,0 +1,18 @@
+# What the "Global and commodities" page shows, in this order. Edit freely.
+fx_indicator: fx_usd_bdt_war                       # BB inter-bank rate used to convert latest prices
+fx_monthly_indicator: nsdp_exr_enda_xdc_usd_rate   # BB monthly average rate, used for 12-month BDT change
+bd_fuel: [bd_diesel_retail, bd_octane_retail, bd_petrol_retail, bd_kerosene_retail]
+bd_fuel_check_after_days: 35                       # remind to look for a new Energy Division notice
+groups:
+  - title: "US rates, prices and dollar"
+    indicators: [us_fed_funds, us_treasury_2y, us_treasury_10y, us_cpi_index, us_dollar_index]
+  - title: "Fuels, daily spot"
+    indicators: [oil_brent_d, oil_wti_d, gas_henryhub_d, diesel_nyh_d, gasoline_nyh_d, jetfuel_usgc_d]
+  - title: "Fuels, monthly average"
+    indicators: [wb_brent, wb_dubai, wb_wti, wb_coal_aus, wb_coal_saf, wb_gas_us, wb_gas_europe, wb_lng_japan]
+  - title: "Fertilizers"
+    indicators: [wb_urea, wb_dap, wb_tsp, wb_mop, wb_phosrock]
+  - title: "Metals"
+    indicators: [wb_gold, wb_silver, wb_copper]
+  - title: "Food and agriculture"
+    indicators: [wb_coconut_oil, wb_palm_oil, wb_soybean_oil, wb_rice_thai5, wb_wheat_hrw, wb_maize, wb_sugar, wb_cotton]
