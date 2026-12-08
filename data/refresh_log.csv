@@ -239,3 +239,4 @@ run_id,run_time,runner,source_id,status,rows_parsed,rows_added,rows_revised,rows
 20261208T1001Z-rebuild,2026-12-08T10:01:59Z,rebuild,manual_inputs,NO_CHANGE,4,0,0,0,0,0,2026-12-01,0.1,
 20261208T1005Z-github,2026-12-08T10:05:33Z,github,bd_fuel_notice,SUCCESS,4,4,0,0,0,0,2026-12-01,11.1,
 20261208T1007Z-rebuild,2026-12-08T10:07:32Z,rebuild,manual_inputs,NO_CHANGE,4,0,0,0,0,0,2026-12-01,0.1,
+20261208T1036Z-github,2026-12-08T10:36:33Z,github,news_cpi,SUCCESS,5,5,0,0,0,0,2026-11-30,32.2,

@@ -1,7 +1,7 @@
 {
-  "run_id": "20261208T1005Z-github",
+  "run_id": "20261208T1036Z-github",
   "runner": "github",
-  "started_at": "2026-12-08T10:05:33Z",
+  "started_at": "2026-12-08T10:36:33Z",
   "sources": {
     "bb_homepage_rates": {
       "status": "SKIPPED",
@@ -240,18 +240,22 @@
       "reason": "requested"
     },
     "bd_fuel_notice": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "news_cpi": {
       "status": "SUCCESS",
       "error": "",
-      "rows_added": 4,
+      "rows_added": 5,
       "rows_revised": 0,
       "rows_flagged": 0,
       "rows_rejected": 0,
-      "latest_period": "2026-12-01",
+      "latest_period": "2026-11-30",
       "warnings": [],
       "consecutive_failures": 0,
-      "duration_s": 11.1
+      "duration_s": 32.2
     }
   },
-  "finished_at": "2026-12-08T10:05:45Z",
-  "http_requests": 5
+  "finished_at": "2026-12-08T10:37:06Z",
+  "http_requests": 14
 }
