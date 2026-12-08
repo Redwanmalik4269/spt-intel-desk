@@ -806,7 +806,7 @@ indicators:
     frequency: periodic
     unit: bdt_per_litre
     definition: "Government-set consumer price per litre (Energy and Mineral Resources Division)."
-    sources: [manual_inputs]
+    sources: [bd_fuel_notice, manual_inputs]
     transformations: [level]
     modules: [global]
     decimals: 2
@@ -816,7 +816,7 @@ indicators:
     frequency: periodic
     unit: bdt_per_litre
     definition: "Government-set consumer price per litre (Energy and Mineral Resources Division)."
-    sources: [manual_inputs]
+    sources: [bd_fuel_notice, manual_inputs]
     transformations: [level]
     modules: [global]
     decimals: 2
@@ -826,7 +826,7 @@ indicators:
     frequency: periodic
     unit: bdt_per_litre
     definition: "Government-set consumer price per litre (Energy and Mineral Resources Division)."
-    sources: [manual_inputs]
+    sources: [bd_fuel_notice, manual_inputs]
     transformations: [level]
     modules: [global]
     decimals: 2
@@ -836,7 +836,7 @@ indicators:
     frequency: periodic
     unit: bdt_per_litre
     definition: "Government-set consumer price per litre (Energy and Mineral Resources Division)."
-    sources: [manual_inputs]
+    sources: [bd_fuel_notice, manual_inputs]
     transformations: [level]
     modules: [global]
     decimals: 2

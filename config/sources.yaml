@@ -1453,3 +1453,21 @@ sources:
       wb_maize: "Maize"
       wb_sugar: "Sugar, world"
       wb_cotton: "Cotton, A Index"
+
+  - source_id: bd_fuel_notice
+    publisher: "Energy and Mineral Resources Division"
+    dataset: "Monthly pump price notice (diesel, octane, petrol, kerosene)"
+    indicators: [bd_diesel_retail, bd_octane_retail, bd_petrol_retail, bd_kerosene_retail]
+    url: https://emrd.gov.bd/
+    format: pdf
+    extraction_method: "Find the notice on the home page, read the four per-litre prices from its PDF"
+    frequency: monthly
+    expected_release_lag: 0
+    parser: bd_fuel_notice
+    schedule: daily
+    runner: github
+    max_age_days: 40
+    feasibility: Automatable with PDF parsing
+    feasibility_reason: "Bangla PDF; the price sentence extracts readably. Checked on the December 2026 notice only."
+    live_check: "2026-12-08 GitHub runner: public pages, HTTP 200."
+    enabled: true

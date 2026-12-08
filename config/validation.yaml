@@ -36,6 +36,10 @@ unit_bounds:
 #   max_jump_abs   largest believable change from the previous period (same units)
 #   max_jump_pct   largest believable % change from the previous period
 indicator_rules:
+  bd_diesel_retail: {max_jump_pct: 30}
+  bd_octane_retail: {max_jump_pct: 30}
+  bd_petrol_retail: {max_jump_pct: 30}
+  bd_kerosene_retail: {max_jump_pct: 30}
   oil_wti_d:              {min: -50, max: 300}   # WTI settled below zero on 20 April 2020
   wb_copper:              {min: 1000, max: 30000}
   cpi_general_p2p:        {min: -5, max: 25, max_jump_abs: 3.0}

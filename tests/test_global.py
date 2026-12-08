@@ -3,7 +3,7 @@ from datetime import date
 
 import pytest
 
-from parsers import global_eia, global_fred, global_pinksheet
+from parsers import bd_fuel_notice, global_eia, global_fred, global_pinksheet
 from parsers.base import LayoutChanged
 from pipeline import global_view
 
@@ -49,3 +49,24 @@ def test_view_converts_to_bdt_and_leaves_blank_without_rate():
     out = global_view.build(series, [item, fx], date(2026, 12, 8))
     row = next(r for g in out["groups"] for r in g["rows"] if r["indicator_id"] == "wb_urea")
     assert row["bdt_change_12m"] is None
+
+
+NOTICE = ("তািরেখর ২৮.০০.০০০০.০০০.০২৬.০৭.০০১৭.২৬.২১৫ নং (cid:3)(cid:76)াপনমূেল (cid:55)ভা(cid:72)া পয(cid:63)ােয় িব(cid:77)য়মূল(cid:21) িডেজল ১৩৫.০০\n"
+          "টাকা/িলটার, অকেটন ১৬৫.০০ টাকা/িলটার, (cid:55)পে(cid:58)াল ১৬০.০০ টাকা/িলটার এবং (cid:55)কেরািসন ১৫৫.০০ টাকা/িলটার-এ িনধ(cid:63)ারণ")
+
+
+def test_fuel_notice_text_and_title():
+    assert bd_fuel_notice.parse_notice_text(NOTICE) == {
+        "bd_diesel_retail": 135.0, "bd_octane_retail": 165.0, "bd_petrol_retail": 160.0, "bd_kerosene_retail": 155.0}
+    title = "ডিসেম্বর ২০২৬ মাসে জ্বালানি তেল (ডিজেল, অকটেন, পেট্রোল, কেরোসিন)-এর মূল্য পুনর্নির্ধারণ/সমন্বয়"
+    assert bd_fuel_notice.notice_month(title) == date(2026, 12, 1)
+    assert bd_fuel_notice.notice_month("জ্বালানি তেলের মূল্য পুনর্নির্ধারণ") is None
+
+
+@pytest.mark.parametrize("bad", [
+    NOTICE.replace("অকেটন", "x"),                           # name missing
+    NOTICE + " ডিজেল ১১৫.০০ টাকা/লিটার",                     # old and new prices in one notice
+    "no prices here"])
+def test_fuel_notice_never_guesses(bad):
+    with pytest.raises(LayoutChanged):
+        bd_fuel_notice.parse_notice_text(bad)
