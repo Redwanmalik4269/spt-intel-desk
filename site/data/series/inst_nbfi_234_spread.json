@@ -1,1 +1,1 @@
-{"indicator_id":"inst_nbfi_234_spread","name":"IPDC Finance Ltd: spread (%)","unit":"percent","frequency":"monthly","decimals":2,"definition":null,"points":[["2026-10-31",3.82,"VERIFIED","bb_inst_rates_nbfi"]],"transformations":{},"generated_at":"2026-12-08T10:07:36Z"}
+{"indicator_id":"inst_nbfi_234_spread","name":"IPDC Finance Ltd: spread (%)","unit":"percent","frequency":"monthly","decimals":2,"definition":null,"points":[["2026-10-31",3.82,"VERIFIED","bb_inst_rates_nbfi"]],"transformations":{},"generated_at":"2026-12-08T10:37:10Z"}

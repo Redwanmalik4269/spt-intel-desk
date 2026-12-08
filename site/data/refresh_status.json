@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-08T10:07:36Z",
- "last_run_finished_at": "2026-12-08T10:05:45Z",
+ "generated_at": "2026-12-08T10:37:10Z",
+ "last_run_finished_at": "2026-12-08T10:37:06Z",
  "runs": {
   "github": {
-   "run_id": "20261208T1005Z-github",
+   "run_id": "20261208T1036Z-github",
    "runner": "github",
-   "started_at": "2026-12-08T10:05:33Z",
+   "started_at": "2026-12-08T10:36:33Z",
    "sources": {
     "bb_homepage_rates": {
      "status": "SKIPPED",
@@ -244,25 +244,29 @@
      "reason": "requested"
     },
     "bd_fuel_notice": {
+     "status": "SKIPPED",
+     "reason": "requested"
+    },
+    "news_cpi": {
      "status": "SUCCESS",
      "error": "",
-     "rows_added": 4,
+     "rows_added": 5,
      "rows_revised": 0,
      "rows_flagged": 0,
      "rows_rejected": 0,
-     "latest_period": "2026-12-01",
+     "latest_period": "2026-11-30",
      "warnings": [],
      "consecutive_failures": 0,
-     "duration_s": 11.1
+     "duration_s": 32.2
     }
    },
-   "finished_at": "2026-12-08T10:05:45Z",
-   "http_requests": 5
+   "finished_at": "2026-12-08T10:37:06Z",
+   "http_requests": 14
   }
  },
  "counts": {
-  "connected": 60,
-  "ok": 59,
+  "connected": 61,
+  "ok": 60,
   "needs_review": 1,
   "failed": 0,
   "stale": 0,
@@ -2344,25 +2348,41 @@
     "bd_petrol_retail",
     "bd_kerosene_retail"
    ]
+  },
+  {
+   "source_id": "news_cpi",
+   "publisher": "News reports of the BBS release",
+   "dataset": "Provisional CPI inflation and wage growth until Bangladesh Bank publishes",
+   "url": "https://www.tbsnews.net/economy",
+   "format": "html",
+   "frequency": "monthly",
+   "schedule": "daily",
+   "runner": "github",
+   "feasibility": "Semi-automatic",
+   "max_age_days": 400,
+   "feasibility_reason": "News wording can change; nothing is stored unless two outlets agree.",
+   "live_check": "2026-12-08 GitHub runner: the four listed outlets readable; Dhaka Tribune, BSS and Ittefaq refuse (403) and are not used.",
+   "connected": true,
+   "health": "OK",
+   "last_status": "SUCCESS",
+   "last_success_at": "2026-12-08T10:36:33Z",
+   "last_attempt_at": "2026-12-08T10:36:33Z",
+   "latest_period": "2026-11-30",
+   "next_expected_release": "2027-01-07",
+   "error": null,
+   "warnings": [],
+   "consecutive_failures": 0,
+   "rows_stored": 5,
+   "indicators": [
+    "cpi_general_p2p",
+    "cpi_food_p2p",
+    "cpi_nonfood_p2p",
+    "cpi_general_12ma",
+    "wri_growth_p2p"
+   ]
   }
  ],
  "log_tail": [
-  {
-   "run_id": "20261206T2058Z-github",
-   "run_time": "2026-12-06T20:58:28Z",
-   "runner": "github",
-   "source_id": "bb_fx_auction",
-   "status": "NO_CHANGE",
-   "rows_parsed": "210",
-   "rows_added": "0",
-   "rows_revised": "0",
-   "rows_flagged": "0",
-   "rows_unchanged": "0",
-   "rows_rejected": "0",
-   "latest_period": "2026-12-03",
-   "duration_s": "3.0",
-   "error": ""
-  },
   {
    "run_id": "20261206T2058Z-github",
    "run_time": "2026-12-06T20:58:28Z",
@@ -3305,6 +3325,22 @@
    "rows_rejected": "0",
    "latest_period": "2026-12-01",
    "duration_s": "0.1",
+   "error": ""
+  },
+  {
+   "run_id": "20261208T1036Z-github",
+   "run_time": "2026-12-08T10:36:33Z",
+   "runner": "github",
+   "source_id": "news_cpi",
+   "status": "SUCCESS",
+   "rows_parsed": "5",
+   "rows_added": "5",
+   "rows_revised": "0",
+   "rows_flagged": "0",
+   "rows_unchanged": "0",
+   "rows_rejected": "0",
+   "latest_period": "2026-11-30",
+   "duration_s": "32.2",
    "error": ""
   }
  ],

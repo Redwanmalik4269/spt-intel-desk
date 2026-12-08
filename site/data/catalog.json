@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T10:07:36Z",
+ "generated_at": "2026-12-08T10:37:10Z",
  "categories": {
   "prices": "Prices and wages",
   "policy": "Policy and money market rates",
@@ -22,7 +22,8 @@
    "definition": "Year-on-year change in the national Consumer Price Index (base FY22=100).",
    "sources": [
     "bbs_cpi_wri",
-    "bb_mei"
+    "bb_mei",
+    "news_cpi"
    ],
    "transformations": [
     "level",
@@ -44,7 +45,8 @@
    "definition": "Year-on-year change in the food CPI.",
    "sources": [
     "bbs_cpi_wri",
-    "bb_mei"
+    "bb_mei",
+    "news_cpi"
    ],
    "transformations": [
     "level",
@@ -64,7 +66,8 @@
    "definition": "Year-on-year change in the non-food CPI.",
    "sources": [
     "bbs_cpi_wri",
-    "bb_mei"
+    "bb_mei",
+    "news_cpi"
    ],
    "transformations": [
     "level",
@@ -83,7 +86,8 @@
    "definition": "Average of the last 12 months' index over the previous 12 months.",
    "sources": [
     "bbs_cpi_wri",
-    "bb_mei"
+    "bb_mei",
+    "news_cpi"
    ],
    "transformations": [
     "level"
@@ -154,7 +158,8 @@
    "definition": "Year-on-year growth of the BBS Wage Rate Index (national). A proxy for low-skilled wages only; salaried workers are not covered.",
    "sources": [
     "bbs_cpi_wri",
-    "bb_mei"
+    "bb_mei",
+    "news_cpi"
    ],
    "transformations": [
     "level",
@@ -2684,6 +2689,16 @@
    "feasibility": "Automatable with PDF parsing",
    "feasibility_reason": "Bangla PDF; the price sentence extracts readably. Checked on the December 2026 notice only.",
    "extraction_method": "Find the notice on the home page, read the four per-litre prices from its PDF"
+  },
+  {
+   "source_id": "news_cpi",
+   "publisher": "News reports of the BBS release",
+   "dataset": "Provisional CPI inflation and wage growth until Bangladesh Bank publishes",
+   "url": "https://www.tbsnews.net/economy",
+   "frequency": "monthly",
+   "feasibility": "Semi-automatic",
+   "feasibility_reason": "News wording can change; nothing is stored unless two outlets agree.",
+   "extraction_method": "Fixed sentence patterns; needs two outlets to agree (parsers/news_cpi.py)"
   }
  ]
 }
