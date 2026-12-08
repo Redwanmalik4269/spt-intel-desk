@@ -1,1 +1,1 @@
-{"indicator_id":"inst_bank_prime_bank_spread","name":"Prime Bank PLC: spread (%)","unit":"percent","frequency":"monthly","decimals":2,"definition":null,"points":[["2026-09-30",5.24,"VERIFIED","bb_inst_rates_bank"]],"transformations":{},"generated_at":"2026-12-07T20:52:23Z"}
+{"indicator_id":"inst_bank_prime_bank_spread","name":"Prime Bank PLC: spread (%)","unit":"percent","frequency":"monthly","decimals":2,"definition":null,"points":[["2026-09-30",5.24,"VERIFIED","bb_inst_rates_bank"]],"transformations":{},"generated_at":"2026-12-08T02:39:03Z"}
