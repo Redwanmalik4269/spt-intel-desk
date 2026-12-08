@@ -1,1 +1,1 @@
-{"indicator_id":"inst_bank_meghna_bank_spread","name":"Meghna Bank PLC: spread (%)","unit":"percent","frequency":"monthly","decimals":2,"definition":null,"points":[["2026-09-30",4.26,"VERIFIED","bb_inst_rates_bank"]],"transformations":{},"generated_at":"2026-12-08T19:39:15Z"}
+{"indicator_id":"inst_bank_meghna_bank_spread","name":"Meghna Bank PLC: spread (%)","unit":"percent","frequency":"monthly","decimals":2,"definition":null,"points":[["2026-09-30",4.26,"VERIFIED","bb_inst_rates_bank"]],"transformations":{},"generated_at":"2026-12-08T23:49:00Z"}
