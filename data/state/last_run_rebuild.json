@@ -1,7 +1,7 @@
 {
-  "run_id": "20261208T1001Z-rebuild",
+  "run_id": "20261208T1007Z-rebuild",
   "runner": "rebuild",
-  "started_at": "2026-12-08T10:01:59Z",
+  "started_at": "2026-12-08T10:07:32Z",
   "sources": {
     "bb_homepage_rates": {
       "status": "SKIPPED",
@@ -246,8 +246,12 @@
     "wb_pinksheet": {
       "status": "SKIPPED",
       "reason": "requested"
+    },
+    "bd_fuel_notice": {
+      "status": "SKIPPED",
+      "reason": "requested"
     }
   },
-  "finished_at": "2026-12-08T10:01:59Z",
+  "finished_at": "2026-12-08T10:07:32Z",
   "http_requests": 0
 }
