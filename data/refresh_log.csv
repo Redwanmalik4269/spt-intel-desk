@@ -226,3 +226,8 @@ run_id,run_time,runner,source_id,status,rows_parsed,rows_added,rows_revised,rows
 20261208T0238Z-github,2026-12-08T02:38:39Z,github,bb_fx_interbank,NO_CHANGE,45,0,0,0,0,0,2026-12-06,2.7,
 20261208T0238Z-github,2026-12-08T02:38:39Z,github,bb_fx_refrate,NO_CHANGE,40,0,0,0,0,0,2026-12-07,3.0,
 20261208T0238Z-github,2026-12-08T02:38:39Z,github,bb_mmrr,NO_CHANGE,6,0,0,0,0,0,2026-12-07,3.0,
+20261208T0950Z-github,2026-12-08T09:50:55Z,github,manual_inputs,SUCCESS,4,4,0,0,0,0,2026-12-01,0.1,
+20261208T0950Z-github,2026-12-08T09:50:55Z,github,fred_daily,SUCCESS,13293,13293,0,0,0,0,2026-12-04,12.2,
+20261208T0950Z-github,2026-12-08T09:50:55Z,github,fred_monthly,SUCCESS,141,141,0,0,0,0,2026-10-31,2.8,
+20261208T0950Z-github,2026-12-08T09:50:55Z,github,eia_daily,SUCCESS,17946,17946,0,1,0,0,2026-12-01,18.4,
+20261208T0950Z-github,2026-12-08T09:50:55Z,github,wb_pinksheet,SUCCESS,3432,3432,0,0,0,0,2026-11-30,6.6,
