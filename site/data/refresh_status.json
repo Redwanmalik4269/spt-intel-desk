@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T10:37:10Z",
+ "generated_at": "2026-12-08T10:38:38Z",
  "last_run_finished_at": "2026-12-08T10:37:06Z",
  "runs": {
   "github": {
@@ -876,8 +876,8 @@
    "connected": true,
    "health": "OK",
    "last_status": "NO_CHANGE",
-   "last_success_at": "2026-12-08T10:07:32Z",
-   "last_attempt_at": "2026-12-08T10:07:32Z",
+   "last_success_at": "2026-12-08T10:38:35Z",
+   "last_attempt_at": "2026-12-08T10:38:35Z",
    "latest_period": "2026-12-01",
    "next_expected_release": null,
    "error": null,
@@ -2387,22 +2387,6 @@
    "run_id": "20261206T2058Z-github",
    "run_time": "2026-12-06T20:58:28Z",
    "runner": "github",
-   "source_id": "bb_fx_refrate",
-   "status": "NO_CHANGE",
-   "rows_parsed": "40",
-   "rows_added": "0",
-   "rows_revised": "0",
-   "rows_flagged": "0",
-   "rows_unchanged": "0",
-   "rows_rejected": "0",
-   "latest_period": "2026-12-06",
-   "duration_s": "3.0",
-   "error": ""
-  },
-  {
-   "run_id": "20261206T2058Z-github",
-   "run_time": "2026-12-06T20:58:28Z",
-   "runner": "github",
    "source_id": "bb_mmrr",
    "status": "NO_CHANGE",
    "rows_parsed": "6",
@@ -3341,6 +3325,22 @@
    "rows_rejected": "0",
    "latest_period": "2026-11-30",
    "duration_s": "32.2",
+   "error": ""
+  },
+  {
+   "run_id": "20261208T1038Z-rebuild",
+   "run_time": "2026-12-08T10:38:35Z",
+   "runner": "rebuild",
+   "source_id": "manual_inputs",
+   "status": "NO_CHANGE",
+   "rows_parsed": "4",
+   "rows_added": "0",
+   "rows_revised": "0",
+   "rows_flagged": "0",
+   "rows_unchanged": "0",
+   "rows_rejected": "0",
+   "latest_period": "2026-12-01",
+   "duration_s": "0.1",
    "error": ""
   }
  ],
