@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T02:39:03Z",
+ "generated_at": "2026-12-08T09:51:39Z",
  "categories": {
   "prices": "Prices and wages",
   "policy": "Policy and money market rates",
@@ -7,7 +7,11 @@
   "fx": "Exchange rates and reserves",
   "external": "External sector",
   "money": "Money and credit",
-  "banking": "Bank and NBFI rates"
+  "banking": "Bank and NBFI rates",
+  "global_economy": "Global economy",
+  "global_energy": "Global energy (daily)",
+  "global_commodities": "Global commodities (monthly)",
+  "bd_fuel": "Bangladesh fuel prices"
  },
  "indicators": {
   "cpi_general_p2p": {
@@ -1211,6 +1215,729 @@
     "scenario"
    ],
    "decimals": 2
+  },
+  "us_fed_funds": {
+   "name": "US federal funds effective rate",
+   "category": "global_economy",
+   "frequency": "daily",
+   "unit": "percent",
+   "definition": "Effective federal funds rate (Federal Reserve H.15, via FRED series DFF).",
+   "sources": [
+    "fred_daily"
+   ],
+   "transformations": [
+    "level",
+    "diff_1"
+   ],
+   "modules": [
+    "global"
+   ],
+   "decimals": 2
+  },
+  "us_treasury_2y": {
+   "name": "US Treasury 2-year yield",
+   "category": "global_economy",
+   "frequency": "daily",
+   "unit": "percent",
+   "definition": "Market yield on US Treasury securities at 2-year constant maturity (FRED DGS2).",
+   "sources": [
+    "fred_daily"
+   ],
+   "transformations": [
+    "level",
+    "diff_1"
+   ],
+   "modules": [
+    "global"
+   ],
+   "decimals": 2
+  },
+  "us_treasury_10y": {
+   "name": "US Treasury 10-year yield",
+   "category": "global_economy",
+   "frequency": "daily",
+   "unit": "percent",
+   "definition": "Market yield on US Treasury securities at 10-year constant maturity (FRED DGS10).",
+   "sources": [
+    "fred_daily"
+   ],
+   "transformations": [
+    "level",
+    "diff_1"
+   ],
+   "modules": [
+    "global"
+   ],
+   "decimals": 2
+  },
+  "us_dollar_index": {
+   "name": "US dollar index (Federal Reserve broad)",
+   "category": "global_economy",
+   "frequency": "daily",
+   "unit": "index",
+   "definition": "Federal Reserve nominal broad US dollar index, Jan 2006 = 100 (FRED DTWEXBGS). Not the ICE DXY.",
+   "sources": [
+    "fred_daily"
+   ],
+   "transformations": [
+    "level",
+    "diff_1"
+   ],
+   "modules": [
+    "global"
+   ],
+   "decimals": 2
+  },
+  "us_cpi_index": {
+   "name": "US consumer price index (seasonally adjusted)",
+   "category": "global_economy",
+   "frequency": "monthly",
+   "unit": "index",
+   "definition": "US CPI for all urban consumers, all items, 1982-84 = 100, seasonally adjusted (FRED CPIAUCSL).",
+   "sources": [
+    "fred_monthly"
+   ],
+   "transformations": [
+    "level",
+    "yoy",
+    "mom"
+   ],
+   "modules": [
+    "global"
+   ],
+   "decimals": 3
+  },
+  "oil_brent_d": {
+   "name": "Brent crude, spot (daily)",
+   "category": "global_energy",
+   "frequency": "daily",
+   "unit": "usd_per_bbl",
+   "definition": "US Energy Information Administration daily spot price, series RBRTE.",
+   "sources": [
+    "eia_daily"
+   ],
+   "transformations": [
+    "level",
+    "diff_1"
+   ],
+   "modules": [
+    "global"
+   ],
+   "decimals": 2
+  },
+  "oil_wti_d": {
+   "name": "WTI crude, spot (daily)",
+   "category": "global_energy",
+   "frequency": "daily",
+   "unit": "usd_per_bbl",
+   "definition": "US Energy Information Administration daily spot price, series RWTC.",
+   "sources": [
+    "eia_daily"
+   ],
+   "transformations": [
+    "level",
+    "diff_1"
+   ],
+   "modules": [
+    "global"
+   ],
+   "decimals": 2
+  },
+  "gas_henryhub_d": {
+   "name": "Henry Hub natural gas, spot (daily)",
+   "category": "global_energy",
+   "frequency": "daily",
+   "unit": "usd_per_mmbtu",
+   "definition": "US Energy Information Administration daily spot price, series RNGWHHD.",
+   "sources": [
+    "eia_daily"
+   ],
+   "transformations": [
+    "level",
+    "diff_1"
+   ],
+   "modules": [
+    "global"
+   ],
+   "decimals": 2
+  },
+  "diesel_nyh_d": {
+   "name": "Diesel (ULSD), New York Harbor spot (daily)",
+   "category": "global_energy",
+   "frequency": "daily",
+   "unit": "usd_per_gal",
+   "definition": "US Energy Information Administration daily spot price, series EER_EPD2DXL0_PF4_Y35NY_DPG.",
+   "sources": [
+    "eia_daily"
+   ],
+   "transformations": [
+    "level",
+    "diff_1"
+   ],
+   "modules": [
+    "global"
+   ],
+   "decimals": 3
+  },
+  "gasoline_nyh_d": {
+   "name": "Gasoline (regular), New York Harbor spot (daily)",
+   "category": "global_energy",
+   "frequency": "daily",
+   "unit": "usd_per_gal",
+   "definition": "US Energy Information Administration daily spot price, series EER_EPMRU_PF4_Y35NY_DPG.",
+   "sources": [
+    "eia_daily"
+   ],
+   "transformations": [
+    "level",
+    "diff_1"
+   ],
+   "modules": [
+    "global"
+   ],
+   "decimals": 3
+  },
+  "jetfuel_usgc_d": {
+   "name": "Jet kerosene, US Gulf Coast spot (daily)",
+   "category": "global_energy",
+   "frequency": "daily",
+   "unit": "usd_per_gal",
+   "definition": "US Energy Information Administration daily spot price, series EER_EPJK_PF4_RGC_DPG.",
+   "sources": [
+    "eia_daily"
+   ],
+   "transformations": [
+    "level",
+    "diff_1"
+   ],
+   "modules": [
+    "global"
+   ],
+   "decimals": 3
+  },
+  "wb_brent": {
+   "name": "Crude oil, Brent (monthly average)",
+   "category": "global_commodities",
+   "frequency": "monthly",
+   "unit": "usd_per_bbl",
+   "definition": "World Bank Pink Sheet monthly average, column 'Crude oil, Brent', nominal US dollars.",
+   "sources": [
+    "wb_pinksheet"
+   ],
+   "transformations": [
+    "level",
+    "yoy",
+    "mom"
+   ],
+   "modules": [
+    "global"
+   ],
+   "decimals": 2
+  },
+  "wb_dubai": {
+   "name": "Crude oil, Dubai (monthly average)",
+   "category": "global_commodities",
+   "frequency": "monthly",
+   "unit": "usd_per_bbl",
+   "definition": "World Bank Pink Sheet monthly average, column 'Crude oil, Dubai', nominal US dollars.",
+   "sources": [
+    "wb_pinksheet"
+   ],
+   "transformations": [
+    "level",
+    "yoy",
+    "mom"
+   ],
+   "modules": [
+    "global"
+   ],
+   "decimals": 2
+  },
+  "wb_wti": {
+   "name": "Crude oil, WTI (monthly average)",
+   "category": "global_commodities",
+   "frequency": "monthly",
+   "unit": "usd_per_bbl",
+   "definition": "World Bank Pink Sheet monthly average, column 'Crude oil, WTI', nominal US dollars.",
+   "sources": [
+    "wb_pinksheet"
+   ],
+   "transformations": [
+    "level",
+    "yoy",
+    "mom"
+   ],
+   "modules": [
+    "global"
+   ],
+   "decimals": 2
+  },
+  "wb_coal_aus": {
+   "name": "Coal, Australian (monthly average)",
+   "category": "global_commodities",
+   "frequency": "monthly",
+   "unit": "usd_per_mt",
+   "definition": "World Bank Pink Sheet monthly average, column 'Coal, Australian', nominal US dollars.",
+   "sources": [
+    "wb_pinksheet"
+   ],
+   "transformations": [
+    "level",
+    "yoy",
+    "mom"
+   ],
+   "modules": [
+    "global"
+   ],
+   "decimals": 2
+  },
+  "wb_coal_saf": {
+   "name": "Coal, South African (monthly average)",
+   "category": "global_commodities",
+   "frequency": "monthly",
+   "unit": "usd_per_mt",
+   "definition": "World Bank Pink Sheet monthly average, column 'Coal, South African', nominal US dollars.",
+   "sources": [
+    "wb_pinksheet"
+   ],
+   "transformations": [
+    "level",
+    "yoy",
+    "mom"
+   ],
+   "modules": [
+    "global"
+   ],
+   "decimals": 2
+  },
+  "wb_gas_us": {
+   "name": "Natural gas, US (monthly average)",
+   "category": "global_commodities",
+   "frequency": "monthly",
+   "unit": "usd_per_mmbtu",
+   "definition": "World Bank Pink Sheet monthly average, column 'Natural gas, US', nominal US dollars.",
+   "sources": [
+    "wb_pinksheet"
+   ],
+   "transformations": [
+    "level",
+    "yoy",
+    "mom"
+   ],
+   "modules": [
+    "global"
+   ],
+   "decimals": 2
+  },
+  "wb_gas_europe": {
+   "name": "Natural gas, Europe (monthly average)",
+   "category": "global_commodities",
+   "frequency": "monthly",
+   "unit": "usd_per_mmbtu",
+   "definition": "World Bank Pink Sheet monthly average, column 'Natural gas, Europe', nominal US dollars.",
+   "sources": [
+    "wb_pinksheet"
+   ],
+   "transformations": [
+    "level",
+    "yoy",
+    "mom"
+   ],
+   "modules": [
+    "global"
+   ],
+   "decimals": 2
+  },
+  "wb_lng_japan": {
+   "name": "LNG, Japan (monthly average)",
+   "category": "global_commodities",
+   "frequency": "monthly",
+   "unit": "usd_per_mmbtu",
+   "definition": "World Bank Pink Sheet monthly average, column 'Liquefied natural gas, Japan', nominal US dollars.",
+   "sources": [
+    "wb_pinksheet"
+   ],
+   "transformations": [
+    "level",
+    "yoy",
+    "mom"
+   ],
+   "modules": [
+    "global"
+   ],
+   "decimals": 2
+  },
+  "wb_urea": {
+   "name": "Urea (monthly average)",
+   "category": "global_commodities",
+   "frequency": "monthly",
+   "unit": "usd_per_mt",
+   "definition": "World Bank Pink Sheet monthly average, column 'Urea', nominal US dollars.",
+   "sources": [
+    "wb_pinksheet"
+   ],
+   "transformations": [
+    "level",
+    "yoy",
+    "mom"
+   ],
+   "modules": [
+    "global"
+   ],
+   "decimals": 2
+  },
+  "wb_dap": {
+   "name": "DAP (monthly average)",
+   "category": "global_commodities",
+   "frequency": "monthly",
+   "unit": "usd_per_mt",
+   "definition": "World Bank Pink Sheet monthly average, column 'DAP', nominal US dollars.",
+   "sources": [
+    "wb_pinksheet"
+   ],
+   "transformations": [
+    "level",
+    "yoy",
+    "mom"
+   ],
+   "modules": [
+    "global"
+   ],
+   "decimals": 2
+  },
+  "wb_tsp": {
+   "name": "TSP (monthly average)",
+   "category": "global_commodities",
+   "frequency": "monthly",
+   "unit": "usd_per_mt",
+   "definition": "World Bank Pink Sheet monthly average, column 'TSP', nominal US dollars.",
+   "sources": [
+    "wb_pinksheet"
+   ],
+   "transformations": [
+    "level",
+    "yoy",
+    "mom"
+   ],
+   "modules": [
+    "global"
+   ],
+   "decimals": 2
+  },
+  "wb_mop": {
+   "name": "Potassium chloride (MOP) (monthly average)",
+   "category": "global_commodities",
+   "frequency": "monthly",
+   "unit": "usd_per_mt",
+   "definition": "World Bank Pink Sheet monthly average, column 'Potassium chloride', nominal US dollars.",
+   "sources": [
+    "wb_pinksheet"
+   ],
+   "transformations": [
+    "level",
+    "yoy",
+    "mom"
+   ],
+   "modules": [
+    "global"
+   ],
+   "decimals": 2
+  },
+  "wb_phosrock": {
+   "name": "Phosphate rock (monthly average)",
+   "category": "global_commodities",
+   "frequency": "monthly",
+   "unit": "usd_per_mt",
+   "definition": "World Bank Pink Sheet monthly average, column 'Phosphate rock', nominal US dollars.",
+   "sources": [
+    "wb_pinksheet"
+   ],
+   "transformations": [
+    "level",
+    "yoy",
+    "mom"
+   ],
+   "modules": [
+    "global"
+   ],
+   "decimals": 2
+  },
+  "wb_gold": {
+   "name": "Gold (monthly average)",
+   "category": "global_commodities",
+   "frequency": "monthly",
+   "unit": "usd_per_troy_oz",
+   "definition": "World Bank Pink Sheet monthly average, column 'Gold', nominal US dollars.",
+   "sources": [
+    "wb_pinksheet"
+   ],
+   "transformations": [
+    "level",
+    "yoy",
+    "mom"
+   ],
+   "modules": [
+    "global"
+   ],
+   "decimals": 2
+  },
+  "wb_silver": {
+   "name": "Silver (monthly average)",
+   "category": "global_commodities",
+   "frequency": "monthly",
+   "unit": "usd_per_troy_oz",
+   "definition": "World Bank Pink Sheet monthly average, column 'Silver', nominal US dollars.",
+   "sources": [
+    "wb_pinksheet"
+   ],
+   "transformations": [
+    "level",
+    "yoy",
+    "mom"
+   ],
+   "modules": [
+    "global"
+   ],
+   "decimals": 2
+  },
+  "wb_copper": {
+   "name": "Copper (monthly average)",
+   "category": "global_commodities",
+   "frequency": "monthly",
+   "unit": "usd_per_mt",
+   "definition": "World Bank Pink Sheet monthly average, column 'Copper', nominal US dollars.",
+   "sources": [
+    "wb_pinksheet"
+   ],
+   "transformations": [
+    "level",
+    "yoy",
+    "mom"
+   ],
+   "modules": [
+    "global"
+   ],
+   "decimals": 2
+  },
+  "wb_coconut_oil": {
+   "name": "Coconut oil (monthly average)",
+   "category": "global_commodities",
+   "frequency": "monthly",
+   "unit": "usd_per_mt",
+   "definition": "World Bank Pink Sheet monthly average, column 'Coconut oil', nominal US dollars.",
+   "sources": [
+    "wb_pinksheet"
+   ],
+   "transformations": [
+    "level",
+    "yoy",
+    "mom"
+   ],
+   "modules": [
+    "global"
+   ],
+   "decimals": 2
+  },
+  "wb_palm_oil": {
+   "name": "Palm oil (monthly average)",
+   "category": "global_commodities",
+   "frequency": "monthly",
+   "unit": "usd_per_mt",
+   "definition": "World Bank Pink Sheet monthly average, column 'Palm oil', nominal US dollars.",
+   "sources": [
+    "wb_pinksheet"
+   ],
+   "transformations": [
+    "level",
+    "yoy",
+    "mom"
+   ],
+   "modules": [
+    "global"
+   ],
+   "decimals": 2
+  },
+  "wb_soybean_oil": {
+   "name": "Soybean oil (monthly average)",
+   "category": "global_commodities",
+   "frequency": "monthly",
+   "unit": "usd_per_mt",
+   "definition": "World Bank Pink Sheet monthly average, column 'Soybean oil', nominal US dollars.",
+   "sources": [
+    "wb_pinksheet"
+   ],
+   "transformations": [
+    "level",
+    "yoy",
+    "mom"
+   ],
+   "modules": [
+    "global"
+   ],
+   "decimals": 2
+  },
+  "wb_rice_thai5": {
+   "name": "Rice, Thai 5% (monthly average)",
+   "category": "global_commodities",
+   "frequency": "monthly",
+   "unit": "usd_per_mt",
+   "definition": "World Bank Pink Sheet monthly average, column 'Rice, Thai 5%', nominal US dollars.",
+   "sources": [
+    "wb_pinksheet"
+   ],
+   "transformations": [
+    "level",
+    "yoy",
+    "mom"
+   ],
+   "modules": [
+    "global"
+   ],
+   "decimals": 2
+  },
+  "wb_wheat_hrw": {
+   "name": "Wheat, US HRW (monthly average)",
+   "category": "global_commodities",
+   "frequency": "monthly",
+   "unit": "usd_per_mt",
+   "definition": "World Bank Pink Sheet monthly average, column 'Wheat, US HRW', nominal US dollars.",
+   "sources": [
+    "wb_pinksheet"
+   ],
+   "transformations": [
+    "level",
+    "yoy",
+    "mom"
+   ],
+   "modules": [
+    "global"
+   ],
+   "decimals": 2
+  },
+  "wb_maize": {
+   "name": "Maize (monthly average)",
+   "category": "global_commodities",
+   "frequency": "monthly",
+   "unit": "usd_per_mt",
+   "definition": "World Bank Pink Sheet monthly average, column 'Maize', nominal US dollars.",
+   "sources": [
+    "wb_pinksheet"
+   ],
+   "transformations": [
+    "level",
+    "yoy",
+    "mom"
+   ],
+   "modules": [
+    "global"
+   ],
+   "decimals": 2
+  },
+  "wb_sugar": {
+   "name": "Sugar, world (monthly average)",
+   "category": "global_commodities",
+   "frequency": "monthly",
+   "unit": "usd_per_kg",
+   "definition": "World Bank Pink Sheet monthly average, column 'Sugar, world', nominal US dollars.",
+   "sources": [
+    "wb_pinksheet"
+   ],
+   "transformations": [
+    "level",
+    "yoy",
+    "mom"
+   ],
+   "modules": [
+    "global"
+   ],
+   "decimals": 2
+  },
+  "wb_cotton": {
+   "name": "Cotton, A Index (monthly average)",
+   "category": "global_commodities",
+   "frequency": "monthly",
+   "unit": "usd_per_kg",
+   "definition": "World Bank Pink Sheet monthly average, column 'Cotton, A Index', nominal US dollars.",
+   "sources": [
+    "wb_pinksheet"
+   ],
+   "transformations": [
+    "level",
+    "yoy",
+    "mom"
+   ],
+   "modules": [
+    "global"
+   ],
+   "decimals": 2
+  },
+  "bd_diesel_retail": {
+   "name": "Diesel, Bangladesh pump price",
+   "category": "bd_fuel",
+   "frequency": "periodic",
+   "unit": "bdt_per_litre",
+   "definition": "Government-set consumer price per litre (Energy and Mineral Resources Division).",
+   "sources": [
+    "manual_inputs"
+   ],
+   "transformations": [
+    "level"
+   ],
+   "modules": [
+    "global"
+   ],
+   "decimals": 2
+  },
+  "bd_octane_retail": {
+   "name": "Octane, Bangladesh pump price",
+   "category": "bd_fuel",
+   "frequency": "periodic",
+   "unit": "bdt_per_litre",
+   "definition": "Government-set consumer price per litre (Energy and Mineral Resources Division).",
+   "sources": [
+    "manual_inputs"
+   ],
+   "transformations": [
+    "level"
+   ],
+   "modules": [
+    "global"
+   ],
+   "decimals": 2
+  },
+  "bd_petrol_retail": {
+   "name": "Petrol, Bangladesh pump price",
+   "category": "bd_fuel",
+   "frequency": "periodic",
+   "unit": "bdt_per_litre",
+   "definition": "Government-set consumer price per litre (Energy and Mineral Resources Division).",
+   "sources": [
+    "manual_inputs"
+   ],
+   "transformations": [
+    "level"
+   ],
+   "modules": [
+    "global"
+   ],
+   "decimals": 2
+  },
+  "bd_kerosene_retail": {
+   "name": "Kerosene, Bangladesh pump price",
+   "category": "bd_fuel",
+   "frequency": "periodic",
+   "unit": "bdt_per_litre",
+   "definition": "Government-set consumer price per litre (Energy and Mineral Resources Division).",
+   "sources": [
+    "manual_inputs"
+   ],
+   "transformations": [
+    "level"
+   ],
+   "modules": [
+    "global"
+   ],
+   "decimals": 2
   }
  },
  "sources": [
@@ -1903,6 +2630,46 @@
    "feasibility": "Semi-automatic",
    "feasibility_reason": "The site's firewall returns 'Request Rejected' to GitHub's servers. Needs the desktop fallback; useful for competitor analysis in Phase 3.",
    "extraction_method": "Not built"
+  },
+  {
+   "source_id": "fred_daily",
+   "publisher": "Federal Reserve Bank of St. Louis (FRED)",
+   "dataset": "US policy rate, Treasury yields and broad dollar index",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv",
+   "frequency": "daily",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Public CSV download.",
+   "extraction_method": "One CSV download per series"
+  },
+  {
+   "source_id": "fred_monthly",
+   "publisher": "Federal Reserve Bank of St. Louis (FRED)",
+   "dataset": "US consumer price index",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv",
+   "frequency": "monthly",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Public CSV download.",
+   "extraction_method": "One CSV download per series"
+  },
+  {
+   "source_id": "eia_daily",
+   "publisher": "US Energy Information Administration",
+   "dataset": "Daily spot prices: crude, natural gas, diesel, gasoline, jet fuel",
+   "url": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
+   "frequency": "daily",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Public XLS download.",
+   "extraction_method": "Daily history workbook per series"
+  },
+  {
+   "source_id": "wb_pinksheet",
+   "publisher": "World Bank",
+   "dataset": "Commodity Markets 'Pink Sheet' monthly prices",
+   "url": "https://www.worldbank.org/en/research/commodity-markets",
+   "frequency": "monthly",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Public XLSX download.",
+   "extraction_method": "Find the monthly workbook link on the page, read sheet 'Monthly Prices'"
   }
  ]
 }
