@@ -1,7 +1,7 @@
 {
-  "run_id": "20261204T1146Z-rebuild",
+  "run_id": "20261208T1001Z-rebuild",
   "runner": "rebuild",
-  "started_at": "2026-12-04T11:46:20Z",
+  "started_at": "2026-12-08T10:01:59Z",
   "sources": {
     "bb_homepage_rates": {
       "status": "SKIPPED",
@@ -46,7 +46,7 @@
       "rows_revised": 0,
       "rows_flagged": 0,
       "rows_rejected": 0,
-      "latest_period": "",
+      "latest_period": "2026-12-01",
       "warnings": [],
       "consecutive_failures": 0,
       "duration_s": 0.1
@@ -230,8 +230,24 @@
     "bb_remit_html": {
       "status": "SKIPPED",
       "reason": "requested"
+    },
+    "fred_daily": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "fred_monthly": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "eia_daily": {
+      "status": "SKIPPED",
+      "reason": "requested"
+    },
+    "wb_pinksheet": {
+      "status": "SKIPPED",
+      "reason": "requested"
     }
   },
-  "finished_at": "2026-12-04T11:46:20Z",
+  "finished_at": "2026-12-08T10:01:59Z",
   "http_requests": 0
 }

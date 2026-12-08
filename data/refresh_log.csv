@@ -236,3 +236,4 @@ run_id,run_time,runner,source_id,status,rows_parsed,rows_added,rows_revised,rows
 20261208T0956Z-github,2026-12-08T09:56:58Z,github,fred_monthly,NO_CHANGE,141,0,0,0,0,0,2026-10-31,2.9,
 20261208T0956Z-github,2026-12-08T09:56:58Z,github,eia_daily,NO_CHANGE,17946,0,0,0,0,0,2026-12-01,18.2,
 20261208T0956Z-github,2026-12-08T09:56:58Z,github,wb_pinksheet,NO_CHANGE,3432,0,0,0,0,0,2026-11-30,6.5,
+20261208T1001Z-rebuild,2026-12-08T10:01:59Z,rebuild,manual_inputs,NO_CHANGE,4,0,0,0,0,0,2026-12-01,0.1,
