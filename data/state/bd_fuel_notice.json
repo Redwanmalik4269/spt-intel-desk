@@ -1,0 +1,12 @@
+{
+  "consecutive_failures": 0,
+  "last_attempt_at": "2026-12-08T10:05:33Z",
+  "last_change_at": "2026-12-08T10:05:33Z",
+  "last_error": "",
+  "last_status": "SUCCESS",
+  "last_success_at": "2026-12-08T10:05:33Z",
+  "last_warnings": [],
+  "latest_period": "2026-12-01",
+  "needs_review": false,
+  "obs_hash": "1089e6db71a8850f"
+}
