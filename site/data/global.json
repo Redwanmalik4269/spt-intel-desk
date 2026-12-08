@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T09:51:39Z",
+ "generated_at": "2026-12-08T09:52:16Z",
  "fx": {
   "value": 124.75,
   "period_date": "2026-12-07",
@@ -253,7 +253,8 @@
       336.298,
       337.476
      ],
-     "inflation_yoy": null
+     "inflation_yoy": 3.72,
+     "inflation_period": "2026-09-30"
     },
     {
      "indicator_id": "us_dollar_index",

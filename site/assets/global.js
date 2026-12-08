@@ -24,7 +24,7 @@
     const monthly = r.frequency === "monthly";
     const isCpi = r.inflation_yoy !== undefined;
     const value = isCpi ? (r.inflation_yoy == null ? "-" : `${fmt(r.inflation_yoy, 1)}%`) : `${fmt(r.value, r.decimals)}${r.unit === "percent" ? "%" : ""}`;
-    const sub = isCpi ? `inflation, year on year (index ${fmt(r.value, 1)})` : (r.unit.startsWith("usd") ? `USD ${UNIT[r.unit]}` : "");
+    const sub = isCpi ? `inflation, year on year${r.inflation_period ? ", " + day(r.inflation_period, true) : ""} (index ${fmt(r.value, 1)})` : (r.unit.startsWith("usd") ? `USD ${UNIT[r.unit]}` : "");
     return `<tr>
       <td>${esc(r.name.replace(/ \((daily|monthly average)\)$/, ""))}${sub ? `<span class="sub">${esc(sub)}</span>` : ""}</td>
       <td class="num val">${value}</td>

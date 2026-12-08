@@ -78,8 +78,14 @@ def build(series: dict, latest: list[dict], today: date) -> dict:
                 row["bdt_value"] = round(v * fx["value"], 2)
                 now_r, then_r = rates.get(d.isoformat()[:7]), rates.get(y1[0][:7]) if y1 else None
                 row["bdt_change_12m"] = _change(v * now_r, y1[1] * then_r, "") if now_r and then_r else None
-            if ind == "us_cpi_index":       # headline as inflation, index kept in the data library
-                row["inflation_yoy"] = row["change_12m"]
+            if ind == "us_cpi_index":       # headline as inflation, from the newest month that has a year-earlier index
+                row["inflation_yoy"], row["inflation_period"] = None, None
+                by_month = {p[0][:7]: p[1] for p in pts}
+                for p in reversed(pts):
+                    base = by_month.get(f"{int(p[0][:4]) - 1}{p[0][4:7]}")
+                    if base:
+                        row["inflation_yoy"], row["inflation_period"] = _change(p[1], base, ""), p[0]
+                        break
             rows.append(row)
         groups.append({"title": g["title"], "rows": rows})
 
