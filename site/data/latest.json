@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T06:27:40Z",
+ "generated_at": "2026-12-09T22:34:24Z",
  "indicators": [
   {
    "indicator_id": "cpi_general_p2p",
@@ -25,8 +25,8 @@
     "value": 8.27
    },
    "change": -0.3,
-   "days_since_retrieved": 0,
-   "period_age_days": 9,
+   "days_since_retrieved": 1,
+   "period_age_days": 10,
    "gaps": [],
    "n_points": 17,
    "sources": [
@@ -60,8 +60,8 @@
     "value": 6.4
    },
    "change": 0.04,
-   "days_since_retrieved": 0,
-   "period_age_days": 9,
+   "days_since_retrieved": 1,
+   "period_age_days": 10,
    "gaps": [],
    "n_points": 17,
    "sources": [
@@ -95,8 +95,8 @@
     "value": 9.89
    },
    "change": -0.63,
-   "days_since_retrieved": 0,
-   "period_age_days": 9,
+   "days_since_retrieved": 1,
+   "period_age_days": 10,
    "gaps": [],
    "n_points": 17,
    "sources": [
@@ -130,8 +130,8 @@
     "value": 8.66
    },
    "change": -0.03,
-   "days_since_retrieved": 0,
-   "period_age_days": 9,
+   "days_since_retrieved": 1,
+   "period_age_days": 10,
    "gaps": [],
    "n_points": 17,
    "sources": [
@@ -165,8 +165,8 @@
     "value": 7.93
    },
    "change": -0.07,
-   "days_since_retrieved": 4,
-   "period_age_days": 39,
+   "days_since_retrieved": 5,
+   "period_age_days": 40,
    "gaps": [],
    "n_points": 16,
    "sources": [
@@ -198,8 +198,8 @@
     "value": 9.26
    },
    "change": 0.06,
-   "days_since_retrieved": 4,
-   "period_age_days": 39,
+   "days_since_retrieved": 5,
+   "period_age_days": 40,
    "gaps": [],
    "n_points": 16,
    "sources": [
@@ -231,8 +231,8 @@
     "value": 153.33
    },
    "change": 2.8,
-   "days_since_retrieved": 4,
-   "period_age_days": 39,
+   "days_since_retrieved": 5,
+   "period_age_days": 40,
    "gaps": [],
    "n_points": 16,
    "sources": [
@@ -264,8 +264,8 @@
     "value": 7.63
    },
    "change": 0.08,
-   "days_since_retrieved": 0,
-   "period_age_days": 9,
+   "days_since_retrieved": 1,
+   "period_age_days": 10,
    "gaps": [],
    "n_points": 17,
    "sources": [
@@ -299,8 +299,8 @@
     "value": 141.27
    },
    "change": 1.02,
-   "days_since_retrieved": 4,
-   "period_age_days": 39,
+   "days_since_retrieved": 5,
+   "period_age_days": 40,
    "gaps": [],
    "n_points": 16,
    "sources": [
@@ -315,27 +315,27 @@
    "unit": "percent",
    "decimals": 2,
    "frequency": "on_change",
-   "period_date": "2026-12-09",
+   "period_date": "2026-12-10",
    "value": 9.5,
    "status": "VERIFIED",
    "stored_status": "VERIFIED",
    "source_id": "bb_homepage_rates",
    "source_url": "https://www.bb.org.bd/en/index.php",
    "release_date": null,
-   "retrieved_at": "2026-12-08T19:35:35Z",
-   "vintage": "2026-12-08T19:35Z",
+   "retrieved_at": "2026-12-09T22:31:01Z",
+   "vintage": "2026-12-09T22:31Z",
    "notes": "rate in force on retrieval date; page label 'last update 15.02.2026'",
    "original_value": "9.5",
    "original_unit": "percent",
    "previous": {
-    "period_date": "2026-12-08",
+    "period_date": "2026-12-09",
     "value": 9.5
    },
    "change": 0.0,
    "days_since_retrieved": 0,
    "period_age_days": 0,
    "gaps": [],
-   "n_points": 6,
+   "n_points": 7,
    "sources": [
     "bb_homepage_rates"
    ],
@@ -348,27 +348,27 @@
    "unit": "percent",
    "decimals": 2,
    "frequency": "on_change",
-   "period_date": "2026-12-09",
+   "period_date": "2026-12-10",
    "value": 11.0,
    "status": "VERIFIED",
    "stored_status": "VERIFIED",
    "source_id": "bb_homepage_rates",
    "source_url": "https://www.bb.org.bd/en/index.php",
    "release_date": null,
-   "retrieved_at": "2026-12-08T19:35:35Z",
-   "vintage": "2026-12-08T19:35Z",
+   "retrieved_at": "2026-12-09T22:31:01Z",
+   "vintage": "2026-12-09T22:31Z",
    "notes": "rate in force on retrieval date; page label 'last update 15.02.2026'",
    "original_value": "11",
    "original_unit": "percent",
    "previous": {
-    "period_date": "2026-12-08",
+    "period_date": "2026-12-09",
     "value": 11.0
    },
    "change": 0.0,
    "days_since_retrieved": 0,
    "period_age_days": 0,
    "gaps": [],
-   "n_points": 6,
+   "n_points": 7,
    "sources": [
     "bb_homepage_rates"
    ],
@@ -381,27 +381,27 @@
    "unit": "percent",
    "decimals": 2,
    "frequency": "on_change",
-   "period_date": "2026-12-09",
+   "period_date": "2026-12-10",
    "value": 7.5,
    "status": "VERIFIED",
    "stored_status": "VERIFIED",
    "source_id": "bb_homepage_rates",
    "source_url": "https://www.bb.org.bd/en/index.php",
    "release_date": null,
-   "retrieved_at": "2026-12-08T19:35:35Z",
-   "vintage": "2026-12-08T19:35Z",
+   "retrieved_at": "2026-12-09T22:31:01Z",
+   "vintage": "2026-12-09T22:31Z",
    "notes": "rate in force on retrieval date; page label 'last update 15.02.2026'",
    "original_value": "7.5",
    "original_unit": "percent",
    "previous": {
-    "period_date": "2026-12-08",
+    "period_date": "2026-12-09",
     "value": 7.5
    },
    "change": 0.0,
    "days_since_retrieved": 0,
    "period_age_days": 0,
    "gaps": [],
-   "n_points": 6,
+   "n_points": 7,
    "sources": [
     "bb_homepage_rates"
    ],
@@ -414,27 +414,27 @@
    "unit": "percent",
    "decimals": 2,
    "frequency": "on_change",
-   "period_date": "2026-12-09",
+   "period_date": "2026-12-10",
    "value": 4.0,
    "status": "VERIFIED",
    "stored_status": "VERIFIED",
    "source_id": "bb_homepage_rates",
    "source_url": "https://www.bb.org.bd/en/index.php",
    "release_date": null,
-   "retrieved_at": "2026-12-08T19:35:35Z",
-   "vintage": "2026-12-08T19:35Z",
+   "retrieved_at": "2026-12-09T22:31:01Z",
+   "vintage": "2026-12-09T22:31Z",
    "notes": "rate in force on retrieval date; page label 'last update 15.02.2026'",
    "original_value": "4",
    "original_unit": "percent",
    "previous": {
-    "period_date": "2026-12-08",
+    "period_date": "2026-12-09",
     "value": 4.0
    },
    "change": 0.0,
    "days_since_retrieved": 0,
    "period_age_days": 0,
    "gaps": [],
-   "n_points": 6,
+   "n_points": 7,
    "sources": [
     "bb_homepage_rates"
    ],
@@ -447,27 +447,27 @@
    "unit": "percent",
    "decimals": 2,
    "frequency": "daily",
-   "period_date": "2026-12-08",
-   "value": 9.35,
+   "period_date": "2026-12-09",
+   "value": 9.37,
    "status": "VERIFIED",
    "stored_status": "VERIFIED",
    "source_id": "bb_homepage_rates",
    "source_url": "https://www.bb.org.bd/en/index.php",
-   "release_date": "2026-12-08",
-   "retrieved_at": "2026-12-08T19:35:35Z",
-   "vintage": "2026-12-08T19:35Z",
+   "release_date": "2026-12-09",
+   "retrieved_at": "2026-12-09T22:31:01Z",
+   "vintage": "2026-12-09T22:31Z",
    "notes": "",
-   "original_value": "9.35",
+   "original_value": "9.37",
    "original_unit": "percent",
    "previous": {
-    "period_date": "2026-12-07",
+    "period_date": "2026-12-08",
     "value": 9.35
    },
-   "change": 0.0,
+   "change": 0.02,
    "days_since_retrieved": 0,
    "period_age_days": 1,
    "gaps": [],
-   "n_points": 4,
+   "n_points": 5,
    "sources": [
     "bb_homepage_rates"
    ],
@@ -480,27 +480,27 @@
    "unit": "percent",
    "decimals": 2,
    "frequency": "daily",
-   "period_date": "2026-12-08",
-   "value": 9.34,
+   "period_date": "2026-12-09",
+   "value": 9.35,
    "status": "VERIFIED",
    "stored_status": "VERIFIED",
    "source_id": "bb_homepage_rates",
    "source_url": "https://www.bb.org.bd/en/index.php",
-   "release_date": "2026-12-08",
-   "retrieved_at": "2026-12-08T19:35:35Z",
-   "vintage": "2026-12-08T19:35Z",
+   "release_date": "2026-12-09",
+   "retrieved_at": "2026-12-09T22:31:01Z",
+   "vintage": "2026-12-09T22:31Z",
    "notes": "",
-   "original_value": "9.34",
+   "original_value": "9.35",
    "original_unit": "percent",
    "previous": {
-    "period_date": "2026-12-07",
-    "value": 9.29
+    "period_date": "2026-12-08",
+    "value": 9.34
    },
-   "change": 0.05,
+   "change": 0.01,
    "days_since_retrieved": 0,
    "period_age_days": 1,
    "gaps": [],
-   "n_points": 4,
+   "n_points": 5,
    "sources": [
     "bb_homepage_rates"
    ],
@@ -513,27 +513,27 @@
    "unit": "percent",
    "decimals": 2,
    "frequency": "daily",
-   "period_date": "2026-12-08",
-   "value": 9.4,
+   "period_date": "2026-12-09",
+   "value": 9.32,
    "status": "VERIFIED",
    "stored_status": "VERIFIED",
    "source_id": "bb_homepage_rates",
    "source_url": "https://www.bb.org.bd/en/index.php",
-   "release_date": "2026-12-08",
-   "retrieved_at": "2026-12-08T19:35:35Z",
-   "vintage": "2026-12-08T19:35Z",
+   "release_date": "2026-12-09",
+   "retrieved_at": "2026-12-09T22:31:01Z",
+   "vintage": "2026-12-09T22:31Z",
    "notes": "",
-   "original_value": "9.4",
+   "original_value": "9.32",
    "original_unit": "percent",
    "previous": {
-    "period_date": "2026-12-07",
-    "value": 9.38
+    "period_date": "2026-12-08",
+    "value": 9.4
    },
-   "change": 0.02,
+   "change": -0.08,
    "days_since_retrieved": 0,
    "period_age_days": 1,
    "gaps": [],
-   "n_points": 4,
+   "n_points": 5,
    "sources": [
     "bb_homepage_rates"
    ],
@@ -546,27 +546,27 @@
    "unit": "percent",
    "decimals": 2,
    "frequency": "daily",
-   "period_date": "2026-12-08",
-   "value": 9.35,
+   "period_date": "2026-12-09",
+   "value": 9.37,
    "status": "VERIFIED",
    "stored_status": "VERIFIED",
    "source_id": "bb_call_money",
    "source_url": "https://www.bb.org.bd/en/index.php/monetaryactivity/call_money_market",
-   "release_date": "2026-12-08",
-   "retrieved_at": "2026-12-08T19:35:35Z",
-   "vintage": "2026-12-08T19:35Z",
+   "release_date": "2026-12-09",
+   "retrieved_at": "2026-12-09T22:31:01Z",
+   "vintage": "2026-12-09T22:31Z",
    "notes": "",
-   "original_value": "9.35",
+   "original_value": "9.37",
    "original_unit": "percent",
    "previous": {
-    "period_date": "2026-12-07",
+    "period_date": "2026-12-08",
     "value": 9.35
    },
-   "change": 0.0,
+   "change": 0.02,
    "days_since_retrieved": 0,
    "period_age_days": 1,
    "gaps": [],
-   "n_points": 4,
+   "n_points": 5,
    "sources": [
     "bb_call_money"
    ],
@@ -579,27 +579,27 @@
    "unit": "percent",
    "decimals": 2,
    "frequency": "daily",
-   "period_date": "2026-12-08",
+   "period_date": "2026-12-09",
    "value": 11.0,
    "status": "VERIFIED",
    "stored_status": "VERIFIED",
    "source_id": "bb_call_money",
    "source_url": "https://www.bb.org.bd/en/index.php/monetaryactivity/call_money_market",
-   "release_date": "2026-12-08",
-   "retrieved_at": "2026-12-08T19:35:35Z",
-   "vintage": "2026-12-08T19:35Z",
+   "release_date": "2026-12-09",
+   "retrieved_at": "2026-12-09T22:31:01Z",
+   "vintage": "2026-12-09T22:31Z",
    "notes": "",
    "original_value": "11",
    "original_unit": "percent",
    "previous": {
-    "period_date": "2026-12-07",
+    "period_date": "2026-12-08",
     "value": 11.0
    },
    "change": 0.0,
    "days_since_retrieved": 0,
    "period_age_days": 1,
    "gaps": [],
-   "n_points": 4,
+   "n_points": 5,
    "sources": [
     "bb_call_money"
    ],
@@ -612,27 +612,27 @@
    "unit": "percent",
    "decimals": 2,
    "frequency": "daily",
-   "period_date": "2026-12-08",
-   "value": 9.0,
+   "period_date": "2026-12-09",
+   "value": 9.2,
    "status": "VERIFIED",
    "stored_status": "VERIFIED",
    "source_id": "bb_call_money",
    "source_url": "https://www.bb.org.bd/en/index.php/monetaryactivity/call_money_market",
-   "release_date": "2026-12-08",
-   "retrieved_at": "2026-12-08T19:35:35Z",
-   "vintage": "2026-12-08T19:35Z",
+   "release_date": "2026-12-09",
+   "retrieved_at": "2026-12-09T22:31:01Z",
+   "vintage": "2026-12-09T22:31Z",
    "notes": "",
-   "original_value": "9",
+   "original_value": "9.2",
    "original_unit": "percent",
    "previous": {
-    "period_date": "2026-12-07",
-    "value": 9.15
+    "period_date": "2026-12-08",
+    "value": 9.0
    },
-   "change": -0.15,
+   "change": 0.2,
    "days_since_retrieved": 0,
    "period_age_days": 1,
    "gaps": [],
-   "n_points": 4,
+   "n_points": 5,
    "sources": [
     "bb_call_money"
    ],
@@ -645,27 +645,27 @@
    "unit": "bdt_bn",
    "decimals": 1,
    "frequency": "daily",
-   "period_date": "2026-12-08",
-   "value": 47.2288,
+   "period_date": "2026-12-09",
+   "value": 35.1887,
    "status": "VERIFIED",
    "stored_status": "VERIFIED",
    "source_id": "bb_call_money",
    "source_url": "https://www.bb.org.bd/en/index.php/monetaryactivity/call_money_market",
-   "release_date": "2026-12-08",
-   "retrieved_at": "2026-12-08T19:35:35Z",
-   "vintage": "2026-12-08T19:35Z",
+   "release_date": "2026-12-09",
+   "retrieved_at": "2026-12-09T22:31:01Z",
+   "vintage": "2026-12-09T22:31Z",
    "notes": "",
-   "original_value": "4722.88",
+   "original_value": "3518.87",
    "original_unit": "crore_bdt",
    "previous": {
-    "period_date": "2026-12-07",
-    "value": 43.5189
+    "period_date": "2026-12-08",
+    "value": 47.2288
    },
-   "change": 3.7099,
+   "change": -12.0401,
    "days_since_retrieved": 0,
    "period_age_days": 1,
    "gaps": [],
-   "n_points": 4,
+   "n_points": 5,
    "sources": [
     "bb_call_money"
    ],
@@ -695,8 +695,8 @@
     "value": 8.84
    },
    "change": -0.24,
-   "days_since_retrieved": 4,
-   "period_age_days": 39,
+   "days_since_retrieved": 5,
+   "period_age_days": 40,
    "gaps": [
     "2025-11",
     "2025-12"
@@ -729,8 +729,8 @@
    "original_unit": "percent",
    "previous": null,
    "change": null,
-   "days_since_retrieved": 4,
-   "period_age_days": 41,
+   "days_since_retrieved": 5,
+   "period_age_days": 42,
    "gaps": [],
    "n_points": 1,
    "sources": [
@@ -762,8 +762,8 @@
     "value": 8.1193
    },
    "change": 0.1696,
-   "days_since_retrieved": 2,
-   "period_age_days": 2,
+   "days_since_retrieved": 3,
+   "period_age_days": 3,
    "gaps": [],
    "n_points": 2,
    "sources": [
@@ -795,8 +795,8 @@
     "value": 8.39
    },
    "change": 0.0596,
-   "days_since_retrieved": 2,
-   "period_age_days": 2,
+   "days_since_retrieved": 3,
+   "period_age_days": 3,
    "gaps": [],
    "n_points": 2,
    "sources": [
@@ -828,8 +828,8 @@
     "value": 8.4298
    },
    "change": 0.0602,
-   "days_since_retrieved": 2,
-   "period_age_days": 2,
+   "days_since_retrieved": 3,
+   "period_age_days": 3,
    "gaps": [],
    "n_points": 2,
    "sources": [
@@ -858,8 +858,8 @@
    "original_unit": "percent",
    "previous": null,
    "change": null,
-   "days_since_retrieved": 4,
-   "period_age_days": 7,
+   "days_since_retrieved": 5,
+   "period_age_days": 8,
    "gaps": [],
    "n_points": 1,
    "sources": [
@@ -891,8 +891,8 @@
     "value": 8.375
    },
    "change": 0.3752,
-   "days_since_retrieved": 0,
-   "period_age_days": 0,
+   "days_since_retrieved": 1,
+   "period_age_days": 1,
    "gaps": [],
    "n_points": 2,
    "sources": [
@@ -921,8 +921,8 @@
    "original_unit": "percent",
    "previous": null,
    "change": null,
-   "days_since_retrieved": 4,
-   "period_age_days": 21,
+   "days_since_retrieved": 5,
+   "period_age_days": 22,
    "gaps": [],
    "n_points": 1,
    "sources": [
@@ -951,8 +951,8 @@
    "original_unit": "percent",
    "previous": null,
    "change": null,
-   "days_since_retrieved": 4,
-   "period_age_days": 14,
+   "days_since_retrieved": 5,
+   "period_age_days": 15,
    "gaps": [],
    "n_points": 1,
    "sources": [
@@ -981,8 +981,8 @@
    "original_unit": "percent",
    "previous": null,
    "change": null,
-   "days_since_retrieved": 4,
-   "period_age_days": 14,
+   "days_since_retrieved": 5,
+   "period_age_days": 15,
    "gaps": [],
    "n_points": 1,
    "sources": [
@@ -1011,8 +1011,8 @@
    "original_unit": "percent",
    "previous": null,
    "change": null,
-   "days_since_retrieved": 4,
-   "period_age_days": 7,
+   "days_since_retrieved": 5,
+   "period_age_days": 8,
    "gaps": [],
    "n_points": 1,
    "sources": [
@@ -1027,27 +1027,27 @@
    "unit": "percent",
    "decimals": 2,
    "frequency": "daily",
-   "period_date": "2026-12-09",
+   "period_date": "2026-12-10",
    "value": 8.35,
    "status": "VERIFIED",
    "stored_status": "VERIFIED",
    "source_id": "bb_tbill",
    "source_url": "https://www.bb.org.bd/en/index.php/monetaryactivity/treasury",
    "release_date": null,
-   "retrieved_at": "2026-12-08T19:35:35Z",
-   "vintage": "2026-12-08T19:35Z",
+   "retrieved_at": "2026-12-09T22:31:01Z",
+   "vintage": "2026-12-09T22:31Z",
    "notes": "BB standard-tenor yield as shown on retrieval date",
    "original_value": "8.35",
    "original_unit": "percent",
    "previous": {
-    "period_date": "2026-12-08",
+    "period_date": "2026-12-09",
     "value": 8.35
    },
    "change": 0.0,
    "days_since_retrieved": 0,
    "period_age_days": 0,
    "gaps": [],
-   "n_points": 6,
+   "n_points": 7,
    "sources": [
     "bb_tbill"
    ],
@@ -1060,27 +1060,27 @@
    "unit": "percent",
    "decimals": 2,
    "frequency": "daily",
-   "period_date": "2026-12-09",
+   "period_date": "2026-12-10",
    "value": 8.7,
    "status": "VERIFIED",
    "stored_status": "VERIFIED",
    "source_id": "bb_tbill",
    "source_url": "https://www.bb.org.bd/en/index.php/monetaryactivity/treasury",
    "release_date": null,
-   "retrieved_at": "2026-12-08T19:35:35Z",
-   "vintage": "2026-12-08T19:35Z",
+   "retrieved_at": "2026-12-09T22:31:01Z",
+   "vintage": "2026-12-09T22:31Z",
    "notes": "BB standard-tenor yield as shown on retrieval date",
    "original_value": "8.7",
    "original_unit": "percent",
    "previous": {
-    "period_date": "2026-12-08",
-    "value": 8.22
+    "period_date": "2026-12-09",
+    "value": 8.7
    },
-   "change": 0.48,
+   "change": 0.0,
    "days_since_retrieved": 0,
    "period_age_days": 0,
    "gaps": [],
-   "n_points": 6,
+   "n_points": 7,
    "sources": [
     "bb_tbill"
    ],
@@ -1093,27 +1093,27 @@
    "unit": "percent",
    "decimals": 2,
    "frequency": "daily",
-   "period_date": "2026-12-09",
+   "period_date": "2026-12-10",
    "value": 9.32,
    "status": "VERIFIED",
    "stored_status": "VERIFIED",
    "source_id": "bb_tbill",
    "source_url": "https://www.bb.org.bd/en/index.php/monetaryactivity/treasury",
    "release_date": null,
-   "retrieved_at": "2026-12-08T19:35:35Z",
-   "vintage": "2026-12-08T19:35Z",
+   "retrieved_at": "2026-12-09T22:31:01Z",
+   "vintage": "2026-12-09T22:31Z",
    "notes": "BB standard-tenor yield as shown on retrieval date",
    "original_value": "9.32",
    "original_unit": "percent",
    "previous": {
-    "period_date": "2026-12-08",
+    "period_date": "2026-12-09",
     "value": 9.32
    },
    "change": 0.0,
    "days_since_retrieved": 0,
    "period_age_days": 0,
    "gaps": [],
-   "n_points": 6,
+   "n_points": 7,
    "sources": [
     "bb_tbill"
    ],
@@ -1126,27 +1126,27 @@
    "unit": "percent",
    "decimals": 2,
    "frequency": "daily",
-   "period_date": "2026-12-09",
+   "period_date": "2026-12-10",
    "value": 9.55,
    "status": "VERIFIED",
    "stored_status": "VERIFIED",
    "source_id": "bb_tbill",
    "source_url": "https://www.bb.org.bd/en/index.php/monetaryactivity/treasury",
    "release_date": null,
-   "retrieved_at": "2026-12-08T19:35:35Z",
-   "vintage": "2026-12-08T19:35Z",
+   "retrieved_at": "2026-12-09T22:31:01Z",
+   "vintage": "2026-12-09T22:31Z",
    "notes": "BB standard-tenor yield as shown on retrieval date",
    "original_value": "9.55",
    "original_unit": "percent",
    "previous": {
-    "period_date": "2026-12-08",
+    "period_date": "2026-12-09",
     "value": 9.55
    },
    "change": 0.0,
    "days_since_retrieved": 0,
    "period_age_days": 0,
    "gaps": [],
-   "n_points": 6,
+   "n_points": 7,
    "sources": [
     "bb_tbill"
    ],
@@ -1159,27 +1159,27 @@
    "unit": "percent",
    "decimals": 2,
    "frequency": "daily",
-   "period_date": "2026-12-09",
+   "period_date": "2026-12-10",
    "value": 9.61,
    "status": "VERIFIED",
    "stored_status": "VERIFIED",
    "source_id": "bb_tbill",
    "source_url": "https://www.bb.org.bd/en/index.php/monetaryactivity/treasury",
    "release_date": null,
-   "retrieved_at": "2026-12-08T19:35:35Z",
-   "vintage": "2026-12-08T19:35Z",
+   "retrieved_at": "2026-12-09T22:31:01Z",
+   "vintage": "2026-12-09T22:31Z",
    "notes": "BB standard-tenor yield as shown on retrieval date",
    "original_value": "9.61",
    "original_unit": "percent",
    "previous": {
-    "period_date": "2026-12-08",
+    "period_date": "2026-12-09",
     "value": 9.61
    },
    "change": 0.0,
    "days_since_retrieved": 0,
    "period_age_days": 0,
    "gaps": [],
-   "n_points": 6,
+   "n_points": 7,
    "sources": [
     "bb_tbill"
    ],
@@ -1209,8 +1209,8 @@
     "value": 10.05
    },
    "change": -1.22,
-   "days_since_retrieved": 4,
-   "period_age_days": 39,
+   "days_since_retrieved": 5,
+   "period_age_days": 40,
    "gaps": [
     "2025-02",
     "2025-04",
@@ -1257,8 +1257,8 @@
     "value": 9.96
    },
    "change": -1.86,
-   "days_since_retrieved": 4,
-   "period_age_days": 39,
+   "days_since_retrieved": 5,
+   "period_age_days": 40,
    "gaps": [
     "2025-02",
     "2025-04",
@@ -1305,8 +1305,8 @@
     "value": 9.93
    },
    "change": -1.63,
-   "days_since_retrieved": 4,
-   "period_age_days": 39,
+   "days_since_retrieved": 5,
+   "period_age_days": 40,
    "gaps": [
     "2025-02",
     "2025-04",
@@ -1353,8 +1353,8 @@
     "value": 9.88
    },
    "change": -1.47,
-   "days_since_retrieved": 4,
-   "period_age_days": 39,
+   "days_since_retrieved": 5,
+   "period_age_days": 40,
    "gaps": [
     "2025-02",
     "2025-04",
@@ -1401,8 +1401,8 @@
     "value": 10.06
    },
    "change": -1.85,
-   "days_since_retrieved": 4,
-   "period_age_days": 39,
+   "days_since_retrieved": 5,
+   "period_age_days": 40,
    "gaps": [
     "2025-02",
     "2025-04",
@@ -1449,8 +1449,8 @@
     "value": 10.01
    },
    "change": -1.67,
-   "days_since_retrieved": 4,
-   "period_age_days": 39,
+   "days_since_retrieved": 5,
+   "period_age_days": 40,
    "gaps": [
     "2025-02",
     "2025-04",
@@ -1497,8 +1497,8 @@
     "value": 9.86
    },
    "change": -0.68,
-   "days_since_retrieved": 4,
-   "period_age_days": 39,
+   "days_since_retrieved": 5,
+   "period_age_days": 40,
    "gaps": [
     "2025-02",
     "2025-04",
@@ -1545,8 +1545,8 @@
     "value": 9.6
    },
    "change": -0.28,
-   "days_since_retrieved": 4,
-   "period_age_days": 39,
+   "days_since_retrieved": 5,
+   "period_age_days": 40,
    "gaps": [
     "2025-02",
     "2025-04",
@@ -1593,8 +1593,8 @@
     "value": 9.64
    },
    "change": -0.33,
-   "days_since_retrieved": 4,
-   "period_age_days": 39,
+   "days_since_retrieved": 5,
+   "period_age_days": 40,
    "gaps": [
     "2025-02",
     "2025-04",
@@ -1624,27 +1624,27 @@
    "unit": "bdt_per_usd",
    "decimals": 4,
    "frequency": "daily",
-   "period_date": "2026-12-08",
-   "value": 124.66,
+   "period_date": "2026-12-09",
+   "value": 124.61,
    "status": "VERIFIED",
    "stored_status": "VERIFIED",
    "source_id": "bb_fx",
    "source_url": "https://www.bb.org.bd/en/index.php/econdata/exchangerate",
-   "release_date": "2026-12-08",
-   "retrieved_at": "2026-12-08T19:35:35Z",
-   "vintage": "2026-12-08T19:35Z",
-   "notes": "BB Exchange Rate of Taka page; bid/ask/WAR as published: [124.05, 124.75, 124.66]",
-   "original_value": "124.66",
+   "release_date": "2026-12-09",
+   "retrieved_at": "2026-12-09T22:31:01Z",
+   "vintage": "2026-12-09T22:31Z",
+   "notes": "BB Exchange Rate of Taka page; bid/ask/WAR as published: [123.75, 124.75, 124.61]",
+   "original_value": "124.61",
    "original_unit": "bdt_per_usd",
    "previous": {
-    "period_date": "2026-12-07",
-    "value": 124.75
+    "period_date": "2026-12-08",
+    "value": 124.66
    },
-   "change": -0.09,
+   "change": -0.05,
    "days_since_retrieved": 0,
    "period_age_days": 1,
    "gaps": [],
-   "n_points": 47,
+   "n_points": 48,
    "sources": [
     "bb_fx"
    ],
@@ -1657,27 +1657,27 @@
    "unit": "bdt_per_usd",
    "decimals": 4,
    "frequency": "daily",
-   "period_date": "2026-12-08",
-   "value": 124.7781,
+   "period_date": "2026-12-09",
+   "value": 124.6896,
    "status": "VERIFIED",
    "stored_status": "VERIFIED",
    "source_id": "bb_homepage_rates",
    "source_url": "https://www.bb.org.bd/en/index.php",
-   "release_date": "2026-12-08",
-   "retrieved_at": "2026-12-08T19:35:35Z",
-   "vintage": "2026-12-08T19:35Z",
+   "release_date": "2026-12-09",
+   "retrieved_at": "2026-12-09T22:31:01Z",
+   "vintage": "2026-12-09T22:31Z",
    "notes": "FX market spot reference rate as shown on BB home page",
-   "original_value": "124.7781",
+   "original_value": "124.6896",
    "original_unit": "bdt_per_usd",
    "previous": {
-    "period_date": "2026-12-07",
-    "value": 124.8007
+    "period_date": "2026-12-08",
+    "value": 124.7781
    },
-   "change": -0.0226,
+   "change": -0.0885,
    "days_since_retrieved": 0,
    "period_age_days": 1,
    "gaps": [],
-   "n_points": 4,
+   "n_points": 5,
    "sources": [
     "bb_homepage_rates"
    ],
@@ -1690,27 +1690,27 @@
    "unit": "bdt_per_unit",
    "decimals": 4,
    "frequency": "daily",
-   "period_date": "2026-12-08",
-   "value": 135.24775,
+   "period_date": "2026-12-09",
+   "value": 134.98525,
    "status": "VERIFIED",
    "stored_status": "VERIFIED",
    "source_id": "bb_fx",
    "source_url": "https://www.bb.org.bd/en/index.php/econdata/exchangerate",
-   "release_date": "2026-12-08",
-   "retrieved_at": "2026-12-08T19:35:35Z",
-   "vintage": "2026-12-08T19:35Z",
-   "notes": "BB Exchange Rate of Taka page; mid of bid 134.8548 / ask 135.6407",
-   "original_value": "135.24775",
+   "release_date": "2026-12-09",
+   "retrieved_at": "2026-12-09T22:31:01Z",
+   "vintage": "2026-12-09T22:31Z",
+   "notes": "BB Exchange Rate of Taka page; mid of bid 134.4296 / ask 135.5409",
+   "original_value": "134.98525",
    "original_unit": "bdt_per_unit",
    "previous": {
-    "period_date": "2026-12-07",
-    "value": 134.9919
+    "period_date": "2026-12-08",
+    "value": 135.24775
    },
-   "change": 0.25585,
+   "change": -0.2625,
    "days_since_retrieved": 0,
    "period_age_days": 1,
    "gaps": [],
-   "n_points": 47,
+   "n_points": 48,
    "sources": [
     "bb_fx"
    ],
@@ -1723,27 +1723,27 @@
    "unit": "bdt_per_unit",
    "decimals": 4,
    "frequency": "daily",
-   "period_date": "2026-12-08",
-   "value": 161.689,
+   "period_date": "2026-12-09",
+   "value": 161.72395,
    "status": "VERIFIED",
    "stored_status": "VERIFIED",
    "source_id": "bb_fx",
    "source_url": "https://www.bb.org.bd/en/index.php/econdata/exchangerate",
-   "release_date": "2026-12-08",
-   "retrieved_at": "2026-12-08T19:35:35Z",
-   "vintage": "2026-12-08T19:35Z",
-   "notes": "BB Exchange Rate of Taka page; mid of bid 161.203 / ask 162.175",
-   "original_value": "161.689",
+   "release_date": "2026-12-09",
+   "retrieved_at": "2026-12-09T22:31:01Z",
+   "vintage": "2026-12-09T22:31Z",
+   "notes": "BB Exchange Rate of Taka page; mid of bid 161.0359 / ask 162.412",
+   "original_value": "161.72395",
    "original_unit": "bdt_per_unit",
    "previous": {
-    "period_date": "2026-12-07",
-    "value": 161.91545
+    "period_date": "2026-12-08",
+    "value": 161.689
    },
-   "change": -0.22645,
+   "change": 0.03495,
    "days_since_retrieved": 0,
    "period_age_days": 1,
    "gaps": [],
-   "n_points": 47,
+   "n_points": 48,
    "sources": [
     "bb_fx"
    ],
@@ -1756,27 +1756,27 @@
    "unit": "bdt_per_unit",
    "decimals": 4,
    "frequency": "daily",
-   "period_date": "2026-12-08",
-   "value": 0.77575,
+   "period_date": "2026-12-09",
+   "value": 0.77285,
    "status": "VERIFIED",
    "stored_status": "VERIFIED",
    "source_id": "bb_fx",
    "source_url": "https://www.bb.org.bd/en/index.php/econdata/exchangerate",
-   "release_date": "2026-12-08",
-   "retrieved_at": "2026-12-08T19:35:35Z",
-   "vintage": "2026-12-08T19:35Z",
-   "notes": "BB Exchange Rate of Taka page; mid of bid 0.7735 / ask 0.778",
-   "original_value": "0.77575",
+   "release_date": "2026-12-09",
+   "retrieved_at": "2026-12-09T22:31:01Z",
+   "vintage": "2026-12-09T22:31Z",
+   "notes": "BB Exchange Rate of Taka page; mid of bid 0.7697 / ask 0.776",
+   "original_value": "0.77285",
    "original_unit": "bdt_per_unit",
    "previous": {
-    "period_date": "2026-12-07",
-    "value": 0.7758
+    "period_date": "2026-12-08",
+    "value": 0.77575
    },
-   "change": -5e-05,
+   "change": -0.0029,
    "days_since_retrieved": 0,
    "period_age_days": 1,
    "gaps": [],
-   "n_points": 47,
+   "n_points": 48,
    "sources": [
     "bb_fx"
    ],
@@ -1789,27 +1789,27 @@
    "unit": "bdt_per_unit",
    "decimals": 4,
    "frequency": "daily",
-   "period_date": "2026-12-08",
-   "value": 18.657,
+   "period_date": "2026-12-09",
+   "value": 18.61465,
    "status": "VERIFIED",
    "stored_status": "VERIFIED",
    "source_id": "bb_fx",
    "source_url": "https://www.bb.org.bd/en/index.php/econdata/exchangerate",
-   "release_date": "2026-12-08",
-   "retrieved_at": "2026-12-08T19:35:35Z",
-   "vintage": "2026-12-08T19:35Z",
-   "notes": "BB Exchange Rate of Taka page; mid of bid 18.6041 / ask 18.7099",
-   "original_value": "18.657",
+   "release_date": "2026-12-09",
+   "retrieved_at": "2026-12-09T22:31:01Z",
+   "vintage": "2026-12-09T22:31Z",
+   "notes": "BB Exchange Rate of Taka page; mid of bid 18.5393 / ask 18.69",
+   "original_value": "18.61465",
    "original_unit": "bdt_per_unit",
    "previous": {
-    "period_date": "2026-12-07",
-    "value": 18.70315
+    "period_date": "2026-12-08",
+    "value": 18.657
    },
-   "change": -0.04615,
+   "change": -0.04235,
    "days_since_retrieved": 0,
    "period_age_days": 1,
    "gaps": [],
-   "n_points": 47,
+   "n_points": 48,
    "sources": [
     "bb_fx"
    ],
@@ -1822,27 +1822,27 @@
    "unit": "bdt_per_unit",
    "decimals": 4,
    "frequency": "daily",
-   "period_date": "2026-12-08",
-   "value": 1.3415,
+   "period_date": "2026-12-09",
+   "value": 1.34265,
    "status": "VERIFIED",
    "stored_status": "VERIFIED",
    "source_id": "bb_fx",
    "source_url": "https://www.bb.org.bd/en/index.php/econdata/exchangerate",
-   "release_date": "2026-12-08",
-   "retrieved_at": "2026-12-08T19:35:35Z",
-   "vintage": "2026-12-08T19:35Z",
-   "notes": "BB Exchange Rate of Taka page; mid of bid 1.3376 / ask 1.3454",
-   "original_value": "1.3415",
+   "release_date": "2026-12-09",
+   "retrieved_at": "2026-12-09T22:31:01Z",
+   "vintage": "2026-12-09T22:31Z",
+   "notes": "BB Exchange Rate of Taka page; mid of bid 1.3371 / ask 1.3482",
+   "original_value": "1.34265",
    "original_unit": "bdt_per_unit",
    "previous": {
-    "period_date": "2026-12-07",
-    "value": 1.34085
+    "period_date": "2026-12-08",
+    "value": 1.3415
    },
-   "change": 0.00065,
+   "change": 0.00115,
    "days_since_retrieved": 0,
    "period_age_days": 1,
    "gaps": [],
-   "n_points": 47,
+   "n_points": 48,
    "sources": [
     "bb_fx"
    ],
@@ -1872,8 +1872,8 @@
     "value": 36.0148
    },
    "change": 0.3127,
-   "days_since_retrieved": 4,
-   "period_age_days": 39,
+   "days_since_retrieved": 5,
+   "period_age_days": 40,
    "gaps": [],
    "n_points": 24,
    "sources": [
@@ -1905,8 +1905,8 @@
     "value": 31.1989
    },
    "change": 0.2624,
-   "days_since_retrieved": 4,
-   "period_age_days": 39,
+   "days_since_retrieved": 5,
+   "period_age_days": 40,
    "gaps": [],
    "n_points": 24,
    "sources": [
@@ -1938,8 +1938,8 @@
     "value": 2879.09
    },
    "change": 61.41,
-   "days_since_retrieved": 4,
-   "period_age_days": 9,
+   "days_since_retrieved": 5,
+   "period_age_days": 10,
    "gaps": [],
    "n_points": 89,
    "sources": [
@@ -1973,8 +1973,8 @@
     "value": 12.4
    },
    "change": 0.57,
-   "days_since_retrieved": 4,
-   "period_age_days": 70,
+   "days_since_retrieved": 5,
+   "period_age_days": 71,
    "gaps": [
     "2022-07",
     "2022-08",
@@ -2015,8 +2015,8 @@
     "value": 4.75
    },
    "change": -0.66,
-   "days_since_retrieved": 4,
-   "period_age_days": 70,
+   "days_since_retrieved": 5,
+   "period_age_days": 71,
    "gaps": [
     "2022-07",
     "2022-08",
@@ -2057,8 +2057,8 @@
     "value": 24521.97
    },
    "change": 219.39,
-   "days_since_retrieved": 4,
-   "period_age_days": 70,
+   "days_since_retrieved": 5,
+   "period_age_days": 71,
    "gaps": [
     "2022-07",
     "2022-08",
@@ -2099,8 +2099,8 @@
     "value": 18300.62
    },
    "change": -21.2,
-   "days_since_retrieved": 4,
-   "period_age_days": 70,
+   "days_since_retrieved": 5,
+   "period_age_days": 71,
    "gaps": [
     "2022-07",
     "2022-08",
@@ -2141,8 +2141,8 @@
     "value": 6.16
    },
    "change": -0.07,
-   "days_since_retrieved": 4,
-   "period_age_days": 70,
+   "days_since_retrieved": 5,
+   "period_age_days": 71,
    "gaps": [
     "2025-11",
     "2025-12"
@@ -2178,8 +2178,8 @@
     "value": 11.83
    },
    "change": -0.03,
-   "days_since_retrieved": 4,
-   "period_age_days": 70,
+   "days_since_retrieved": 5,
+   "period_age_days": 71,
    "gaps": [
     "2025-11",
     "2025-12"
@@ -2215,8 +2215,8 @@
     "value": 5.67
    },
    "change": 0.04,
-   "days_since_retrieved": 4,
-   "period_age_days": 70,
+   "days_since_retrieved": 5,
+   "period_age_days": 71,
    "gaps": [
     "2025-11",
     "2025-12"
@@ -2249,8 +2249,8 @@
    "original_unit": "percent",
    "previous": null,
    "change": null,
-   "days_since_retrieved": 4,
-   "period_age_days": 39,
+   "days_since_retrieved": 5,
+   "period_age_days": 40,
    "gaps": [],
    "n_points": 1,
    "sources": [
@@ -2279,8 +2279,8 @@
    "original_unit": "percent",
    "previous": null,
    "change": null,
-   "days_since_retrieved": 4,
-   "period_age_days": 39,
+   "days_since_retrieved": 5,
+   "period_age_days": 40,
    "gaps": [],
    "n_points": 1,
    "sources": [
@@ -2309,8 +2309,8 @@
    "original_unit": "percent",
    "previous": null,
    "change": null,
-   "days_since_retrieved": 4,
-   "period_age_days": 39,
+   "days_since_retrieved": 5,
+   "period_age_days": 40,
    "gaps": [],
    "n_points": 1,
    "sources": [
@@ -2342,8 +2342,8 @@
     "value": 8.32
    },
    "change": -0.27,
-   "days_since_retrieved": 4,
-   "period_age_days": 70,
+   "days_since_retrieved": 5,
+   "period_age_days": 71,
    "gaps": [],
    "n_points": 13,
    "sources": [
@@ -2375,8 +2375,8 @@
     "value": 9.97
    },
    "change": 0.1,
-   "days_since_retrieved": 4,
-   "period_age_days": 70,
+   "days_since_retrieved": 5,
+   "period_age_days": 71,
    "gaps": [],
    "n_points": 13,
    "sources": [
@@ -2391,27 +2391,27 @@
    "unit": "percent",
    "decimals": 2,
    "frequency": "daily",
-   "period_date": "2026-12-07",
+   "period_date": "2026-12-08",
    "value": 3.89,
    "status": "VERIFIED",
    "stored_status": "VERIFIED",
    "source_id": "fred_daily",
    "source_url": "https://fred.stlouisfed.org/series/DFF",
    "release_date": null,
-   "retrieved_at": "2026-12-09T06:27:23Z",
-   "vintage": "2026-12-09T06:27Z",
+   "retrieved_at": "2026-12-09T22:31:01Z",
+   "vintage": "2026-12-09T22:31Z",
    "notes": "",
    "original_value": "3.89",
    "original_unit": "percent",
    "previous": {
-    "period_date": "2026-12-06",
+    "period_date": "2026-12-07",
     "value": 3.89
    },
    "change": 0.0,
    "days_since_retrieved": 0,
    "period_age_days": 2,
    "gaps": [],
-   "n_points": 4359,
+   "n_points": 4360,
    "sources": [
     "fred_daily"
    ],
@@ -2424,27 +2424,27 @@
    "unit": "percent",
    "decimals": 2,
    "frequency": "daily",
-   "period_date": "2026-12-07",
-   "value": 4.79,
+   "period_date": "2026-12-08",
+   "value": 4.83,
    "status": "VERIFIED",
    "stored_status": "VERIFIED",
    "source_id": "fred_daily",
    "source_url": "https://fred.stlouisfed.org/series/DGS2",
    "release_date": null,
-   "retrieved_at": "2026-12-09T06:27:23Z",
-   "vintage": "2026-12-09T06:27Z",
+   "retrieved_at": "2026-12-09T22:31:01Z",
+   "vintage": "2026-12-09T22:31Z",
    "notes": "",
-   "original_value": "4.79",
+   "original_value": "4.83",
    "original_unit": "percent",
    "previous": {
-    "period_date": "2026-12-04",
+    "period_date": "2026-12-07",
     "value": 4.79
    },
-   "change": 0.0,
+   "change": 0.04,
    "days_since_retrieved": 0,
    "period_age_days": 2,
    "gaps": [],
-   "n_points": 2983,
+   "n_points": 2984,
    "sources": [
     "fred_daily"
    ],
@@ -2457,27 +2457,27 @@
    "unit": "percent",
    "decimals": 2,
    "frequency": "daily",
-   "period_date": "2026-12-07",
+   "period_date": "2026-12-08",
    "value": 5.01,
    "status": "VERIFIED",
    "stored_status": "VERIFIED",
    "source_id": "fred_daily",
    "source_url": "https://fred.stlouisfed.org/series/DGS10",
    "release_date": null,
-   "retrieved_at": "2026-12-09T06:27:23Z",
-   "vintage": "2026-12-09T06:27Z",
+   "retrieved_at": "2026-12-09T22:31:01Z",
+   "vintage": "2026-12-09T22:31Z",
    "notes": "",
    "original_value": "5.01",
    "original_unit": "percent",
    "previous": {
-    "period_date": "2026-12-04",
+    "period_date": "2026-12-07",
     "value": 5.01
    },
    "change": 0.0,
    "days_since_retrieved": 0,
    "period_age_days": 2,
    "gaps": [],
-   "n_points": 2983,
+   "n_points": 2984,
    "sources": [
     "fred_daily"
    ],
@@ -2507,8 +2507,8 @@
     "value": 124.6154
    },
    "change": -0.0262,
-   "days_since_retrieved": 0,
-   "period_age_days": 5,
+   "days_since_retrieved": 1,
+   "period_age_days": 6,
    "gaps": [],
    "n_points": 2973,
    "sources": [
@@ -2540,8 +2540,8 @@
     "value": 336.298
    },
    "change": 1.178,
-   "days_since_retrieved": 0,
-   "period_age_days": 39,
+   "days_since_retrieved": 1,
+   "period_age_days": 40,
    "gaps": [
     "2025-10"
    ],
@@ -2558,27 +2558,27 @@
    "unit": "usd_per_bbl",
    "decimals": 2,
    "frequency": "daily",
-   "period_date": "2026-12-01",
-   "value": 98.28,
+   "period_date": "2026-12-08",
+   "value": 101.36,
    "status": "VERIFIED",
    "stored_status": "VERIFIED",
    "source_id": "eia_daily",
    "source_url": "https://www.eia.gov/dnav/pet/hist_xls/RBRTEd.xls",
    "release_date": null,
-   "retrieved_at": "2026-12-08T09:50:55Z",
-   "vintage": "2026-12-08T09:50Z",
+   "retrieved_at": "2026-12-09T22:31:01Z",
+   "vintage": "2026-12-09T22:31Z",
    "notes": "",
-   "original_value": "98.28",
+   "original_value": "101.36",
    "original_unit": "usd_per_bbl",
    "previous": {
-    "period_date": "2026-11-30",
-    "value": 99.13
+    "period_date": "2026-12-07",
+    "value": 95.19
    },
-   "change": -0.85,
+   "change": 6.17,
    "days_since_retrieved": 0,
-   "period_age_days": 8,
+   "period_age_days": 2,
    "gaps": [],
-   "n_points": 3026,
+   "n_points": 3031,
    "sources": [
     "eia_daily"
    ],
@@ -2591,27 +2591,27 @@
    "unit": "usd_per_bbl",
    "decimals": 2,
    "frequency": "daily",
-   "period_date": "2026-12-01",
-   "value": 86.72,
+   "period_date": "2026-12-08",
+   "value": 84.21,
    "status": "VERIFIED",
    "stored_status": "VERIFIED",
    "source_id": "eia_daily",
    "source_url": "https://www.eia.gov/dnav/pet/hist_xls/RWTCd.xls",
    "release_date": null,
-   "retrieved_at": "2026-12-08T09:50:55Z",
-   "vintage": "2026-12-08T09:50Z",
+   "retrieved_at": "2026-12-09T22:31:01Z",
+   "vintage": "2026-12-09T22:31Z",
    "notes": "",
-   "original_value": "86.72",
+   "original_value": "84.21",
    "original_unit": "usd_per_bbl",
    "previous": {
-    "period_date": "2026-11-30",
-    "value": 82.77
+    "period_date": "2026-12-07",
+    "value": 83.58
    },
-   "change": 3.95,
+   "change": 0.63,
    "days_since_retrieved": 0,
-   "period_age_days": 8,
+   "period_age_days": 2,
    "gaps": [],
-   "n_points": 2975,
+   "n_points": 2980,
    "sources": [
     "eia_daily"
    ],
@@ -2624,27 +2624,27 @@
    "unit": "usd_per_mmbtu",
    "decimals": 2,
    "frequency": "daily",
-   "period_date": "2026-12-01",
-   "value": 3.14,
+   "period_date": "2026-12-08",
+   "value": 3.09,
    "status": "VERIFIED",
    "stored_status": "VERIFIED",
    "source_id": "eia_daily",
    "source_url": "https://www.eia.gov/dnav/ng/hist_xls/RNGWHHDd.xls",
    "release_date": null,
-   "retrieved_at": "2026-12-08T09:50:55Z",
-   "vintage": "2026-12-08T09:50Z",
+   "retrieved_at": "2026-12-09T22:31:01Z",
+   "vintage": "2026-12-09T22:31Z",
    "notes": "",
-   "original_value": "3.14",
+   "original_value": "3.09",
    "original_unit": "usd_per_mmbtu",
    "previous": {
-    "period_date": "2026-11-30",
-    "value": 3.1
+    "period_date": "2026-12-07",
+    "value": 2.54
    },
-   "change": 0.04,
+   "change": 0.55,
    "days_since_retrieved": 0,
-   "period_age_days": 8,
+   "period_age_days": 2,
    "gaps": [],
-   "n_points": 3004,
+   "n_points": 3009,
    "sources": [
     "eia_daily"
    ],
@@ -2657,27 +2657,27 @@
    "unit": "usd_per_gal",
    "decimals": 3,
    "frequency": "daily",
-   "period_date": "2026-12-01",
-   "value": 3.824,
+   "period_date": "2026-12-08",
+   "value": 3.407,
    "status": "VERIFIED",
    "stored_status": "VERIFIED",
    "source_id": "eia_daily",
    "source_url": "https://www.eia.gov/dnav/pet/hist_xls/EER_EPD2DXL0_PF4_Y35NY_DPGd.xls",
    "release_date": null,
-   "retrieved_at": "2026-12-08T09:50:55Z",
-   "vintage": "2026-12-08T09:50Z",
+   "retrieved_at": "2026-12-09T22:31:01Z",
+   "vintage": "2026-12-09T22:31Z",
    "notes": "",
-   "original_value": "3.824",
+   "original_value": "3.407",
    "original_unit": "usd_per_gal",
    "previous": {
-    "period_date": "2026-11-30",
-    "value": 3.739
+    "period_date": "2026-12-07",
+    "value": 3.435
    },
-   "change": 0.085,
+   "change": -0.028,
    "days_since_retrieved": 0,
-   "period_age_days": 8,
+   "period_age_days": 2,
    "gaps": [],
-   "n_points": 2981,
+   "n_points": 2986,
    "sources": [
     "eia_daily"
    ],
@@ -2690,27 +2690,27 @@
    "unit": "usd_per_gal",
    "decimals": 3,
    "frequency": "daily",
-   "period_date": "2026-12-01",
-   "value": 2.347,
+   "period_date": "2026-12-08",
+   "value": 2.289,
    "status": "VERIFIED",
    "stored_status": "VERIFIED",
    "source_id": "eia_daily",
    "source_url": "https://www.eia.gov/dnav/pet/hist_xls/EER_EPMRU_PF4_Y35NY_DPGd.xls",
    "release_date": null,
-   "retrieved_at": "2026-12-08T09:50:55Z",
-   "vintage": "2026-12-08T09:50Z",
+   "retrieved_at": "2026-12-09T22:31:01Z",
+   "vintage": "2026-12-09T22:31Z",
    "notes": "",
-   "original_value": "2.347",
+   "original_value": "2.289",
    "original_unit": "usd_per_gal",
    "previous": {
-    "period_date": "2026-11-30",
-    "value": 2.213
+    "period_date": "2026-12-07",
+    "value": 2.231
    },
-   "change": 0.134,
+   "change": 0.058,
    "days_since_retrieved": 0,
-   "period_age_days": 8,
+   "period_age_days": 2,
    "gaps": [],
-   "n_points": 2980,
+   "n_points": 2985,
    "sources": [
     "eia_daily"
    ],
@@ -2723,27 +2723,27 @@
    "unit": "usd_per_gal",
    "decimals": 3,
    "frequency": "daily",
-   "period_date": "2026-12-01",
-   "value": 3.338,
+   "period_date": "2026-12-08",
+   "value": 2.958,
    "status": "VERIFIED",
    "stored_status": "VERIFIED",
    "source_id": "eia_daily",
    "source_url": "https://www.eia.gov/dnav/pet/hist_xls/EER_EPJK_PF4_RGC_DPGd.xls",
    "release_date": null,
-   "retrieved_at": "2026-12-08T09:50:55Z",
-   "vintage": "2026-12-08T09:50Z",
+   "retrieved_at": "2026-12-09T22:31:01Z",
+   "vintage": "2026-12-09T22:31Z",
    "notes": "",
-   "original_value": "3.338",
+   "original_value": "2.958",
    "original_unit": "usd_per_gal",
    "previous": {
-    "period_date": "2026-11-30",
-    "value": 3.236
+    "period_date": "2026-12-07",
+    "value": 2.916
    },
-   "change": 0.102,
+   "change": 0.042,
    "days_since_retrieved": 0,
-   "period_age_days": 8,
+   "period_age_days": 2,
    "gaps": [],
-   "n_points": 2980,
+   "n_points": 2985,
    "sources": [
     "eia_daily"
    ],
@@ -2773,8 +2773,8 @@
     "value": 125.0
    },
    "change": -29.7,
-   "days_since_retrieved": 0,
-   "period_age_days": 9,
+   "days_since_retrieved": 1,
+   "period_age_days": 10,
    "gaps": [],
    "n_points": 143,
    "sources": [
@@ -2806,8 +2806,8 @@
     "value": 102.7
    },
    "change": -12.5,
-   "days_since_retrieved": 0,
-   "period_age_days": 9,
+   "days_since_retrieved": 1,
+   "period_age_days": 10,
    "gaps": [],
    "n_points": 143,
    "sources": [
@@ -2839,8 +2839,8 @@
     "value": 97.7
    },
    "change": -10.8,
-   "days_since_retrieved": 0,
-   "period_age_days": 9,
+   "days_since_retrieved": 1,
+   "period_age_days": 10,
    "gaps": [],
    "n_points": 143,
    "sources": [
@@ -2872,8 +2872,8 @@
     "value": 152.3
    },
    "change": -5.9,
-   "days_since_retrieved": 0,
-   "period_age_days": 9,
+   "days_since_retrieved": 1,
+   "period_age_days": 10,
    "gaps": [],
    "n_points": 143,
    "sources": [
@@ -2905,8 +2905,8 @@
     "value": 100.0
    },
    "change": 0.8,
-   "days_since_retrieved": 0,
-   "period_age_days": 9,
+   "days_since_retrieved": 1,
+   "period_age_days": 10,
    "gaps": [],
    "n_points": 143,
    "sources": [
@@ -2938,8 +2938,8 @@
     "value": 2.96
    },
    "change": -0.02,
-   "days_since_retrieved": 0,
-   "period_age_days": 9,
+   "days_since_retrieved": 1,
+   "period_age_days": 10,
    "gaps": [],
    "n_points": 143,
    "sources": [
@@ -2971,8 +2971,8 @@
     "value": 28.5
    },
    "change": -0.13,
-   "days_since_retrieved": 0,
-   "period_age_days": 9,
+   "days_since_retrieved": 1,
+   "period_age_days": 10,
    "gaps": [],
    "n_points": 143,
    "sources": [
@@ -3004,8 +3004,8 @@
     "value": 16.2
    },
    "change": 0.46,
-   "days_since_retrieved": 0,
-   "period_age_days": 9,
+   "days_since_retrieved": 1,
+   "period_age_days": 10,
    "gaps": [],
    "n_points": 143,
    "sources": [
@@ -3037,8 +3037,8 @@
     "value": 420.0
    },
    "change": -5.6,
-   "days_since_retrieved": 0,
-   "period_age_days": 9,
+   "days_since_retrieved": 1,
+   "period_age_days": 10,
    "gaps": [],
    "n_points": 143,
    "sources": [
@@ -3070,8 +3070,8 @@
     "value": 803.1
    },
    "change": -23.3,
-   "days_since_retrieved": 0,
-   "period_age_days": 9,
+   "days_since_retrieved": 1,
+   "period_age_days": 10,
    "gaps": [],
    "n_points": 143,
    "sources": [
@@ -3103,8 +3103,8 @@
     "value": 692.0
    },
    "change": -16.4,
-   "days_since_retrieved": 0,
-   "period_age_days": 9,
+   "days_since_retrieved": 1,
+   "period_age_days": 10,
    "gaps": [],
    "n_points": 143,
    "sources": [
@@ -3136,8 +3136,8 @@
     "value": 357.5
    },
    "change": -3.2,
-   "days_since_retrieved": 0,
-   "period_age_days": 9,
+   "days_since_retrieved": 1,
+   "period_age_days": 10,
    "gaps": [],
    "n_points": 143,
    "sources": [
@@ -3169,8 +3169,8 @@
     "value": 170.0
    },
    "change": -40.0,
-   "days_since_retrieved": 0,
-   "period_age_days": 9,
+   "days_since_retrieved": 1,
+   "period_age_days": 10,
    "gaps": [],
    "n_points": 143,
    "sources": [
@@ -3202,8 +3202,8 @@
     "value": 4105.0
    },
    "change": -284.0,
-   "days_since_retrieved": 0,
-   "period_age_days": 9,
+   "days_since_retrieved": 1,
+   "period_age_days": 10,
    "gaps": [],
    "n_points": 143,
    "sources": [
@@ -3235,8 +3235,8 @@
     "value": 57.0
    },
    "change": -9.6,
-   "days_since_retrieved": 0,
-   "period_age_days": 9,
+   "days_since_retrieved": 1,
+   "period_age_days": 10,
    "gaps": [],
    "n_points": 143,
    "sources": [
@@ -3268,8 +3268,8 @@
     "value": 14508.0
    },
    "change": -1399.0,
-   "days_since_retrieved": 0,
-   "period_age_days": 9,
+   "days_since_retrieved": 1,
+   "period_age_days": 10,
    "gaps": [],
    "n_points": 143,
    "sources": [
@@ -3301,8 +3301,8 @@
     "value": 2029.0
    },
    "change": 105.0,
-   "days_since_retrieved": 0,
-   "period_age_days": 9,
+   "days_since_retrieved": 1,
+   "period_age_days": 10,
    "gaps": [],
    "n_points": 143,
    "sources": [
@@ -3334,8 +3334,8 @@
     "value": 1125.0
    },
    "change": -39.0,
-   "days_since_retrieved": 0,
-   "period_age_days": 9,
+   "days_since_retrieved": 1,
+   "period_age_days": 10,
    "gaps": [],
    "n_points": 143,
    "sources": [
@@ -3367,8 +3367,8 @@
     "value": 1546.0
    },
    "change": -126.0,
-   "days_since_retrieved": 0,
-   "period_age_days": 9,
+   "days_since_retrieved": 1,
+   "period_age_days": 10,
    "gaps": [],
    "n_points": 143,
    "sources": [
@@ -3400,8 +3400,8 @@
     "value": 489.0
    },
    "change": 23.0,
-   "days_since_retrieved": 0,
-   "period_age_days": 9,
+   "days_since_retrieved": 1,
+   "period_age_days": 10,
    "gaps": [],
    "n_points": 143,
    "sources": [
@@ -3433,8 +3433,8 @@
     "value": 317.0
    },
    "change": -36.0,
-   "days_since_retrieved": 0,
-   "period_age_days": 9,
+   "days_since_retrieved": 1,
+   "period_age_days": 10,
    "gaps": [],
    "n_points": 143,
    "sources": [
@@ -3466,8 +3466,8 @@
     "value": 220.3
    },
    "change": -8.5,
-   "days_since_retrieved": 0,
-   "period_age_days": 9,
+   "days_since_retrieved": 1,
+   "period_age_days": 10,
    "gaps": [],
    "n_points": 143,
    "sources": [
@@ -3499,8 +3499,8 @@
     "value": 0.43
    },
    "change": -0.04,
-   "days_since_retrieved": 0,
-   "period_age_days": 9,
+   "days_since_retrieved": 1,
+   "period_age_days": 10,
    "gaps": [],
    "n_points": 143,
    "sources": [
@@ -3532,8 +3532,8 @@
     "value": 2.0
    },
    "change": -0.01,
-   "days_since_retrieved": 0,
-   "period_age_days": 9,
+   "days_since_retrieved": 1,
+   "period_age_days": 10,
    "gaps": [],
    "n_points": 143,
    "sources": [
@@ -3562,8 +3562,8 @@
    "original_unit": "bdt_per_litre",
    "previous": null,
    "change": null,
-   "days_since_retrieved": 0,
-   "period_age_days": 8,
+   "days_since_retrieved": 1,
+   "period_age_days": 9,
    "gaps": [],
    "n_points": 1,
    "sources": [
@@ -3593,8 +3593,8 @@
    "original_unit": "bdt_per_litre",
    "previous": null,
    "change": null,
-   "days_since_retrieved": 0,
-   "period_age_days": 8,
+   "days_since_retrieved": 1,
+   "period_age_days": 9,
    "gaps": [],
    "n_points": 1,
    "sources": [
@@ -3624,8 +3624,8 @@
    "original_unit": "bdt_per_litre",
    "previous": null,
    "change": null,
-   "days_since_retrieved": 0,
-   "period_age_days": 8,
+   "days_since_retrieved": 1,
+   "period_age_days": 9,
    "gaps": [],
    "n_points": 1,
    "sources": [
@@ -3655,8 +3655,8 @@
    "original_unit": "bdt_per_litre",
    "previous": null,
    "change": null,
-   "days_since_retrieved": 0,
-   "period_age_days": 8,
+   "days_since_retrieved": 1,
+   "period_age_days": 9,
    "gaps": [],
    "n_points": 1,
    "sources": [
