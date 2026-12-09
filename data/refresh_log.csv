@@ -289,3 +289,4 @@ run_id,run_time,runner,source_id,status,rows_parsed,rows_added,rows_revised,rows
 20261208T2348Z-github,2026-12-08T23:48:32Z,github,bb_fx_interbank,NO_CHANGE,45,0,0,0,0,0,2026-12-07,2.7,
 20261208T2348Z-github,2026-12-08T23:48:32Z,github,bb_fx_refrate,NO_CHANGE,40,0,0,0,0,0,2026-12-08,3.0,
 20261208T2348Z-github,2026-12-08T23:48:32Z,github,bb_mmrr,NO_CHANGE,6,0,0,0,0,0,2026-12-08,3.0,
+20261209T0627Z-github,2026-12-09T06:27:23Z,github,fred_daily,SUCCESS,13298,5,0,0,13293,0,2026-12-07,12.4,
