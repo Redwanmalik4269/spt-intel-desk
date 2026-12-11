@@ -1,22 +1,11 @@
 {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-04T11:43:48Z",
+  "last_attempt_at": "2026-12-11T00:16:56Z",
   "last_change_at": "2026-12-04T10:42:22Z",
   "last_error": "",
   "last_status": "NO_CHANGE",
-  "last_success_at": "2026-12-04T11:43:48Z",
-  "last_warnings": [
-    "2026-05: wri: section not recognised",
-    "2026-05: remittance: section not recognised",
-    "2026-06: cpi: section not recognised",
-    "2026-06: wri: section not recognised",
-    "2026-06: remittance: section not recognised",
-    "2026-07: cpi: section not recognised",
-    "2026-07: wri: section not recognised",
-    "2026-07: remittance: section not recognised",
-    "2026-07: money and credit: section not recognised",
-    "2026-09: yields: section not recognised"
-  ],
+  "last_success_at": "2026-12-11T00:16:56Z",
+  "last_warnings": [],
   "latest_period": "2026-10-31",
   "mei_editions": {
     "2023-10": "5957a318eac2adc3",
@@ -55,6 +44,6 @@
     "2026-09": "a6f9b55d411f3a81",
     "2026-10": "1a335a9ec5d8ce80"
   },
-  "needs_review": true,
+  "needs_review": false,
   "obs_hash": "665ce0abe163f1ca"
 }
