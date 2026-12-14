@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T04:00:36Z",
+ "generated_at": "2026-12-14T10:13:37Z",
  "categories": {
   "prices": "Prices and wages",
   "policy": "Policy and money market rates",
@@ -2699,6 +2699,26 @@
    "feasibility": "Semi-automatic",
    "feasibility_reason": "News wording can change; nothing is stored unless two outlets agree.",
    "extraction_method": "Fixed sentence patterns; needs two outlets to agree (parsers/news_cpi.py)"
+  },
+  {
+   "source_id": "bb_sbs_sector",
+   "publisher": "Bangladesh Bank (Statistics Department)",
+   "dataset": "Scheduled Banks Statistics: loans by purpose and deposits by type (quarterly)",
+   "url": "https://www.bb.org.bd/en/index.php/publication/publictn/2/14",
+   "frequency": "quarterly",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Excel workbooks on a stable list page; the five newest were read without error.",
+   "extraction_method": "Newest archive on the publication page; tables found by their \"Table-N\" title; rows listed in config/sectors.yaml; rows must add to the printed grand total"
+  },
+  {
+   "source_id": "bb_nbfi_sector",
+   "publisher": "Bangladesh Bank (Statistics Department)",
+   "dataset": "NBFC Statistics: loans by purpose and deposits by type (quarterly)",
+   "url": "https://www.bb.org.bd/en/index.php/publication/publictn/2/75",
+   "frequency": "quarterly",
+   "feasibility": "Fully automatable",
+   "feasibility_reason": "Excel workbooks on a stable list page; the five newest were read without error.",
+   "extraction_method": "Newest archive on the publication page; tables found by their \"Table-N\" title; rows listed in config/sectors.yaml; rows must add to the printed grand total"
   }
  ]
 }
