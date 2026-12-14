@@ -1,10 +1,10 @@
 {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-14T10:01:57Z",
+  "last_attempt_at": "2026-12-14T10:15:24Z",
   "last_change_at": "2026-12-14T10:01:57Z",
   "last_error": "",
-  "last_status": "SUCCESS",
-  "last_success_at": "2026-12-14T10:01:57Z",
+  "last_status": "NO_CHANGE",
+  "last_success_at": "2026-12-14T10:15:24Z",
   "last_url": "https://www.bb.org.bd/pub/quaterly/nbfistat/nbfi_apr_jun_2026_excel_nbfi.zip",
   "last_warnings": [],
   "latest_period": "2026-06-30",

@@ -497,3 +497,5 @@ run_id,run_time,runner,source_id,status,rows_parsed,rows_added,rows_revised,rows
 20261214T0400Z-github,2026-12-14T04:00:09Z,github,bb_fx_refrate,NO_CHANGE,39,0,0,0,0,0,2026-12-13,2.9,
 20261214T0400Z-github,2026-12-14T04:00:09Z,github,bb_mmrr,NO_CHANGE,6,0,0,0,0,0,2026-12-13,3.0,
 20261214T1013Z-rebuild,2026-12-14T10:13:33Z,rebuild,manual_inputs,NO_CHANGE,4,0,0,0,0,0,2026-12-01,0.1,
+20261214T1015Z-github,2026-12-14T10:15:24Z,github,bb_sbs_sector,NO_CHANGE,216,0,0,0,216,0,2026-09-30,62.2,
+20261214T1015Z-github,2026-12-14T10:15:24Z,github,bb_nbfi_sector,NO_CHANGE,138,0,0,0,138,0,2026-06-30,30.1,
