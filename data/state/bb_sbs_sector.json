@@ -1,0 +1,13 @@
+{
+  "consecutive_failures": 0,
+  "last_attempt_at": "2026-12-14T10:01:57Z",
+  "last_change_at": "2026-12-14T10:01:57Z",
+  "last_error": "",
+  "last_status": "SUCCESS",
+  "last_success_at": "2026-12-14T10:01:57Z",
+  "last_url": "https://www.bb.org.bd/pub/quaterly/schbanksta/qtr_schbanksta_dec2026_tppvy0.rar",
+  "last_warnings": [],
+  "latest_period": "2026-09-30",
+  "needs_review": false,
+  "obs_hash": "b909bedafe9c9a9a"
+}

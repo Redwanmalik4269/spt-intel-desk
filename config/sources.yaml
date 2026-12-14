@@ -1496,3 +1496,39 @@ sources:
     feasibility_reason: "News wording can change; nothing is stored unless two outlets agree."
     live_check: "2026-12-08 GitHub runner: the four listed outlets readable; Dhaka Tribune, BSS and Ittefaq refuse (403) and are not used."
     enabled: true
+
+  - source_id: bb_sbs_sector
+    publisher: Bangladesh Bank (Statistics Department)
+    dataset: "Scheduled Banks Statistics: loans by purpose and deposits by type (quarterly)"
+    indicators: []
+    url: https://www.bb.org.bd/en/index.php/publication/publictn/2/14
+    format: xlsx
+    extraction_method: Newest archive on the publication page; tables found by their "Table-N" title; rows listed in config/sectors.yaml; rows must add to the printed grand total
+    frequency: quarterly
+    expected_release_lag: 80
+    parser: bb_sbs_sector
+    schedule: weekly:SUN
+    runner: github
+    max_age_days: 200
+    feasibility: Fully automatable
+    feasibility_reason: Excel workbooks on a stable list page; the five newest were read without error.
+    live_check: "2026-12-14 GitHub runner: list page and five quarterly archives downloaded and parsed."
+    enabled: true
+
+  - source_id: bb_nbfi_sector
+    publisher: Bangladesh Bank (Statistics Department)
+    dataset: "NBFC Statistics: loans by purpose and deposits by type (quarterly)"
+    indicators: []
+    url: https://www.bb.org.bd/en/index.php/publication/publictn/2/75
+    format: xlsx
+    extraction_method: Newest archive on the publication page; tables found by their "Table-N" title; rows listed in config/sectors.yaml; rows must add to the printed grand total
+    frequency: quarterly
+    expected_release_lag: 80
+    parser: bb_nbfi_sector
+    schedule: weekly:SUN
+    runner: github
+    max_age_days: 290
+    feasibility: Fully automatable
+    feasibility_reason: Excel workbooks on a stable list page; the five newest were read without error.
+    live_check: "2026-12-14 GitHub runner: list page and five quarterly archives downloaded and parsed."
+    enabled: true

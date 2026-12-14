@@ -1,0 +1,974 @@
+{
+ "generated_at": "2026-12-14T10:01:57Z",
+ "periods": {
+  "bank": "2026-09-30",
+  "nbfi": "2026-06-30"
+ },
+ "common_period": "2026-06-30",
+ "sources": {
+  "bank": "https://www.bb.org.bd/pub/quaterly/schbanksta/qtr_schbanksta_dec2026_tppvy0.rar",
+  "nbfi": "https://www.bb.org.bd/pub/quaterly/nbfistat/nbfi_apr_jun_2026_excel_nbfi.zip",
+  "exports": "https://www.bb.org.bd/en/index.php/econdata/bop_exp_shipment",
+  "imports": "https://www.bb.org.bd/en/index.php/econdata/bop_imp_statistics"
+ },
+ "lending": [
+  {
+   "key": "agri",
+   "name": "Agriculture, fishing and forestry",
+   "bank": {
+    "crore": 77449.68,
+    "status": "VERIFIED",
+    "share": 4.27,
+    "qoq": -1.06,
+    "yoy": 2.99
+   },
+   "nbfi": {
+    "crore": 700.91,
+    "status": "VERIFIED",
+    "share": 0.9,
+    "qoq": -1.54,
+    "yoy": -3.97
+   },
+   "nbfi_share_of_both": 0.89
+  },
+  {
+   "key": "industry",
+   "name": "Industry",
+   "bank": {
+    "crore": 797011.03,
+    "status": "VERIFIED",
+    "share": 43.96,
+    "qoq": 0.23,
+    "yoy": 5.48
+   },
+   "nbfi": {
+    "crore": 34491.1,
+    "status": "VERIFIED",
+    "share": 44.15,
+    "qoq": 0.83,
+    "yoy": 4.32
+   },
+   "nbfi_share_of_both": 4.16
+  },
+  {
+   "key": "construction",
+   "name": "Construction",
+   "bank": {
+    "crore": 120441.6,
+    "status": "VERIFIED",
+    "share": 6.64,
+    "qoq": 0.74,
+    "yoy": -5.78
+   },
+   "nbfi": {
+    "crore": 9993.7,
+    "status": "VERIFIED",
+    "share": 12.79,
+    "qoq": -2.78,
+    "yoy": 1.32
+   },
+   "nbfi_share_of_both": 7.71
+  },
+  {
+   "key": "transport",
+   "name": "Transport",
+   "bank": {
+    "crore": 8638.98,
+    "status": "VERIFIED",
+    "share": 0.48,
+    "qoq": -6.42,
+    "yoy": -15.43
+   },
+   "nbfi": {
+    "crore": 1488.64,
+    "status": "VERIFIED",
+    "share": 1.91,
+    "qoq": 5.58,
+    "yoy": -6.59
+   },
+   "nbfi_share_of_both": 13.89
+  },
+  {
+   "key": "trade",
+   "name": "Trade and commerce",
+   "bank": {
+    "crore": 594065.68,
+    "status": "VERIFIED",
+    "share": 32.77,
+    "qoq": -0.01,
+    "yoy": 3.46
+   },
+   "nbfi": {
+    "crore": 15549.22,
+    "status": "VERIFIED",
+    "share": 19.91,
+    "qoq": 0.56,
+    "yoy": -0.4
+   },
+   "nbfi_share_of_both": 2.55
+  },
+  {
+   "key": "institutional",
+   "name": "Other institutional loans",
+   "bank": {
+    "crore": 31853.36,
+    "status": "VERIFIED",
+    "share": 1.76,
+    "qoq": -5.0,
+    "yoy": -2.21
+   },
+   "nbfi": {
+    "crore": 6000.86,
+    "status": "VERIFIED",
+    "share": 7.68,
+    "qoq": 1.0,
+    "yoy": 3.58
+   },
+   "nbfi_share_of_both": 15.18
+  },
+  {
+   "key": "consumer",
+   "name": "Consumer finance",
+   "bank": {
+    "crore": 169040.11,
+    "status": "VERIFIED",
+    "share": 9.32,
+    "qoq": 3.26,
+    "yoy": 12.44
+   },
+   "nbfi": {
+    "crore": 9856.6,
+    "status": "VERIFIED",
+    "share": 12.62,
+    "qoq": -5.11,
+    "yoy": -5.97
+   },
+   "nbfi_share_of_both": 5.68
+  },
+  {
+   "key": "misc",
+   "name": "Miscellaneous",
+   "bank": {
+    "crore": 14409.21,
+    "status": "VERIFIED",
+    "share": 0.79,
+    "qoq": -4.46,
+    "yoy": -8.79
+   },
+   "nbfi": {
+    "crore": 33.54,
+    "status": "VERIFIED",
+    "share": 0.04,
+    "qoq": 37.01,
+    "yoy": 297.37
+   },
+   "nbfi_share_of_both": 0.22
+  },
+  {
+   "key": "total",
+   "name": "All loans",
+   "bank": {
+    "crore": 1812909.68,
+    "status": "VERIFIED",
+    "share": 100.0,
+    "qoq": 0.23,
+    "yoy": 4.09
+   },
+   "nbfi": {
+    "crore": 78114.56,
+    "status": "VERIFIED",
+    "share": 100.0,
+    "qoq": -0.4,
+    "yoy": 1.26
+   },
+   "nbfi_share_of_both": 4.14
+  }
+ ],
+ "detail_bank": [
+  {
+   "key": "ind_term",
+   "name": "Industry: term loans",
+   "bank": {
+    "crore": 453165.41,
+    "status": "VERIFIED",
+    "share": 25.0,
+    "qoq": 0.39,
+    "yoy": 13.51
+   },
+   "nbfi": {
+    "crore": 28581.01,
+    "status": "VERIFIED",
+    "share": 36.59,
+    "qoq": 1.16,
+    "yoy": 2.18
+   },
+   "nbfi_share_of_both": null
+  },
+  {
+   "key": "ind_wc",
+   "name": "Industry: working capital",
+   "bank": {
+    "crore": 343845.62,
+    "status": "VERIFIED",
+    "share": 18.97,
+    "qoq": 0.02,
+    "yoy": -3.51
+   },
+   "nbfi": {
+    "crore": 5736.57,
+    "status": "VERIFIED",
+    "share": 7.34,
+    "qoq": -0.67,
+    "yoy": 21.5
+   },
+   "nbfi_share_of_both": null
+  },
+  {
+   "key": "ind_term_sme",
+   "name": "Industry term loans: small and medium",
+   "bank": {
+    "crore": 59893.15,
+    "status": "VERIFIED",
+    "share": 3.3,
+    "qoq": 15.36,
+    "yoy": 14.72
+   },
+   "nbfi": null,
+   "nbfi_share_of_both": null
+  },
+  {
+   "key": "ind_wc_sme",
+   "name": "Industry working capital: small and medium",
+   "bank": {
+    "crore": 50186.19,
+    "status": "VERIFIED",
+    "share": 2.77,
+    "qoq": 19.23,
+    "yoy": 4.22
+   },
+   "nbfi": null,
+   "nbfi_share_of_both": null
+  },
+  {
+   "key": "export_fin",
+   "name": "Export financing",
+   "bank": {
+    "crore": 75156.74,
+    "status": "VERIFIED",
+    "share": 4.15,
+    "qoq": -2.93,
+    "yoy": 5.06
+   },
+   "nbfi": null,
+   "nbfi_share_of_both": null
+  },
+  {
+   "key": "export_rmg",
+   "name": "Export financing: ready-made garments",
+   "bank": {
+    "crore": 63048.06,
+    "status": "VERIFIED",
+    "share": 3.48,
+    "qoq": -3.18,
+    "yoy": 3.24
+   },
+   "nbfi": null,
+   "nbfi_share_of_both": null
+  },
+  {
+   "key": "export_jute",
+   "name": "Export financing: jute",
+   "bank": {
+    "crore": 1388.71,
+    "status": "VERIFIED",
+    "share": 0.08,
+    "qoq": 5.48,
+    "yoy": 5.84
+   },
+   "nbfi": null,
+   "nbfi_share_of_both": null
+  },
+  {
+   "key": "export_leather",
+   "name": "Export financing: hides and skins",
+   "bank": {
+    "crore": 1755.84,
+    "status": "VERIFIED",
+    "share": 0.1,
+    "qoq": 0.33,
+    "yoy": -5.82
+   },
+   "nbfi": null,
+   "nbfi_share_of_both": null
+  },
+  {
+   "key": "import_fin",
+   "name": "Import financing",
+   "bank": {
+    "crore": 201319.22,
+    "status": "VERIFIED",
+    "share": 11.1,
+    "qoq": 0.29,
+    "yoy": 3.65
+   },
+   "nbfi": null,
+   "nbfi_share_of_both": null
+  },
+  {
+   "key": "import_food",
+   "name": "Import financing: food",
+   "bank": {
+    "crore": 20161.45,
+    "status": "VERIFIED",
+    "share": 1.11,
+    "qoq": -0.86,
+    "yoy": 13.83
+   },
+   "nbfi": null,
+   "nbfi_share_of_both": null
+  },
+  {
+   "key": "import_fuel",
+   "name": "Import financing: petroleum",
+   "bank": {
+    "crore": 2999.43,
+    "status": "VERIFIED",
+    "share": 0.17,
+    "qoq": -4.76,
+    "yoy": -15.48
+   },
+   "nbfi": null,
+   "nbfi_share_of_both": null
+  },
+  {
+   "key": "import_machinery",
+   "name": "Import financing: machinery",
+   "bank": {
+    "crore": 8806.31,
+    "status": "VERIFIED",
+    "share": 0.49,
+    "qoq": -11.77,
+    "yoy": -54.45
+   },
+   "nbfi": null,
+   "nbfi_share_of_both": null
+  },
+  {
+   "key": "import_textile",
+   "name": "Import financing: textiles",
+   "bank": {
+    "crore": 45210.47,
+    "status": "VERIFIED",
+    "share": 2.49,
+    "qoq": -3.4,
+    "yoy": 9.13
+   },
+   "nbfi": null,
+   "nbfi_share_of_both": null
+  },
+  {
+   "key": "import_chemicals",
+   "name": "Import financing: chemicals",
+   "bank": {
+    "crore": 9947.38,
+    "status": "VERIFIED",
+    "share": 0.55,
+    "qoq": -11.21,
+    "yoy": -27.35
+   },
+   "nbfi": null,
+   "nbfi_share_of_both": null
+  },
+  {
+   "key": "import_steel",
+   "name": "Import financing: iron and steel",
+   "bank": {
+    "crore": 13584.67,
+    "status": "VERIFIED",
+    "share": 0.75,
+    "qoq": 27.49,
+    "yoy": 24.37
+   },
+   "nbfi": null,
+   "nbfi_share_of_both": null
+  },
+  {
+   "key": "wholesale_retail",
+   "name": "Wholesale and retail trade",
+   "bank": {
+    "crore": 308444.87,
+    "status": "VERIFIED",
+    "share": 17.01,
+    "qoq": 0.11,
+    "yoy": 2.12
+   },
+   "nbfi": null,
+   "nbfi_share_of_both": null
+  },
+  {
+   "key": "housing_developer",
+   "name": "Housing for developers and contractors",
+   "bank": {
+    "crore": 37041.08,
+    "status": "VERIFIED",
+    "share": 2.04,
+    "qoq": 0.49,
+    "yoy": -4.04
+   },
+   "nbfi": {
+    "crore": 873.88,
+    "status": "VERIFIED",
+    "share": 1.12,
+    "qoq": -0.89,
+    "yoy": -0.14
+   },
+   "nbfi_share_of_both": null
+  },
+  {
+   "key": "housing_urban",
+   "name": "Urban housing for individuals",
+   "bank": {
+    "crore": 28169.28,
+    "status": "VERIFIED",
+    "share": 1.55,
+    "qoq": -0.94,
+    "yoy": -11.04
+   },
+   "nbfi": {
+    "crore": 2994.6,
+    "status": "VERIFIED",
+    "share": 3.83,
+    "qoq": 0.25,
+    "yoy": -0.79
+   },
+   "nbfi_share_of_both": null
+  },
+  {
+   "key": "flat_purchase",
+   "name": "Flat purchase",
+   "bank": {
+    "crore": 33855.27,
+    "status": "VERIFIED",
+    "share": 1.87,
+    "qoq": 3.46,
+    "yoy": 9.97
+   },
+   "nbfi": {
+    "crore": 7277.69,
+    "status": "VERIFIED",
+    "share": 9.32,
+    "qoq": -2.34,
+    "yoy": -5.33
+   },
+   "nbfi_share_of_both": null
+  },
+  {
+   "key": "vehicle",
+   "name": "Vehicle loans",
+   "bank": {
+    "crore": 7698.98,
+    "status": "VERIFIED",
+    "share": 0.42,
+    "qoq": 10.92,
+    "yoy": 34.84
+   },
+   "nbfi": {
+    "crore": 1070.23,
+    "status": "VERIFIED",
+    "share": 1.37,
+    "qoq": -2.63,
+    "yoy": -9.91
+   },
+   "nbfi_share_of_both": null
+  },
+  {
+   "key": "cards",
+   "name": "Credit cards",
+   "bank": {
+    "crore": 14541.25,
+    "status": "VERIFIED",
+    "share": 0.8,
+    "qoq": 4.78,
+    "yoy": 15.62
+   },
+   "nbfi": {
+    "crore": 588.4,
+    "status": "VERIFIED",
+    "share": 0.75,
+    "qoq": -6.6,
+    "yoy": 0.95
+   },
+   "nbfi_share_of_both": null
+  }
+ ],
+ "detail_nbfi": [
+  {
+   "key": "ind_term",
+   "name": "Industry: term loans",
+   "bank": {
+    "crore": 453165.41,
+    "status": "VERIFIED",
+    "share": 25.0,
+    "qoq": 0.39,
+    "yoy": 13.51
+   },
+   "nbfi": {
+    "crore": 28581.01,
+    "status": "VERIFIED",
+    "share": 36.59,
+    "qoq": 1.16,
+    "yoy": 2.18
+   },
+   "nbfi_share_of_both": null
+  },
+  {
+   "key": "ind_wc",
+   "name": "Industry: working capital",
+   "bank": {
+    "crore": 343845.62,
+    "status": "VERIFIED",
+    "share": 18.97,
+    "qoq": 0.02,
+    "yoy": -3.51
+   },
+   "nbfi": {
+    "crore": 5736.57,
+    "status": "VERIFIED",
+    "share": 7.34,
+    "qoq": -0.67,
+    "yoy": 21.5
+   },
+   "nbfi_share_of_both": null
+  },
+  {
+   "key": "factoring",
+   "name": "Factoring",
+   "bank": null,
+   "nbfi": {
+    "crore": 173.52,
+    "status": "VERIFIED",
+    "share": 0.22,
+    "qoq": -3.74,
+    "yoy": -53.07
+   },
+   "nbfi_share_of_both": null
+  },
+  {
+   "key": "housing_developer",
+   "name": "Housing for developers and contractors",
+   "bank": {
+    "crore": 37041.08,
+    "status": "VERIFIED",
+    "share": 2.04,
+    "qoq": 0.49,
+    "yoy": -4.04
+   },
+   "nbfi": {
+    "crore": 873.88,
+    "status": "VERIFIED",
+    "share": 1.12,
+    "qoq": -0.89,
+    "yoy": -0.14
+   },
+   "nbfi_share_of_both": null
+  },
+  {
+   "key": "housing_urban",
+   "name": "Urban housing for individuals",
+   "bank": {
+    "crore": 28169.28,
+    "status": "VERIFIED",
+    "share": 1.55,
+    "qoq": -0.94,
+    "yoy": -11.04
+   },
+   "nbfi": {
+    "crore": 2994.6,
+    "status": "VERIFIED",
+    "share": 3.83,
+    "qoq": 0.25,
+    "yoy": -0.79
+   },
+   "nbfi_share_of_both": null
+  },
+  {
+   "key": "wholesale",
+   "name": "Wholesale trade",
+   "bank": null,
+   "nbfi": {
+    "crore": 8049.03,
+    "status": "VERIFIED",
+    "share": 10.3,
+    "qoq": 3.38,
+    "yoy": 2.82
+   },
+   "nbfi_share_of_both": null
+  },
+  {
+   "key": "retail",
+   "name": "Retail trade",
+   "bank": null,
+   "nbfi": {
+    "crore": 3266.08,
+    "status": "VERIFIED",
+    "share": 4.18,
+    "qoq": -0.75,
+    "yoy": -5.66
+   },
+   "nbfi_share_of_both": null
+  },
+  {
+   "key": "margin",
+   "name": "Margin loans",
+   "bank": null,
+   "nbfi": {
+    "crore": 317.16,
+    "status": "VERIFIED",
+    "share": 0.41,
+    "qoq": 0.0,
+    "yoy": -9.05
+   },
+   "nbfi_share_of_both": null
+  },
+  {
+   "key": "lease",
+   "name": "Lease finance",
+   "bank": null,
+   "nbfi": {
+    "crore": 3900.8,
+    "status": "VERIFIED",
+    "share": 4.99,
+    "qoq": -2.87,
+    "yoy": 0.72
+   },
+   "nbfi_share_of_both": null
+  },
+  {
+   "key": "flat_purchase",
+   "name": "Flat purchase",
+   "bank": {
+    "crore": 33855.27,
+    "status": "VERIFIED",
+    "share": 1.87,
+    "qoq": 3.46,
+    "yoy": 9.97
+   },
+   "nbfi": {
+    "crore": 7277.69,
+    "status": "VERIFIED",
+    "share": 9.32,
+    "qoq": -2.34,
+    "yoy": -5.33
+   },
+   "nbfi_share_of_both": null
+  },
+  {
+   "key": "vehicle",
+   "name": "Vehicle loans",
+   "bank": {
+    "crore": 7698.98,
+    "status": "VERIFIED",
+    "share": 0.42,
+    "qoq": 10.92,
+    "yoy": 34.84
+   },
+   "nbfi": {
+    "crore": 1070.23,
+    "status": "VERIFIED",
+    "share": 1.37,
+    "qoq": -2.63,
+    "yoy": -9.91
+   },
+   "nbfi_share_of_both": null
+  },
+  {
+   "key": "cards",
+   "name": "Credit cards",
+   "bank": {
+    "crore": 14541.25,
+    "status": "VERIFIED",
+    "share": 0.8,
+    "qoq": 4.78,
+    "yoy": 15.62
+   },
+   "nbfi": {
+    "crore": 588.4,
+    "status": "VERIFIED",
+    "share": 0.75,
+    "qoq": -6.6,
+    "yoy": 0.95
+   },
+   "nbfi_share_of_both": null
+  }
+ ],
+ "deposits": {
+  "bank": {
+   "period": "2026-09-30",
+   "rows": [
+    {
+     "name": "All deposits",
+     "crore": 2279030.99,
+     "status": "VERIFIED",
+     "share": 100.0,
+     "qoq": 3.1,
+     "yoy": 12.21
+    },
+    {
+     "name": "Fixed deposits",
+     "crore": 1125110.89,
+     "status": "VERIFIED",
+     "share": 49.37,
+     "qoq": 4.46,
+     "yoy": 13.35
+    },
+    {
+     "name": "Savings deposits",
+     "crore": 470363.26,
+     "status": "VERIFIED",
+     "share": 20.64,
+     "qoq": 3.16,
+     "yoy": 12.12
+    },
+    {
+     "name": "Current and cash credit",
+     "crore": 176467.49,
+     "status": "VERIFIED",
+     "share": 7.74,
+     "qoq": 1.14,
+     "yoy": 12.02
+    },
+    {
+     "name": "Recurring deposits",
+     "crore": 138723.63,
+     "status": "VERIFIED",
+     "share": 6.09,
+     "qoq": 2.03,
+     "yoy": 9.65
+    },
+    {
+     "name": "Special notice deposits",
+     "crore": 177050.48,
+     "status": "VERIFIED",
+     "share": 7.77,
+     "qoq": 5.92,
+     "yoy": 5.98
+    }
+   ]
+  },
+  "nbfi": {
+   "period": "2026-06-30",
+   "rows": [
+    {
+     "name": "All deposits",
+     "crore": 52356.48,
+     "status": "VERIFIED",
+     "share": 100.0,
+     "qoq": 1.55,
+     "yoy": 5.19
+    },
+    {
+     "name": "Fixed deposits",
+     "crore": 50337.76,
+     "status": "VERIFIED",
+     "share": 96.14,
+     "qoq": 1.53,
+     "yoy": 5.1
+    }
+   ]
+  }
+ },
+ "exports": {
+  "period": "2026-10-31",
+  "compared_with": "2025-10-31",
+  "total_usd_mn": 17043.5,
+  "total_yoy": 5.97,
+  "status": "VERIFIED",
+  "rows": [
+   {
+    "name": "Knitwear",
+    "usd_mn": 7708.0,
+    "share": 45.23,
+    "yoy": 6.99
+   },
+   {
+    "name": "Woven garments",
+    "usd_mn": 6002.7,
+    "share": 35.22,
+    "yoy": 4.82
+   },
+   {
+    "name": "Home textile",
+    "usd_mn": 262.5,
+    "share": 1.54,
+    "yoy": 7.36
+   },
+   {
+    "name": "Leather and leather products",
+    "usd_mn": 463.7,
+    "share": 2.72,
+    "yoy": 12.71
+   },
+   {
+    "name": "Jute and jute goods",
+    "usd_mn": 383.0,
+    "share": 2.25,
+    "yoy": 23.83
+   },
+   {
+    "name": "Agricultural products",
+    "usd_mn": 325.4,
+    "share": 1.91,
+    "yoy": -13.55
+   },
+   {
+    "name": "Engineering products",
+    "usd_mn": 249.4,
+    "share": 1.46,
+    "yoy": 3.74
+   },
+   {
+    "name": "Footwear",
+    "usd_mn": 194.3,
+    "share": 1.14,
+    "yoy": 9.71
+   },
+   {
+    "name": "Chemical products",
+    "usd_mn": 156.7,
+    "share": 0.92,
+    "yoy": 27.29
+   },
+   {
+    "name": "Frozen and live fish",
+    "usd_mn": 151.7,
+    "share": 0.89,
+    "yoy": -10.87
+   },
+   {
+    "name": "Specialised textiles",
+    "usd_mn": 141.8,
+    "share": 0.83,
+    "yoy": 16.04
+   },
+   {
+    "name": "Plastic products",
+    "usd_mn": 92.9,
+    "share": 0.55,
+    "yoy": -5.11
+   }
+  ]
+ },
+ "imports": {
+  "period": "2026-10-31",
+  "compared_with": "2025-10-31",
+  "total_usd_mn": 27245.0,
+  "total_yoy": 16.8,
+  "status": "VERIFIED",
+  "rows": [
+   {
+    "name": "Petroleum, oil and lubricants (POL)",
+    "usd_mn": 4793.8,
+    "share": 17.6,
+    "yoy": 122.44,
+    "price_series": "Crude oil, Brent (monthly average)",
+    "price_change": 53.03
+   },
+   {
+    "name": "of which crude petroleum",
+    "usd_mn": 588.5,
+    "share": 2.16,
+    "yoy": 38.21,
+    "price_series": "Crude oil, Dubai (monthly average)",
+    "price_change": 30.91
+   },
+   {
+    "name": "Fertilizer",
+    "usd_mn": 999.5,
+    "share": 3.67,
+    "yoy": -1.36,
+    "price_series": "Urea (monthly average)",
+    "price_change": -13.0
+   },
+   {
+    "name": "Edible oil",
+    "usd_mn": 1059.6,
+    "share": 3.89,
+    "yoy": 38.31,
+    "price_series": "Palm oil (monthly average)",
+    "price_change": 12.09
+   },
+   {
+    "name": "Wheat",
+    "usd_mn": 589.3,
+    "share": 2.16,
+    "yoy": 36.07,
+    "price_series": "Wheat, US HRW (monthly average)",
+    "price_change": 40.11
+   },
+   {
+    "name": "Rice",
+    "usd_mn": 26.1,
+    "share": 0.1,
+    "yoy": -87.42,
+    "price_series": "Rice, Thai 5% (monthly average)",
+    "price_change": 27.52
+   },
+   {
+    "name": "Sugar",
+    "usd_mn": 308.8,
+    "share": 1.13,
+    "yoy": 21.91,
+    "price_series": "Sugar, world (monthly average)",
+    "price_change": 9.09
+   },
+   {
+    "name": "Raw cotton",
+    "usd_mn": 963.8,
+    "share": 3.54,
+    "yoy": -8.29,
+    "price_series": "Cotton, A Index (monthly average)",
+    "price_change": 18.92
+   },
+   {
+    "name": "Iron, steel and other base metals",
+    "usd_mn": 1950.8,
+    "share": 7.16,
+    "yoy": -2.6,
+    "price_series": null,
+    "price_change": null
+   },
+   {
+    "name": "Capital machinery",
+    "usd_mn": 1043.7,
+    "share": 3.83,
+    "yoy": -12.34,
+    "price_series": null,
+    "price_change": null
+   },
+   {
+    "name": "Chemicals",
+    "usd_mn": 1351.8,
+    "share": 4.96,
+    "yoy": 8.92,
+    "price_series": null,
+    "price_change": null
+   },
+   {
+    "name": "Yarn",
+    "usd_mn": 1284.2,
+    "share": 4.71,
+    "yoy": 10.97,
+    "price_series": null,
+    "price_change": null
+   },
+   {
+    "name": "Textile and articles thereof",
+    "usd_mn": 3236.4,
+    "share": 11.88,
+    "yoy": 8.72,
+    "price_series": null,
+    "price_change": null
+   }
+  ]
+ }
+}

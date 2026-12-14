@@ -114,3 +114,13 @@ layouts as seen, not that the parsers work on the live files.**
 The Refresh Centre was rendered in headless Chrome at 1280 px and 390 px wide, with the fixture
 run's data (test data, not published) and in its empty "no data collected yet" state. The shipped
 `site/data/` holds the empty state; the first workflow run replaces it.
+
+## Phase 2: sector page (14 Dec 2026)
+
+* `bb_sbs_sector` and `bb_nbfi_sector` read the five newest quarterly releases (banks to Sep 2026,
+  NBFCs to Jun 2026). In all ten workbooks the top-level rows add to the printed grand total.
+* The files were downloaded by the debug-fetch workflow and loaded by replaying them through the
+  pipeline. A live scheduled collection of these two sources has not run yet: check after the merge.
+* `site/sectors.html` was rendered at 1200 px and 390 px wide with no console errors.
+* Watch: bank SME industry loans jumped in the Sep 2026 quarter while large-industry accounts fell,
+  which may be a reclassification.
