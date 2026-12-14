@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T22:58:08Z",
+ "generated_at": "2026-12-14T04:00:36Z",
  "indicators": [
   {
    "indicator_id": "cpi_general_p2p",
@@ -695,7 +695,7 @@
     "value": 8.84
    },
    "change": -0.24,
-   "days_since_retrieved": 2,
+   "days_since_retrieved": 3,
    "period_age_days": 44,
    "gaps": [
     "2025-11",
@@ -1872,7 +1872,7 @@
     "value": 36.3275
    },
    "change": -2.2794,
-   "days_since_retrieved": 2,
+   "days_since_retrieved": 3,
    "period_age_days": 14,
    "gaps": [],
    "n_points": 25,
@@ -1905,7 +1905,7 @@
     "value": 31.4613
    },
    "change": -2.2295,
-   "days_since_retrieved": 2,
+   "days_since_retrieved": 3,
    "period_age_days": 14,
    "gaps": [],
    "n_points": 25,
@@ -2141,7 +2141,7 @@
     "value": 6.09
    },
    "change": -0.08,
-   "days_since_retrieved": 2,
+   "days_since_retrieved": 3,
    "period_age_days": 44,
    "gaps": [
     "2025-11",
@@ -2178,7 +2178,7 @@
     "value": 11.8
    },
    "change": -0.05,
-   "days_since_retrieved": 2,
+   "days_since_retrieved": 3,
    "period_age_days": 44,
    "gaps": [
     "2025-11",
@@ -2215,7 +2215,7 @@
     "value": 5.71
    },
    "change": 0.03,
-   "days_since_retrieved": 2,
+   "days_since_retrieved": 3,
    "period_age_days": 44,
    "gaps": [
     "2025-11",
@@ -2540,7 +2540,7 @@
     "value": 337.476
    },
    "change": -0.28,
-   "days_since_retrieved": 2,
+   "days_since_retrieved": 3,
    "period_age_days": 14,
    "gaps": [
     "2025-10"
