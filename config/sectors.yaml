@@ -1,0 +1,249 @@
+# Sectors page (site/sectors.html).
+#
+# bank / nbfi: which rows are read from Bangladesh Bank's quarterly workbooks.
+#   rows:  key: [name shown, [one pattern per level of the row hierarchy]]
+#   Patterns match the row label in lower case with punctuation turned into "_".
+bank:
+  label: Scheduled banks
+  scope: All banks
+  workbook_name_has: sbs
+  tables:
+  - number: 41
+    prefix: sbs_loan
+    what: loans
+    rows:
+      agri:
+      - Agriculture, fishing and forestry
+      - [^agriculture_fishing]
+      industry:
+      - Industry
+      - [^industry$]
+      construction:
+      - Construction
+      - [^construction$]
+      transport:
+      - Transport
+      - [^transport$]
+      trade:
+      - Trade and commerce
+      - [^trade_commerce$]
+      institutional:
+      - Other institutional loans
+      - [^other_institutional]
+      consumer:
+      - Consumer finance
+      - [^consumer_finance$]
+      misc:
+      - Miscellaneous
+      - [^miscellaneous$]
+      total:
+      - All loans
+      - [^grand_total$]
+      ind_term:
+      - 'Industry: term loans'
+      - [^industry$, ^term_loan]
+      ind_wc:
+      - 'Industry: working capital'
+      - [^industry$, ^working_capital]
+      ind_term_sme:
+      - 'Industry term loans: small and medium'
+      - [^industry$, ^term_loan, ^small_and_medium]
+      ind_wc_sme:
+      - 'Industry working capital: small and medium'
+      - [^industry$, ^working_capital, ^small_and_medium]
+      housing_developer:
+      - Housing for developers and contractors
+      - [^construction$, ^housing_commercial]
+      housing_urban:
+      - Urban housing for individuals
+      - [^construction$, ^housing_residential_in_urban]
+      wholesale_retail:
+      - Wholesale and retail trade
+      - [^trade_commerce$, ^wholesale_and_retail]
+      export_fin:
+      - Export financing
+      - [^trade_commerce$, ^export_financing]
+      export_rmg:
+      - 'Export financing: ready-made garments'
+      - [^trade_commerce$, ^export_financing, ^ready_made]
+      export_jute:
+      - 'Export financing: jute'
+      - [^trade_commerce$, ^export_financing, ^jute]
+      export_leather:
+      - 'Export financing: hides and skins'
+      - [^trade_commerce$, ^export_financing, ^hides]
+      import_fin:
+      - Import financing
+      - [^trade_commerce$, ^import_financing]
+      import_food:
+      - 'Import financing: food'
+      - [^trade_commerce$, ^import_financing, ^food]
+      import_fuel:
+      - 'Import financing: petroleum'
+      - [^trade_commerce$, ^import_financing, ^petroleum]
+      import_machinery:
+      - 'Import financing: machinery'
+      - [^trade_commerce$, ^import_financing, ^machiner]
+      import_textile:
+      - 'Import financing: textiles'
+      - [^trade_commerce$, ^import_financing, ^textile]
+      import_chemicals:
+      - 'Import financing: chemicals'
+      - [^trade_commerce$, ^import_financing, ^chemicals]
+      import_steel:
+      - 'Import financing: iron and steel'
+      - [^trade_commerce$, ^import_financing, ^iron]
+      flat_purchase:
+      - Flat purchase
+      - [^consumer_finance$, ^flat_purchase]
+      vehicle:
+      - Vehicle loans
+      - [^consumer_finance$, ^transport_loan]
+      cards:
+      - Credit cards
+      - [^consumer_finance$, ^credit_cards]
+  - number: 2
+    prefix: sbs_dep
+    what: deposits
+    rows:
+      total:
+      - All deposits
+      - [^grand_total$]
+      fixed:
+      - Fixed deposits
+      - [^fixed_deposits]
+      savings:
+      - Savings deposits
+      - [^savings_deposits]
+      current:
+      - Current and cash credit
+      - [^current_and_cash]
+      recurring:
+      - Recurring deposits
+      - [^recurring]
+      notice:
+      - Special notice deposits
+      - [^special_notice]
+nbfi:
+  label: NBFCs
+  scope: All NBFCs
+  workbook_name_has: statistical table
+  tables:
+  - number: 13
+    prefix: nbfi_loan
+    what: loans
+    rows:
+      agri:
+      - Agriculture, fishing and forestry
+      - [^agriculture_fishing]
+      industry:
+      - Industry
+      - [^industry$]
+      construction:
+      - Construction
+      - [^construction$]
+      transport:
+      - Transport
+      - [^transport$]
+      trade:
+      - Trade and commerce
+      - [^trade_commerce$]
+      institutional:
+      - Other institutional loans
+      - [^other_institutional]
+      consumer:
+      - Consumer finance
+      - [^consumer_finance$]
+      misc:
+      - Miscellaneous
+      - [^miscellaneous$]
+      total:
+      - All loans
+      - [^grand_total$]
+      ind_term:
+      - 'Industry: term loans'
+      - [^industry$, ^term_loan]
+      ind_wc:
+      - 'Industry: working capital'
+      - [^industry$, ^working_capital]
+      factoring:
+      - Factoring
+      - [^industry$, ^factoring]
+      housing_developer:
+      - Housing for developers and contractors
+      - [^construction$, ^housing_commercial]
+      housing_urban:
+      - Urban housing for individuals
+      - [^construction$, ^housing_residential_in_urban]
+      wholesale:
+      - Wholesale trade
+      - [^trade_commerce$, ^wholesale_trading]
+      retail:
+      - Retail trade
+      - [^trade_commerce$, ^retail_trading]
+      margin:
+      - Margin loans
+      - [^trade_commerce$, ^margin_loans]
+      lease:
+      - Lease finance
+      - [^trade_commerce$, ^lease_finance]
+      flat_purchase:
+      - Flat purchase
+      - [^consumer_finance$, ^flat_purchase]
+      vehicle:
+      - Vehicle loans
+      - [^consumer_finance$, ^transport_loan]
+      cards:
+      - Credit cards
+      - [^consumer_finance$, ^credit_cards]
+  - number: 2
+    prefix: nbfi_dep
+    what: deposits
+    rows:
+      total:
+      - All deposits
+      - [^grand_total$]
+      fixed:
+      - Fixed deposits
+      - [^fixed_deposit]
+
+# ---------- what the page shows ----------
+lending_groups: [agri, industry, construction, transport, trade, institutional, consumer, misc, total]
+detail_bank: [ind_term, ind_wc, ind_term_sme, ind_wc_sme, export_fin, export_rmg, export_jute, export_leather, import_fin,
+              import_food, import_fuel, import_machinery, import_textile, import_chemicals, import_steel, wholesale_retail,
+              housing_developer, housing_urban, flat_purchase, vehicle, cards]
+detail_both: [ind_term, ind_wc, housing_developer, housing_urban, flat_purchase, vehicle, cards]
+
+# Export earnings and imports: Bangladesh Bank "fiscal year to date" tables (source bbh_bop_exp / bbh_bop_imp).
+exports:
+  total: bbh_bop_exp_t1_total_a_b_c
+  rows:
+    - [Knitwear, bbh_bop_exp_t1_knitwear]
+    - [Woven garments, bbh_bop_exp_t1_woven_garments]
+    - [Home textile, bbh_bop_exp_t1_home_textile]
+    - [Leather and leather products, bbh_bop_exp_t1_leather_leather_products]
+    - [Jute and jute goods, bbh_bop_exp_t1_jute_and_jute_goods]
+    - [Agricultural products, bbh_bop_exp_t1_b_agricultural_products]
+    - [Engineering products, bbh_bop_exp_t1_engineering_products]
+    - [Footwear, bbh_bop_exp_t1_footwear]
+    - [Chemical products, bbh_bop_exp_t1_chemical_products]
+    - [Frozen and live fish, bbh_bop_exp_t1_a_frozen_and_live_fish]
+    - [Specialised textiles, bbh_bop_exp_t1_specialised_textiles]
+    - [Plastic products, bbh_bop_exp_t1_plastic_products]
+imports:
+  total: bbh_bop_imp_t1_grand_total
+  # [name, series, world price series from the Pink Sheet or null]
+  rows:
+    - ["Petroleum, oil and lubricants (POL)", bbh_bop_imp_t1_pol, wb_brent]
+    - [of which crude petroleum, bbh_bop_imp_t1_crude_petroleum, wb_dubai]
+    - [Fertilizer, bbh_bop_imp_t1_fertilizer, wb_urea]
+    - [Edible oil, bbh_bop_imp_t1_edible_oil, wb_palm_oil]
+    - [Wheat, bbh_bop_imp_t1_wheat, wb_wheat_hrw]
+    - [Rice, bbh_bop_imp_t1_rice, wb_rice_thai5]
+    - [Sugar, bbh_bop_imp_t1_sugar, wb_sugar]
+    - [Raw cotton, bbh_bop_imp_t1_raw_cotton, wb_cotton]
+    - ["Iron, steel and other base metals", bbh_bop_imp_t1_iron_steel_other_base_metals, null]
+    - [Capital machinery, bbh_bop_imp_t1_capital_machinery, null]
+    - [Chemicals, bbh_bop_imp_t1_chemicals, null]
+    - [Yarn, bbh_bop_imp_t1_yarn, null]
+    - [Textile and articles thereof, bbh_bop_imp_t1_textile_and_articles_thereof, null]

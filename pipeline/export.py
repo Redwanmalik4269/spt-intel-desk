@@ -7,6 +7,7 @@ Outputs
   series/<id>.json       full current-vintage series plus derived views (yoy, mom, diff)
   refresh_status.json    source health for the Data Refresh Centre
   global.json            global economy and commodity prices in USD and BDT
+  sectors.json           market size and growth by sector, export earnings, import bill
   catalog.json           indicator and source definitions (Methodology page, later phases)
   raw_series_index.json  list of auto-harvested met_* series awaiting mapping
   observations_current.csv  download of all current values (curated + manual)
@@ -24,7 +25,7 @@ import sys
 from datetime import date, datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
-from . import config, global_view, state, store
+from . import config, global_view, sector_view, state, store
 from .periods import month_end
 from .validate import find_gaps
 
@@ -188,7 +189,7 @@ def build() -> dict:
                               "first_period": pts[0]["period_date"]})
         series_out[ind] = {
             "indicator_id": ind, "name": item["name"], "unit": item["unit"], "frequency": freq,
-            "decimals": item["decimals"], "definition": meta.get("definition"),
+            "decimals": item["decimals"], "definition": meta.get("definition"), "source_url": item["source_url"],
             "points": [[p["period_date"], float(p["value"]), display_status(p), p["source_id"]] for p in pts],
             "transformations": {t: _transform(numeric, t, freq) for t in meta.get("transformations", ["level"]) if t != "level"},
             "generated_at": gen,
@@ -257,6 +258,7 @@ def build() -> dict:
     return {"latest": {"generated_at": gen, "indicators": latest_list}, "series": series_out,
             "library": {"generated_at": gen, "datasets": list(datasets.values()), "series": library},
             "global": {"generated_at": gen, **global_view.build(series_out, latest_list, today)},
+            "sectors": {"generated_at": gen, **sector_view.build(series_out)},
             "refresh": refresh, "catalog": catalog, "raw_index": {"generated_at": gen, "series": raw_index},
             "csv_rows": csv_rows}
 
@@ -270,6 +272,7 @@ def main(argv=None) -> int:
     _write_json(d / "raw_series_index.json", out["raw_index"])
     _write_json(d / "library.json", out["library"])
     _write_json(d / "global.json", out["global"])
+    _write_json(d / "sectors.json", out["sectors"])
     sd = d / "series"
     sd.mkdir(parents=True, exist_ok=True)
     keep = set()

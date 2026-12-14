@@ -19,6 +19,8 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
+      - name: Archive reader for Bangladesh Bank .rar files
+        run: command -v bsdtar || sudo apt-get install -y libarchive-tools
       - run: python scripts/live_test.py --label github-runner
       - name: Commit test log
         run: |
