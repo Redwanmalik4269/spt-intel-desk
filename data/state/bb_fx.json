@@ -1,12 +1,12 @@
 {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-14T04:00:09Z",
-  "last_change_at": "2026-12-13T22:54:54Z",
+  "last_attempt_at": "2026-12-15T03:44:39Z",
+  "last_change_at": "2026-12-15T03:44:39Z",
   "last_error": "",
-  "last_status": "NO_CHANGE",
-  "last_success_at": "2026-12-14T04:00:09Z",
+  "last_status": "SUCCESS",
+  "last_success_at": "2026-12-15T03:44:39Z",
   "last_warnings": [],
-  "latest_period": "2026-12-13",
+  "latest_period": "2026-12-14",
   "needs_review": false,
-  "obs_hash": "9dde62d018cdcd7a"
+  "obs_hash": "355b2947fffadf98"
 }
