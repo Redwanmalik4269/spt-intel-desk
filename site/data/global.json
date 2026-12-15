@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15T03:47:51Z",
+ "generated_at": "2026-12-15T10:22:12Z",
  "fx": {
   "value": 124.75,
-  "period_date": "2026-12-14",
+  "period_date": "2026-12-15",
   "status": "VERIFIED",
   "source_url": "https://www.bb.org.bd/en/index.php/econdata/exchangerate"
  },
@@ -397,7 +397,7 @@
       101.81
      ],
      "bdt_value": 12644.66,
-     "bdt_change_12m": 63.26
+     "bdt_change_12m": 63.27
     },
     {
      "indicator_id": "oil_wti_d",
@@ -467,7 +467,7 @@
       87.39
      ],
      "bdt_value": 10505.2,
-     "bdt_change_12m": 45.42
+     "bdt_change_12m": 45.43
     },
     {
      "indicator_id": "gas_henryhub_d",
@@ -537,7 +537,7 @@
       3.1
      ],
      "bdt_value": 385.48,
-     "bdt_change_12m": -39.3
+     "bdt_change_12m": -39.29
     },
     {
      "indicator_id": "diesel_nyh_d",
@@ -607,7 +607,7 @@
       3.834
      ],
      "bdt_value": 425.02,
-     "bdt_change_12m": 47.94
+     "bdt_change_12m": 47.95
     },
     {
      "indicator_id": "gasoline_nyh_d",
@@ -747,7 +747,7 @@
       3.29
      ],
      "bdt_value": 369.01,
-     "bdt_change_12m": 48.71
+     "bdt_change_12m": 48.72
     }
    ]
   },
