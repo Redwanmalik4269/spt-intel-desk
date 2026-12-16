@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T18:11:02Z",
+ "generated_at": "2026-12-16T21:26:32Z",
  "indicators": [
   {
    "indicator_id": "cpi_general_p2p",
@@ -891,7 +891,7 @@
     "value": 8.375
    },
    "change": 0.3752,
-   "days_since_retrieved": 7,
+   "days_since_retrieved": 8,
    "period_age_days": 8,
    "gaps": [],
    "n_points": 2,
