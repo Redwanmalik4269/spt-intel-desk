@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T06:09:35Z",
+ "generated_at": "2026-12-16T18:11:02Z",
  "fx": {
   "value": 124.75,
   "period_date": "2026-12-15",
@@ -475,15 +475,14 @@
      "unit": "usd_per_mmbtu",
      "decimals": 2,
      "frequency": "daily",
-     "period_date": "2026-12-08",
-     "value": 3.09,
+     "period_date": "2026-12-15",
+     "value": 3.29,
      "status": "VERIFIED",
      "source_url": "https://www.eia.gov/dnav/ng/hist_xls/RNGWHHDd.xls",
-     "retrieved_at": "2026-12-09T22:31:01Z",
-     "change_1m": 18.85,
-     "change_12m": -40.46,
+     "retrieved_at": "2026-12-16T18:01:33Z",
+     "change_1m": 0.92,
+     "change_12m": -15.64,
      "spark": [
-      3.97,
       5.08,
       5.19,
       3.9,
@@ -534,10 +533,11 @@
       3.0,
       3.1,
       3.3,
-      3.1
+      3.1,
+      2.9
      ],
-     "bdt_value": 385.48,
-     "bdt_change_12m": -39.29
+     "bdt_value": 410.43,
+     "bdt_change_12m": -13.99
     },
     {
      "indicator_id": "diesel_nyh_d",
