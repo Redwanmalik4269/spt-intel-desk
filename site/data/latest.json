@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T03:01:56Z",
+ "generated_at": "2026-12-16T06:09:35Z",
  "indicators": [
   {
    "indicator_id": "cpi_general_p2p",
@@ -762,7 +762,7 @@
     "value": 8.2889
    },
    "change": 0.8109,
-   "days_since_retrieved": 0,
+   "days_since_retrieved": 1,
    "period_age_days": 2,
    "gaps": [],
    "n_points": 3,
@@ -795,7 +795,7 @@
     "value": 8.4496
    },
    "change": 0.6504,
-   "days_since_retrieved": 0,
+   "days_since_retrieved": 1,
    "period_age_days": 2,
    "gaps": [],
    "n_points": 3,
@@ -828,7 +828,7 @@
     "value": 8.49
    },
    "change": 0.66,
-   "days_since_retrieved": 0,
+   "days_since_retrieved": 1,
    "period_age_days": 2,
    "gaps": [],
    "n_points": 3,
@@ -1677,7 +1677,7 @@
     "value": 124.5505
    },
    "change": 0.5746,
-   "days_since_retrieved": 0,
+   "days_since_retrieved": 1,
    "period_age_days": 2,
    "gaps": [],
    "n_points": 8,
@@ -2510,7 +2510,7 @@
     "value": 125.2032
    },
    "change": -0.043,
-   "days_since_retrieved": 0,
+   "days_since_retrieved": 1,
    "period_age_days": 5,
    "gaps": [],
    "n_points": 2978,
