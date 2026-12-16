@@ -1,7 +1,7 @@
 {
  "dataset": "fas_bgd",
- "series": 117,
- "observations": 1930,
- "prepared": "2026-06-24",
- "placeholders_skipped": 367
+ "series": 111,
+ "observations": 1870,
+ "prepared": "2026-12-15",
+ "placeholders_skipped": 427
 }
