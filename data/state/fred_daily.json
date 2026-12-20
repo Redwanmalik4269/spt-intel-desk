@@ -1,12 +1,12 @@
 {
-  "consecutive_failures": 2,
-  "last_attempt_at": "2026-12-20T13:27:51Z",
-  "last_change_at": "2026-12-17T18:06:08Z",
-  "last_error": "FetchError: HTTP 403 from fred.stlouisfed.org (access refused or rate-limited; not retried)",
-  "last_status": "FAILED",
-  "last_success_at": "2026-12-17T18:06:08Z",
+  "consecutive_failures": 0,
+  "last_attempt_at": "2026-12-20T17:31:40Z",
+  "last_change_at": "2026-12-20T17:31:40Z",
+  "last_error": "",
+  "last_status": "SUCCESS",
+  "last_success_at": "2026-12-20T17:31:40Z",
   "last_warnings": [],
-  "latest_period": "2026-12-15",
+  "latest_period": "2026-12-17",
   "needs_review": false,
-  "obs_hash": "1c13615937b1e1e0"
+  "obs_hash": "263c7195ead60f04"
 }
