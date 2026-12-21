@@ -45,3 +45,8 @@ CAPTCHA or firewall page. Such sites, and any priority-A document it could not f
 ## Reading the PDFs for extraction
 
 From any machine with the GitHub CLI: `gh release download fsa-pdfs-2026q3 --pattern "IDLC_*"`.
+Inside a Claude session (where GitHub's GraphQL API is refused), use the REST API instead:
+find the asset id with `gh api repos/Redwanmalik4269/spt-intel-desk/releases/tags/fsa-pdfs-2026q3`, then
+`gh api -H "Accept: application/octet-stream" repos/Redwanmalik4269/spt-intel-desk/releases/assets/ID > file.pdf`.
+
+Many statement PDFs are scans with no text layer (`has_text` = 0 in the manifest); read those page by page as images.
