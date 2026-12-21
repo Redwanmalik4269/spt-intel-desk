@@ -62,6 +62,10 @@ doc_types:
 skip_patterns:
   - 'prospectus'
   - 'agm[\s_-]*notice'
+  - '\b(agm|egm)\b'
+  - 'annual[\s_-]*general[\s_-]*meeting'
+  - 'financial[\s_-]*literacy'
+  - '\bpolicy\b'
   - 'proxy[\s_-]*form'
   - 'credit[\s_-]*rating'
   - 'sustainability'
@@ -165,8 +169,6 @@ download:
     - 'sucuri'
 
 # Where to read listed institutions from, to refresh config/fsa_universe.csv.
+# (Membership of config/fsa_universe.csv is kept by hand; the refresh only fills blank links.)
 dse:
-  sector_pages:
-    bank: 'https://www.dse.com.bd/companies?sector=bank'
-    nbfi: 'https://www.dse.com.bd/companies?sector=financial-institutions'
   company_page: 'https://www.dse.com.bd/company/{code}'

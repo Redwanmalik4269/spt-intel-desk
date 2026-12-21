@@ -231,6 +231,8 @@ class Run:
             notes.append("little or no text layer (scanned?)")
         if text.startswith("__unreadable__"):
             notes.append("pdfplumber could not open it")
+        if pages and int(pages) <= 2 and c.doc_type == "fin_statements":
+            notes.append("only 1-2 pages: probably a PSI summary, not the full statements")
         self.manifest.append({
             "file_name": name, "ticker": t, "sector": inst.get("sector", ""), "fiscal_year": c.fiscal_year,
             "period": c.period, "doc_type": c.doc_type, "scope": scope, "priority": prio,

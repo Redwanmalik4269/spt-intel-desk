@@ -202,10 +202,15 @@ def crawl(client: PdfClient, start_pages: list[str], log) -> tuple[list[Link], l
     c = rules().get("crawl", {})
     depth_limit = int(c.get("depth", 1))
     max_pages = int(c.get("max_pages_per_institution", 20))
-    frontier = [(u, 0) for u in start_pages if u]
     visited: list[str] = []
     errors: list[tuple[str, str]] = []
     links: dict[str, Link] = {}
+    frontier = []
+    for u in dict.fromkeys(urldefrag(s)[0] for s in start_pages if s):
+        if is_pdf_url(u):        # a "reports page" that is really a PDF (DSE sometimes links one directly)
+            links.setdefault(u, Link(u, "", "", "", "start page"))
+        else:
+            frontier.append((u, 0))
     while frontier and len(visited) < max_pages:
         url, depth = frontier.pop(0)
         if url in visited:

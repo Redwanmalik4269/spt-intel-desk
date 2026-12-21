@@ -185,10 +185,6 @@ def test_sync_registers_hand_uploaded_asset(fsa):
 
 def test_universe_parsers(fsa):
     from scripts.fsa import universe
-    sector_html = """<table><tr><td>1</td><td><a href="/company/IDLC">IDLCA</a></td><td>IDLC Finance PLC.</td></tr>
-                     <tr><td>2</td><td><a href="https://www.dse.com.bd/company/DBH">DBHA</a></td><td>DBH Finance PLC.</td></tr></table>"""
-    assert universe.sector_codes(sector_html, "https://www.dse.com.bd/companies?sector=x") == {
-        "IDLC": "IDLC Finance PLC.", "DBH": "DBH Finance PLC."}
     company_html = """<table><tr><th>Web Address</th><td><a href="http://www.idlc.com">http://www.idlc.com</a></td></tr>
       <tr><th>Year End</th><td>31-Dec</td></tr></table>
       <p><a href="https://idlc.com/financial-reports">Financial Statements</a>
@@ -197,3 +193,13 @@ def test_universe_parsers(fsa):
     det = universe.company_details(company_html, "https://www.dse.com.bd/company/IDLC")
     assert det == {"website": "http://www.idlc.com", "reports_url": "https://idlc.com/financial-reports",
                    "psi_url": "https://idlc.com/price-sensitive-information-and-notices", "year_end_month": "12"}
+
+
+def test_universe_parser_current_dse_layout(fsa):
+    from scripts.fsa import universe
+    html = """<div>Website http://www.example.com Year-end December</div>
+      <div class="flex"><span>Details of Financial Statement</span> <a href="https://example.com/fr">https://example.com/fr</a></div>
+      <div class="flex"><span>Price Sensitive Information</span> <a href="https://example.com/psi">https://example.com/psi</a></div>"""
+    assert universe.company_details(html, "https://www.dse.com.bd/company/X") == {
+        "website": "http://www.example.com", "reports_url": "https://example.com/fr",
+        "psi_url": "https://example.com/psi", "year_end_month": "12"}
