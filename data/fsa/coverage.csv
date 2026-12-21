@@ -11,18 +11,18 @@ BANKASIA,Bank Asia PLC,bank,fy2024_accounts,1,BANKASIA_2024_FY_fin-statements_un
 BANKASIA,Bank Asia PLC,bank,fy2025_accounts,1,BANKASIA_2025_FY_annual-report_unspecified_c99f4403.pdf,2026-12-21T09:41:51Z
 BANKASIA,Bank Asia PLC,bank,pillar3_2025,1,BANKASIA_2025_FY_basel-pillar3_consolidated_261b4da6.pdf,2026-12-21T09:41:51Z
 BANKASIA,Bank Asia PLC,bank,q3_2026_fs,1,BANKASIA_2026_Q3_fin-statements_consolidated_30295abe.pdf,2026-12-21T09:41:51Z
-BAYLEASING,Bay Leasing & Investment Limited,nbfi,fy2024_accounts,1,BAYLEASING_2024_FY_annual-report_unspecified_bc577676.pdf,2026-12-21T09:01:16Z
-BAYLEASING,Bay Leasing & Investment Limited,nbfi,fy2025_accounts,1,BAYLEASING_2025_FY_annual-report_unspecified_d0d27ce5.pdf,2026-12-21T09:01:16Z
-BAYLEASING,Bay Leasing & Investment Limited,nbfi,pillar3_2025,0,,2026-12-21T09:01:16Z
-BAYLEASING,Bay Leasing & Investment Limited,nbfi,q3_2026_fs,0,,2026-12-21T09:01:16Z
-BDFINANCE,Bangladesh Finance PLC,nbfi,fy2024_accounts,1,BDFINANCE_2024_FY_fin-statements_combined_7ed0468e.pdf BDFINANCE_2024_FY_annual-report_combined_a9471b3b.pdf,2026-12-21T09:01:16Z
-BDFINANCE,Bangladesh Finance PLC,nbfi,fy2025_accounts,1,BDFINANCE_2025_FY_fin-statements_unspecified_baacbfad.pdf BDFINANCE_2025_FY_annual-report_combined_8217ebf7.pdf,2026-12-21T09:01:16Z
-BDFINANCE,Bangladesh Finance PLC,nbfi,pillar3_2025,0,,2026-12-21T09:01:16Z
-BDFINANCE,Bangladesh Finance PLC,nbfi,q3_2026_fs,0,,2026-12-21T09:01:16Z
-BIFC,Bangladesh Industrial Fin. Co. Ltd,nbfi,fy2024_accounts,0,,2026-12-21T09:01:16Z
-BIFC,Bangladesh Industrial Fin. Co. Ltd,nbfi,fy2025_accounts,0,,2026-12-21T09:01:16Z
-BIFC,Bangladesh Industrial Fin. Co. Ltd,nbfi,pillar3_2025,0,,2026-12-21T09:01:16Z
-BIFC,Bangladesh Industrial Fin. Co. Ltd,nbfi,q3_2026_fs,0,,2026-12-21T09:01:16Z
+BAYLEASING,Bay Leasing & Investment Limited,nbfi,fy2024_accounts,1,BAYLEASING_2024_FY_annual-report_unspecified_bc577676.pdf,2026-12-21T10:46:02Z
+BAYLEASING,Bay Leasing & Investment Limited,nbfi,fy2025_accounts,1,BAYLEASING_2025_FY_annual-report_unspecified_d0d27ce5.pdf,2026-12-21T10:46:02Z
+BAYLEASING,Bay Leasing & Investment Limited,nbfi,pillar3_2025,0,,2026-12-21T10:46:02Z
+BAYLEASING,Bay Leasing & Investment Limited,nbfi,q3_2026_fs,0,,2026-12-21T10:46:02Z
+BDFINANCE,Bangladesh Finance PLC,nbfi,fy2024_accounts,1,BDFINANCE_2024_FY_annual-report_combined_a9471b3b.pdf BDFINANCE_2024_FY_fin-statements_combined_7ed0468e.pdf,2026-12-21T10:46:02Z
+BDFINANCE,Bangladesh Finance PLC,nbfi,fy2025_accounts,1,BDFINANCE_2025_FY_annual-report_combined_8217ebf7.pdf BDFINANCE_2025_FY_fin-statements_unspecified_baacbfad.pdf,2026-12-21T10:46:02Z
+BDFINANCE,Bangladesh Finance PLC,nbfi,pillar3_2025,0,,2026-12-21T10:46:02Z
+BDFINANCE,Bangladesh Finance PLC,nbfi,q3_2026_fs,0,,2026-12-21T10:46:02Z
+BIFC,Bangladesh Industrial Fin. Co. Ltd,nbfi,fy2024_accounts,0,,2026-12-21T10:46:02Z
+BIFC,Bangladesh Industrial Fin. Co. Ltd,nbfi,fy2025_accounts,0,,2026-12-21T10:46:02Z
+BIFC,Bangladesh Industrial Fin. Co. Ltd,nbfi,pillar3_2025,0,,2026-12-21T10:46:02Z
+BIFC,Bangladesh Industrial Fin. Co. Ltd,nbfi,q3_2026_fs,0,,2026-12-21T10:46:02Z
 BRACBANK,BRAC Bank PLC,bank,fy2024_accounts,0,,2026-12-21T05:32:22Z
 BRACBANK,BRAC Bank PLC,bank,fy2025_accounts,0,,2026-12-21T05:32:22Z
 BRACBANK,BRAC Bank PLC,bank,pillar3_2025,0,,2026-12-21T05:32:22Z
@@ -51,6 +51,18 @@ EXIMBANK,Export Import (Exim) Bank of Bangladesh PLC,bank,fy2024_accounts,1,EXIM
 EXIMBANK,Export Import (Exim) Bank of Bangladesh PLC,bank,fy2025_accounts,0,,2026-12-21T10:24:42Z
 EXIMBANK,Export Import (Exim) Bank of Bangladesh PLC,bank,pillar3_2025,0,,2026-12-21T10:24:42Z
 EXIMBANK,Export Import (Exim) Bank of Bangladesh PLC,bank,q3_2026_fs,0,,2026-12-21T10:24:42Z
+FAREASTFIN,Fareast Finance & Investment Limited,nbfi,fy2024_accounts,1,FAREASTFIN_2024_FY_fin-statements_unspecified_aa95574b.pdf,2026-12-21T10:46:02Z
+FAREASTFIN,Fareast Finance & Investment Limited,nbfi,fy2025_accounts,0,,2026-12-21T10:46:02Z
+FAREASTFIN,Fareast Finance & Investment Limited,nbfi,pillar3_2025,0,,2026-12-21T10:46:02Z
+FAREASTFIN,Fareast Finance & Investment Limited,nbfi,q3_2026_fs,0,,2026-12-21T10:46:02Z
+FASFIN,FAS Finance & Investment Limited,nbfi,fy2024_accounts,0,,2026-12-21T10:46:02Z
+FASFIN,FAS Finance & Investment Limited,nbfi,fy2025_accounts,0,,2026-12-21T10:46:02Z
+FASFIN,FAS Finance & Investment Limited,nbfi,pillar3_2025,0,,2026-12-21T10:46:02Z
+FASFIN,FAS Finance & Investment Limited,nbfi,q3_2026_fs,0,,2026-12-21T10:46:02Z
+FIRSTFIN,First Finance Limited,nbfi,fy2024_accounts,1,FIRSTFIN_2024_FY_annual-report_unspecified_4e7b5778.pdf,2026-12-21T10:46:02Z
+FIRSTFIN,First Finance Limited,nbfi,fy2025_accounts,0,,2026-12-21T10:46:02Z
+FIRSTFIN,First Finance Limited,nbfi,pillar3_2025,0,,2026-12-21T10:46:02Z
+FIRSTFIN,First Finance Limited,nbfi,q3_2026_fs,0,,2026-12-21T10:46:02Z
 FIRSTSBANK,First Security Islami Bank PLC,bank,fy2024_accounts,0,,2026-12-21T10:24:42Z
 FIRSTSBANK,First Security Islami Bank PLC,bank,fy2025_accounts,0,,2026-12-21T10:24:42Z
 FIRSTSBANK,First Security Islami Bank PLC,bank,pillar3_2025,0,,2026-12-21T10:24:42Z
@@ -59,6 +71,14 @@ GIB,Global Islami Bank PLC,bank,fy2024_accounts,0,,2026-12-21T10:24:42Z
 GIB,Global Islami Bank PLC,bank,fy2025_accounts,0,,2026-12-21T10:24:42Z
 GIB,Global Islami Bank PLC,bank,pillar3_2025,0,,2026-12-21T10:24:42Z
 GIB,Global Islami Bank PLC,bank,q3_2026_fs,0,,2026-12-21T10:24:42Z
+GSPFINANCE,GSP Finance Company (Bangladesh) PLC,nbfi,fy2024_accounts,1,GSPFINANCE_2024_FY_annual-report_unspecified_ab48d026.pdf GSPFINANCE_2024_FY_fin-statements_combined_42403cb5.pdf,2026-12-21T10:46:02Z
+GSPFINANCE,GSP Finance Company (Bangladesh) PLC,nbfi,fy2025_accounts,1,GSPFINANCE_2025_FY_fin-statements_combined_74013262.pdf,2026-12-21T10:46:02Z
+GSPFINANCE,GSP Finance Company (Bangladesh) PLC,nbfi,pillar3_2025,0,,2026-12-21T10:46:02Z
+GSPFINANCE,GSP Finance Company (Bangladesh) PLC,nbfi,q3_2026_fs,1,GSPFINANCE_2026_Q3_fin-statements_consolidated_baa642fe.pdf,2026-12-21T10:46:02Z
+ICB,Investment Corporation Of Bangladesh,nbfi,fy2024_accounts,0,,2026-12-21T10:46:02Z
+ICB,Investment Corporation Of Bangladesh,nbfi,fy2025_accounts,0,,2026-12-21T10:46:02Z
+ICB,Investment Corporation Of Bangladesh,nbfi,pillar3_2025,0,,2026-12-21T10:46:02Z
+ICB,Investment Corporation Of Bangladesh,nbfi,q3_2026_fs,0,,2026-12-21T10:46:02Z
 ICBIBANK,ICB Islamic Bank Limited,bank,fy2024_accounts,1,ICBIBANK_2024_FY_annual-report_unspecified_ca5158b3.pdf ICBIBANK_2024_FY_fin-statements_unspecified_20389b4c.pdf,2026-12-21T10:24:42Z
 ICBIBANK,ICB Islamic Bank Limited,bank,fy2025_accounts,1,ICBIBANK_2025_FY_annual-report_unspecified_d3165dc6.pdf ICBIBANK_2025_FY_fin-statements_unspecified_bac0041a.pdf,2026-12-21T10:24:42Z
 ICBIBANK,ICB Islamic Bank Limited,bank,pillar3_2025,1,ICBIBANK_2025_FY_basel-pillar3_combined_3274c5b6.pdf,2026-12-21T10:24:42Z
@@ -71,6 +91,10 @@ IFIC,IFIC Bank PLC,bank,fy2024_accounts,1,IFIC_2024_FY_annual-report_unspecified
 IFIC,IFIC Bank PLC,bank,fy2025_accounts,1,IFIC_2025_FY_annual-report_unspecified_04743528.pdf IFIC_2025_FY_fin-statements_unspecified_7e1aba7a.pdf,2026-12-21T10:24:42Z
 IFIC,IFIC Bank PLC,bank,pillar3_2025,1,IFIC_2025_FY_basel-pillar3_combined_1e0b85fe.pdf,2026-12-21T10:24:42Z
 IFIC,IFIC Bank PLC,bank,q3_2026_fs,1,IFIC_2026_Q3_fin-statements_consolidated_bc479295.pdf,2026-12-21T10:24:42Z
+ILFSL,International Leasing & Financial Services Limited,nbfi,fy2024_accounts,0,,2026-12-21T10:46:02Z
+ILFSL,International Leasing & Financial Services Limited,nbfi,fy2025_accounts,0,,2026-12-21T10:46:02Z
+ILFSL,International Leasing & Financial Services Limited,nbfi,pillar3_2025,0,,2026-12-21T10:46:02Z
+ILFSL,International Leasing & Financial Services Limited,nbfi,q3_2026_fs,0,,2026-12-21T10:46:02Z
 IPDC,IPDC Finance PLC,nbfi,fy2024_accounts,0,,2026-12-21T05:32:22Z
 IPDC,IPDC Finance PLC,nbfi,fy2025_accounts,0,,2026-12-21T05:32:22Z
 IPDC,IPDC Finance PLC,nbfi,pillar3_2025,0,,2026-12-21T05:32:22Z
@@ -79,10 +103,10 @@ ISLAMIBANK,Islami Bank Bangladesh PLC,bank,fy2024_accounts,0,,2026-12-21T09:41:5
 ISLAMIBANK,Islami Bank Bangladesh PLC,bank,fy2025_accounts,0,,2026-12-21T09:41:51Z
 ISLAMIBANK,Islami Bank Bangladesh PLC,bank,pillar3_2025,0,,2026-12-21T09:41:51Z
 ISLAMIBANK,Islami Bank Bangladesh PLC,bank,q3_2026_fs,0,,2026-12-21T09:41:51Z
-ISLAMICFIN,Islamic Finance & Investment PLC,nbfi,fy2024_accounts,0,,2026-12-21T09:01:16Z
-ISLAMICFIN,Islamic Finance & Investment PLC,nbfi,fy2025_accounts,0,,2026-12-21T09:01:16Z
-ISLAMICFIN,Islamic Finance & Investment PLC,nbfi,pillar3_2025,0,,2026-12-21T09:01:16Z
-ISLAMICFIN,Islamic Finance & Investment PLC,nbfi,q3_2026_fs,0,,2026-12-21T09:01:16Z
+ISLAMICFIN,Islamic Finance & Investment PLC,nbfi,fy2024_accounts,0,,2026-12-21T10:46:02Z
+ISLAMICFIN,Islamic Finance & Investment PLC,nbfi,fy2025_accounts,0,,2026-12-21T10:46:02Z
+ISLAMICFIN,Islamic Finance & Investment PLC,nbfi,pillar3_2025,0,,2026-12-21T10:46:02Z
+ISLAMICFIN,Islamic Finance & Investment PLC,nbfi,q3_2026_fs,0,,2026-12-21T10:46:02Z
 JAMUNABANK,Jamuna Bank PLC,bank,fy2024_accounts,0,,2026-12-21T09:41:51Z
 JAMUNABANK,Jamuna Bank PLC,bank,fy2025_accounts,1,JAMUNABANK_2025_FY_fin-statements_combined_5b70bd68.pdf,2026-12-21T09:41:51Z
 JAMUNABANK,Jamuna Bank PLC,bank,pillar3_2025,1,JAMUNABANK_2025_FY_basel-pillar3_combined_728b8f09.pdf,2026-12-21T09:41:51Z
@@ -95,10 +119,10 @@ MERCANBANK,Mercantile Bank PLC,bank,fy2024_accounts,0,,2026-12-21T10:24:42Z
 MERCANBANK,Mercantile Bank PLC,bank,fy2025_accounts,0,,2026-12-21T10:24:42Z
 MERCANBANK,Mercantile Bank PLC,bank,pillar3_2025,0,,2026-12-21T10:24:42Z
 MERCANBANK,Mercantile Bank PLC,bank,q3_2026_fs,0,,2026-12-21T10:24:42Z
-MIDASFIN,MIDAS Financing PLC,nbfi,fy2024_accounts,1,MIDASFIN_2024_FY_fin-statements_unspecified_91c886c0.pdf MIDASFIN_2024_FY_annual-report_unspecified_a819c722.pdf,2026-12-21T09:01:16Z
-MIDASFIN,MIDAS Financing PLC,nbfi,fy2025_accounts,1,MIDASFIN_2025_FY_fin-statements_unspecified_33470ad9.pdf MIDASFIN_2025_FY_annual-report_unspecified_4b22afc1.pdf,2026-12-21T09:01:16Z
-MIDASFIN,MIDAS Financing PLC,nbfi,pillar3_2025,1,MIDASFIN_2025_FY_basel-pillar3_unspecified_3fc6128d.pdf,2026-12-21T09:01:16Z
-MIDASFIN,MIDAS Financing PLC,nbfi,q3_2026_fs,1,MIDASFIN_2026_Q3_fin-statements_unspecified_570c0394.pdf,2026-12-21T09:01:16Z
+MIDASFIN,MIDAS Financing PLC,nbfi,fy2024_accounts,1,MIDASFIN_2024_FY_annual-report_unspecified_a819c722.pdf MIDASFIN_2024_FY_fin-statements_unspecified_91c886c0.pdf,2026-12-21T10:46:02Z
+MIDASFIN,MIDAS Financing PLC,nbfi,fy2025_accounts,1,MIDASFIN_2025_FY_annual-report_unspecified_4b22afc1.pdf MIDASFIN_2025_FY_fin-statements_unspecified_33470ad9.pdf,2026-12-21T10:46:02Z
+MIDASFIN,MIDAS Financing PLC,nbfi,pillar3_2025,1,MIDASFIN_2025_FY_basel-pillar3_unspecified_3fc6128d.pdf,2026-12-21T10:46:02Z
+MIDASFIN,MIDAS Financing PLC,nbfi,q3_2026_fs,1,MIDASFIN_2026_Q3_fin-statements_unspecified_570c0394.pdf,2026-12-21T10:46:02Z
 MIDLANDBNK,Midland Bank PLC,bank,fy2024_accounts,1,MIDLANDBNK_2024_FY_fin-statements_combined_8c51bc89.pdf MIDLANDBNK_2024_FY_annual-report_unspecified_3e81e488.pdf,2026-12-21T09:41:51Z
 MIDLANDBNK,Midland Bank PLC,bank,fy2025_accounts,1,MIDLANDBNK_2025_FY_fin-statements_combined_f4917603.pdf MIDLANDBNK_2025_FY_annual-report_unspecified_9f236f1e.pdf,2026-12-21T09:41:51Z
 MIDLANDBNK,Midland Bank PLC,bank,pillar3_2025,1,MIDLANDBNK_2025_FY_basel-pillar3_combined_9e871da6.pdf,2026-12-21T09:41:51Z
@@ -131,18 +155,30 @@ ONEBANKPLC,One Bank PLC,bank,fy2024_accounts,1,ONEBANKPLC_2024_FY_annual-report_
 ONEBANKPLC,One Bank PLC,bank,fy2025_accounts,1,ONEBANKPLC_2025_FY_annual-report_consolidated_ce80ecb1.pdf,2026-12-21T10:24:42Z
 ONEBANKPLC,One Bank PLC,bank,pillar3_2025,1,ONEBANKPLC_2025_FY_basel-pillar3_combined_e855ebe6.pdf,2026-12-21T10:24:42Z
 ONEBANKPLC,One Bank PLC,bank,q3_2026_fs,1,ONEBANKPLC_2026_Q3_fin-statements_unspecified_82b97fee.pdf,2026-12-21T10:24:42Z
+PHOENIXFIN,Phoenix Finance and Investments Ltd,nbfi,fy2024_accounts,1,PHOENIXFIN_2024_FY_annual-report_unspecified_7a3eda83.pdf,2026-12-21T10:46:02Z
+PHOENIXFIN,Phoenix Finance and Investments Ltd,nbfi,fy2025_accounts,1,PHOENIXFIN_2025_FY_annual-report_unspecified_1a5c557d.pdf,2026-12-21T10:46:02Z
+PHOENIXFIN,Phoenix Finance and Investments Ltd,nbfi,pillar3_2025,0,,2026-12-21T10:46:02Z
+PHOENIXFIN,Phoenix Finance and Investments Ltd,nbfi,q3_2026_fs,0,,2026-12-21T10:46:02Z
+PLFSL,Peoples Leasing and Fin. Services Ltd,nbfi,fy2024_accounts,1,PLFSL_2024_FY_annual-report_unspecified_1627a96d.pdf PLFSL_2024_FY_fin-statements_unspecified_79e58db2.pdf,2026-12-21T10:46:02Z
+PLFSL,Peoples Leasing and Fin. Services Ltd,nbfi,fy2025_accounts,1,PLFSL_2025_FY_annual-report_unspecified_74cd4284.pdf PLFSL_2025_FY_fin-statements_unspecified_447afff1.pdf,2026-12-21T10:46:02Z
+PLFSL,Peoples Leasing and Fin. Services Ltd,nbfi,pillar3_2025,0,,2026-12-21T10:46:02Z
+PLFSL,Peoples Leasing and Fin. Services Ltd,nbfi,q3_2026_fs,1,PLFSL_2026_Q3_fin-statements_unspecified_e737003d.pdf,2026-12-21T10:46:02Z
 PREMIERBAN,The Premier Bank PLC,bank,fy2024_accounts,0,,2026-12-21T10:24:42Z
 PREMIERBAN,The Premier Bank PLC,bank,fy2025_accounts,0,,2026-12-21T10:24:42Z
 PREMIERBAN,The Premier Bank PLC,bank,pillar3_2025,0,,2026-12-21T10:24:42Z
 PREMIERBAN,The Premier Bank PLC,bank,q3_2026_fs,0,,2026-12-21T10:24:42Z
+PREMIERLEA,Premier Leasing & Finance Limited,nbfi,fy2024_accounts,1,PREMIERLEA_2024_FY_annual-report_combined_d773b1e4.pdf PREMIERLEA_2024_FY_annual-report_unspecified_df3f41ec.pdf PREMIERLEA_2024_FY_fin-statements_combined_4190f599.pdf,2026-12-21T10:46:02Z
+PREMIERLEA,Premier Leasing & Finance Limited,nbfi,fy2025_accounts,1,PREMIERLEA_2025_FY_annual-report_combined_32f6e032.pdf PREMIERLEA_2025_FY_fin-statements_unspecified_3d39c742.pdf,2026-12-21T10:46:02Z
+PREMIERLEA,Premier Leasing & Finance Limited,nbfi,pillar3_2025,0,,2026-12-21T10:46:02Z
+PREMIERLEA,Premier Leasing & Finance Limited,nbfi,q3_2026_fs,1,PREMIERLEA_2026_Q3_fin-statements_unspecified_bdd1085f.pdf,2026-12-21T10:46:02Z
 PRIMEBANK,Prime Bank PLC,bank,fy2024_accounts,0,,2026-12-21T05:32:22Z
 PRIMEBANK,Prime Bank PLC,bank,fy2025_accounts,1,PRIMEBANK_2025_FY_fin-statements_unspecified_466e157c.pdf,2026-12-21T05:32:22Z
 PRIMEBANK,Prime Bank PLC,bank,pillar3_2025,1,PRIMEBANK_2025_FY_basel-pillar3_combined_30aa4fcb.pdf,2026-12-21T05:32:22Z
 PRIMEBANK,Prime Bank PLC,bank,q3_2026_fs,1,PRIMEBANK_2026_Q3_fin-statements_unspecified_c8ee665d.pdf,2026-12-21T05:32:22Z
-PRIMEFIN,Prime Finance & Investment Ltd,nbfi,fy2024_accounts,0,,2026-12-21T09:01:16Z
-PRIMEFIN,Prime Finance & Investment Ltd,nbfi,fy2025_accounts,0,,2026-12-21T09:01:16Z
-PRIMEFIN,Prime Finance & Investment Ltd,nbfi,pillar3_2025,0,,2026-12-21T09:01:16Z
-PRIMEFIN,Prime Finance & Investment Ltd,nbfi,q3_2026_fs,0,,2026-12-21T09:01:16Z
+PRIMEFIN,Prime Finance & Investment Ltd,nbfi,fy2024_accounts,0,,2026-12-21T10:46:02Z
+PRIMEFIN,Prime Finance & Investment Ltd,nbfi,fy2025_accounts,0,,2026-12-21T10:46:02Z
+PRIMEFIN,Prime Finance & Investment Ltd,nbfi,pillar3_2025,0,,2026-12-21T10:46:02Z
+PRIMEFIN,Prime Finance & Investment Ltd,nbfi,q3_2026_fs,0,,2026-12-21T10:46:02Z
 PUBALIBANK,Pubali Bank PLC,bank,fy2024_accounts,0,,2026-12-21T09:41:51Z
 PUBALIBANK,Pubali Bank PLC,bank,fy2025_accounts,0,,2026-12-21T09:41:51Z
 PUBALIBANK,Pubali Bank PLC,bank,pillar3_2025,0,,2026-12-21T09:41:51Z
@@ -183,10 +219,10 @@ UNIONBANK,Union Bank PLC,bank,fy2024_accounts,0,,2026-12-21T10:24:42Z
 UNIONBANK,Union Bank PLC,bank,fy2025_accounts,0,,2026-12-21T10:24:42Z
 UNIONBANK,Union Bank PLC,bank,pillar3_2025,0,,2026-12-21T10:24:42Z
 UNIONBANK,Union Bank PLC,bank,q3_2026_fs,0,,2026-12-21T10:24:42Z
-UNIONCAP,Union Capital Limited,nbfi,fy2024_accounts,1,UNIONCAP_2024_FY_annual-report_consolidated_ff01a202.pdf,2026-12-21T09:01:16Z
-UNIONCAP,Union Capital Limited,nbfi,fy2025_accounts,1,UNIONCAP_2025_FY_annual-report_consolidated_f8caf855.pdf,2026-12-21T09:01:16Z
-UNIONCAP,Union Capital Limited,nbfi,pillar3_2025,0,,2026-12-21T09:01:16Z
-UNIONCAP,Union Capital Limited,nbfi,q3_2026_fs,1,UNIONCAP_2026_Q3_fin-statements_unspecified_89738382.pdf,2026-12-21T09:01:16Z
+UNIONCAP,Union Capital Limited,nbfi,fy2024_accounts,1,UNIONCAP_2024_FY_annual-report_consolidated_ff01a202.pdf,2026-12-21T10:46:02Z
+UNIONCAP,Union Capital Limited,nbfi,fy2025_accounts,1,UNIONCAP_2025_FY_annual-report_consolidated_f8caf855.pdf,2026-12-21T10:46:02Z
+UNIONCAP,Union Capital Limited,nbfi,pillar3_2025,0,,2026-12-21T10:46:02Z
+UNIONCAP,Union Capital Limited,nbfi,q3_2026_fs,1,UNIONCAP_2026_Q3_fin-statements_unspecified_89738382.pdf,2026-12-21T10:46:02Z
 UNITEDFIN,United Finance PLC,nbfi,fy2024_accounts,1,UNITEDFIN_2024_FY_annual-report_unspecified_2ce4ee3a.pdf UNITEDFIN_2024_FY_fin-statements_unspecified_3544973a.pdf,2026-12-21T05:32:22Z
 UNITEDFIN,United Finance PLC,nbfi,fy2025_accounts,1,UNITEDFIN_2025_FY_annual-report_unspecified_ae674f8d.pdf UNITEDFIN_2025_FY_fin-statements_unspecified_df5c9584.pdf,2026-12-21T05:32:22Z
 UNITEDFIN,United Finance PLC,nbfi,pillar3_2025,1,UNITEDFIN_2025_FY_basel-pillar3_combined_d797255a.pdf,2026-12-21T05:32:22Z
@@ -195,7 +231,7 @@ UTTARABANK,Uttara Bank PLC,bank,fy2024_accounts,0,,2026-12-21T09:41:51Z
 UTTARABANK,Uttara Bank PLC,bank,fy2025_accounts,0,,2026-12-21T09:41:51Z
 UTTARABANK,Uttara Bank PLC,bank,pillar3_2025,0,,2026-12-21T09:41:51Z
 UTTARABANK,Uttara Bank PLC,bank,q3_2026_fs,0,,2026-12-21T09:41:51Z
-UTTARAFIN,Uttara Finance and Investments Limited,nbfi,fy2024_accounts,0,,2026-12-21T09:01:16Z
-UTTARAFIN,Uttara Finance and Investments Limited,nbfi,fy2025_accounts,0,,2026-12-21T09:01:16Z
-UTTARAFIN,Uttara Finance and Investments Limited,nbfi,pillar3_2025,0,,2026-12-21T09:01:16Z
-UTTARAFIN,Uttara Finance and Investments Limited,nbfi,q3_2026_fs,0,,2026-12-21T09:01:16Z
+UTTARAFIN,Uttara Finance and Investments Limited,nbfi,fy2024_accounts,0,,2026-12-21T10:46:02Z
+UTTARAFIN,Uttara Finance and Investments Limited,nbfi,fy2025_accounts,0,,2026-12-21T10:46:02Z
+UTTARAFIN,Uttara Finance and Investments Limited,nbfi,pillar3_2025,0,,2026-12-21T10:46:02Z
+UTTARAFIN,Uttara Finance and Investments Limited,nbfi,q3_2026_fs,0,,2026-12-21T10:46:02Z
