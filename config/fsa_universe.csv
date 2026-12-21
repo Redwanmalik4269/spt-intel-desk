@@ -5,11 +5,11 @@ IPDC,IPDC Finance PLC,nbfi,DSE,,,,,,1,1,
 DBH,DBH Finance PLC,nbfi,DSE,,,,,,1,1,
 LANKABAFIN,LankaBangla Finance PLC,nbfi,DSE,,,,,,1,1,
 NHFIL,National Housing Finance PLC,nbfi,DSE,,,,,,1,1,
-UNITEDFIN,United Finance PLC,nbfi,DSE,,,,,,1,1,
-BDFINANCE,Bangladesh Finance PLC,nbfi,DSE,,,,,,,1,
-UTTARAFIN,Uttara Finance and Investments Limited,nbfi,DSE,,,,,,,1,
-ISLAMICFIN,Islamic Finance & Investment PLC,nbfi,DSE,,,,,,,1,
-UNIONCAP,Union Capital Limited,nbfi,DSE,,,,,,,1,
+UNITEDFIN,United Finance PLC,nbfi,DSE,,,https://www.ufplc.com/en/Home/FinancialReports,https://www.ufplc.com/en/Home/PriceSensitiveInfo,,1,1,
+BDFINANCE,Bangladesh Finance PLC,nbfi,DSE,,,,https://www.bd.finance/mi-psi-and-notices,,,1,
+UTTARAFIN,Uttara Finance and Investments Limited,nbfi,DSE,,,,http://www.uttarafinance.com/psi,,,1,
+ISLAMICFIN,Islamic Finance & Investment PLC,nbfi,DSE,,,,https://www.ifilbd.com/investor-relations/Price-Sensitive-Information-PSI,,,1,
+UNIONCAP,Union Capital Limited,nbfi,DSE,,,,https://www.unicap-bd.com/stackholders-information/psi-notice/,,,1,
 MIDASFIN,MIDAS Financing PLC,nbfi,DSE,,,,,,,1,
 PRIMEFIN,Prime Finance & Investment Ltd,nbfi,DSE,,,,,,,1,
 PHOENIXFIN,Phoenix Finance and Investments Ltd,nbfi,DSE,,,,,,,1,
@@ -23,18 +23,18 @@ FAREASTFIN,Fareast Finance & Investment Limited,nbfi,DSE,,,,,,,1,
 FASFIN,FAS Finance & Investment Limited,nbfi,DSE,,,,,,,1,
 ILFSL,International Leasing & Financial Services Limited,nbfi,DSE,,,,,,,1,
 BRACBANK,BRAC Bank PLC,bank,DSE,,,,,,1,1,
-PUBALIBANK,Pubali Bank PLC,bank,DSE,,,,,,,1,
+PUBALIBANK,Pubali Bank PLC,bank,DSE,,,http://www.pubalibangla.com/FinancialReportAnnualReport,http://www.pubalibangla.com/PriceSensitiveInformation,,,1,
 CITYBANK,City Bank PLC,bank,DSE,,,,,,1,1,
 DUTCHBANGL,Dutch-Bangla Bank PLC,bank,DSE,,,,,,1,1,
 PRIMEBANK,Prime Bank PLC,bank,DSE,,,,,,1,1,
 EBL,Eastern Bank PLC,bank,DSE,,,,,,1,1,
 ISLAMIBANK,Islami Bank Bangladesh PLC,bank,DSE,,,,,,,1,
 UTTARABANK,Uttara Bank PLC,bank,DSE,,,,,,,1,
-BANKASIA,Bank Asia PLC,bank,DSE,,,,,,,1,
+BANKASIA,Bank Asia PLC,bank,DSE,,,,https://www.bankasia-bd.com/other/psi,,,1,
 JAMUNABANK,Jamuna Bank PLC,bank,DSE,,,,,,,1,
-SHAHJABANK,Shahjalal Islami Bank PLC,bank,DSE,,,,,,,1,
+SHAHJABANK,Shahjalal Islami Bank PLC,bank,DSE,,,,https://sjibplc.com/psi.php,,,1,
 UCB,United Commercial Bank PLC,bank,DSE,,,,,,,1,
-NCCBANK,National Credit and Commerce Bank PLC,bank,DSE,,,,,,,1,
+NCCBANK,National Credit and Commerce Bank PLC,bank,DSE,,,http://www.nccbank.com.bd/index.php/nccbfinancialreports,,,,1,
 ALARABANK,Al-Arafah Islami Bank PLC,bank,DSE,,,,,,,1,
 SOUTHEASTB,Southeast Bank PLC,bank,DSE,,,,,,,1,
 RUPALIBANK,Rupali Bank PLC,bank,DSE,,,,,,,1,
@@ -49,12 +49,335 @@ PREMIERBAN,The Premier Bank PLC,bank,DSE,,,,,,,1,
 MERCANBANK,Mercantile Bank PLC,bank,DSE,,,,,,,1,
 NRBCBANK,NRBC Bank PLC,bank,DSE,,,,,,,1,
 SBACBANK,SBAC Bank PLC,bank,DSE,,,,,,,1,
-STANDBANKL,Standard Islami Bank PLC,bank,DSE,,,,,,,1,
+STANDBANKL,Standard Islami Bank PLC,bank,DSE,,,https://www.standardbankbd.com/FinancialReports.php,https://www.standardbankbd.com/PriceSensitiveInformation.php,,,1,
 NRBBANK,NRB Bank PLC,bank,DSE,,,,,,,1,
 ABBANK,AB Bank PLC,bank,DSE,,,,,,,1,
 ICBIBANK,ICB Islamic Bank Limited,bank,DSE,,,,,,,1,
-EXIMBANK,Export Import (Exim) Bank of Bangladesh PLC,bank,DSE,,,,,,,1,Named in the 2025 Islamic bank merger; check listing and website status
+EXIMBANK,Export Import (Exim) Bank of Bangladesh PLC,bank,DSE,,,,http://www.eximbankbd.com/governance/psi,,,1,Named in the 2025 Islamic bank merger; check listing and website status
 FIRSTSBANK,First Security Islami Bank PLC,bank,DSE,,,,,,,1,Named in the 2025 Islamic bank merger; check listing and website status
-SIBL,Social Islami Bank PLC,bank,DSE,,,,,,,1,Named in the 2025 Islamic bank merger; check listing and website status
+SIBL,Social Islami Bank PLC,bank,DSE,,,https://www.siblbd.com/about/financialreports#Quarterly,,,,1,Named in the 2025 Islamic bank merger; check listing and website status
 UNIONBANK,Union Bank PLC,bank,DSE,,,,,,,1,Named in the 2025 Islamic bank merger; check listing and website status
-GIB,Global Islami Bank PLC,bank,DSE,,,,,,,1,Named in the 2025 Islamic bank merger; check listing and website status
+GIB,Global Islami Bank PLC,bank,DSE,,,,https://www.globalislamibankbd.com/general-psi/,,,1,Named in the 2025 Islamic bank merger; check listing and website status
+1JANATAMF,1JANATAMF 3.20 ▬ 0.00 0.00 % ·,bank,DSE,,,http://www.racebd.com/index.php?menu=FinancialReport&Fund=jb11mf,,,,1,added from DSE sector list
+1STPRIMFMF,1STPRIMFMF 33.40 ▼ − 0.10 − 0.30 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+AAMRANET,AAMRANET 20.50 ▼ − 0.10 − 0.49 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+ABB1STMF,ABB1STMF 3.30 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+ACFL,ACFL 24.70 ▬ 0.00 0.00 % ·,bank,DSE,,,,https://www.amancotton.com/psi-for-q3-march-2025/,,,1,added from DSE sector list
+ACI,ACI 166.90 ▲ + 0.30 + 0.18 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+ACIFORMULA,ACIFORMULA 132.70 ▼ − 0.20 − 0.15 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+ACMELAB,ACMELAB 76.80 ▼ − 0.20 − 0.26 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+ACMEPL,ACMEPL 23.40 ▲ + 0.40 + 1.74 % ·,bank,DSE,,,,https://acmepesticides.com/apl-psi-by-year/,,,1,added from DSE sector list
+ACTIVEFINE,ACTIVEFINE 4.40 ▲ + 0.10 + 2.33 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+ADNTEL,ADNTEL 61.10 ▲ + 0.10 + 0.16 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+ADVENT,ADVENT 13.60 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+AFCAGRO,AFCAGRO 5.90 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+AFTABAUTO,AFTABAUTO 25.50 ▲ + 0.30 + 1.19 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+AGNISYSL,AGNISYSL 28.40 ▲ + 0.20 + 0.71 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+AGRANINS,AGRANINS 38.30 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+AIBL1STIMF,AIBL1STIMF 7.40 ▼ − 0.20 − 2.63 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+AIL,AIL 24.60 ▼ − 0.20 − 0.81 % ·,bank,DSE,,,,https://ail.com.bd/2025/06/18/price-sensitive-information-psi-q3-period-ended-march-31-2025/,,,1,added from DSE sector list
+AL-HAJTEX,AL-HAJTEX 86.30 ▲ + 0.60 + 0.70 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+ALIF,ALIF 4.30 ▬ 0.00 0.00 % ·,bank,DSE,,,,https://amcl.com.bd/2025/06/18/price-sensitive-information-psi-period-ended-march-31-2025/,,,1,added from DSE sector list
+ALLTEX,ALLTEX 34.70 ▲ + 0.90 + 2.66 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+AMANFEED,AMANFEED 28.40 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+AMBEEPHA,AMBEEPHA 690.10 ▼ − 7.90 − 1.13 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+AMCL(PRAN),AMCL(PRAN) 211.00 ▲ + 3.60 + 1.74 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+ANLIMAYARN,ANLIMAYARN 30.30 ▲ + 1.30 + 4.48 % ·,bank,DSE,,,https://anlima.com/financialreport.html,,,,1,added from DSE sector list
+ANWARGALV,ANWARGALV 105.20 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+AOL,AOL 14.20 ▲ + 0.10 + 0.71 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+APEXFOODS,APEXFOODS 405.00 ▲ + 4.10 + 1.02 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+APEXFOOT,APEXFOOT 163.20 ▼ − 0.90 − 0.55 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+APEXSPINN,APEXSPINN 436.00 ▼ − 7.80 − 1.76 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+APEXTANRY,APEXTANRY 83.70 ▲ + 1.90 + 2.32 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+APOLOISPAT,APOLOISPAT 2.10 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+ARAMIT,ARAMIT 168.00 ▲ + 4.20 + 2.56 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+ARAMITCEM,ARAMITCEM 9.40 ▲ + 0.10 + 1.08 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+ARGONDENIM,ARGONDENIM 23.90 ▲ + 0.20 + 0.84 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+ASIAINS,ASIAINS 63.00 ▲ + 2.30 + 3.79 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+ASIAPACINS,ASIAPACINS 56.60 ▲ + 0.40 + 0.71 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+ASIATICLAB,ASIATICLAB 127.70 ▲ + 0.90 + 0.71 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+ATLASBANG,ATLASBANG 68.00 ▼ − 0.10 − 0.15 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+AZIZPIPES,AZIZPIPES 90.00 ▲ + 0.40 + 0.45 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+BANGAS,BANGAS 131.90 ▲ + 3.40 + 2.65 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+BANKASI1PB,"BANKASI1PB 5,350.00 ▲ + 175.00 + 3.38 % ·",bank,DSE,,,,,,,1,added from DSE sector list
+BARKAPOWER,BARKAPOWER 10.90 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+BATASHOE,BATASHOE 906.90 ▲ + 2.80 + 0.31 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+BATBC,BATBC 178.20 ▼ − 0.10 − 0.06 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+BBS,BBS 8.80 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+BBSCABLES,BBSCABLES 18.20 ▲ + 0.40 + 2.25 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+BDAUTOCA,BDAUTOCA 213.30 ▼ − 0.80 − 0.37 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+BDCOM,BDCOM 31.60 ▲ + 0.30 + 0.96 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+BDLAMPS,BDLAMPS 204.40 ▲ + 5.00 + 2.51 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+BDTHAI,BDTHAI 10.70 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+BDTHAIFOOD,BDTHAIFOOD 21.30 ▲ + 0.50 + 2.40 % ·,bank,DSE,,,,http://btfbl.com/psi.html,,,1,added from DSE sector list
+BDWELDING,BDWELDING 11.10 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+BEACHHATCH,BEACHHATCH 22.40 ▲ + 0.10 + 0.45 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+BEACONPHAR,BEACONPHAR 93.40 ▲ + 0.30 + 0.32 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+BENGALWTL,BENGALWTL 26.30 ▲ + 0.20 + 0.77 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+BERGERPBL,"BERGERPBL 1,514.90 ▼ − 3.00 − 0.20 % ·",bank,DSE,,,,,,,1,added from DSE sector list
+BESTHLDNG,BESTHLDNG 16.40 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+BEXGSUKUK,BEXGSUKUK 82.50 ▼ − 1.50 − 1.79 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+BEXIMCO,BEXIMCO 24.20 ▲ + 0.40 + 1.68 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+BGIC,BGIC 43.50 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+BNIPLC,BNIPLC 169.00 ▼ − 0.90 − 0.53 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+BPML,BPML 24.00 ▲ + 0.20 + 0.84 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+BPPL,BPPL 22.90 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+BSC,BSC 107.50 ▲ + 0.20 + 0.19 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+BSCPLC,BSCPLC 139.00 ▲ + 1.30 + 0.94 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+BSRMLTD,BSRMLTD 99.80 ▼ − 0.20 − 0.20 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+BSRMSTEEL,BSRMSTEEL 94.90 ▲ + 0.70 + 0.74 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+BXPHARMA,BXPHARMA 138.80 ▲ + 1.20 + 0.87 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+CAPITECGBF,CAPITECGBF 8.50 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+CAPMIBBLMF,CAPMIBBLMF 11.60 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+CENTRALINS,CENTRALINS 63.30 ▲ + 1.60 + 2.59 % ·,bank,DSE,,,,https://cicl-bd.com/psi/,,,1,added from DSE sector list
+CENTRALPHL,CENTRALPHL 8.20 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+CITYGENINS,CITYGENINS 139.00 ▼ − 0.80 − 0.57 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+CLICL,CLICL 45.00 ▼ − 0.40 − 0.88 % ·,bank,DSE,,,,https://www.charteredlifebd.com/PSI.aspx,,,1,added from DSE sector list
+CNATEX,CNATEX 2.30 ▲ + 0.10 + 4.55 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+CONFIDCEM,CONFIDCEM 62.90 ▲ + 0.20 + 0.32 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+CONTININS,CONTININS 38.10 ▬ 0.00 0.00 % ·,bank,DSE,,,https://www.cilbd.com/financialstatements.html,https://www.cilbd.com/PriceSensitive.html,,,1,added from DSE sector list
+COPPERTECH,COPPERTECH 25.20 ▼ − 0.20 − 0.79 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+CROWNCEMNT,CROWNCEMNT 62.30 ▲ + 0.30 + 0.48 % ·,bank,DSE,,,,https://crowncement.com/crown-downloads-category/price-sensitive-information-psi/,,,1,added from DSE sector list
+CRYSTALINS,CRYSTALINS 76.70 ▼ − 0.20 − 0.26 % ·,bank,DSE,,,https://www.ciplcbd.com/FinancialReport/,,,,1,added from DSE sector list
+CVOPRL,CVOPRL 135.00 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+DACCADYE,DACCADYE 14.40 ▲ + 0.20 + 1.41 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+DAFODILCOM,DAFODILCOM 184.80 ▼ − 0.60 − 0.32 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+DBH1STMF,DBH1STMF 5.20 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+DELTALIFE,DELTALIFE 74.20 ▲ + 0.30 + 0.41 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+DELTASPINN,DELTASPINN 7.30 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+DESCO,DESCO 24.40 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+DESHBANDHU,DESHBANDHU 13.40 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+DGIC,DGIC 39.50 ▲ + 0.30 + 0.77 % ·,bank,DSE,,,,https://deshinsurancebd.site/psi/,,,1,added from DSE sector list
+DHAKAINS,DHAKAINS 47.50 ▲ + 0.50 + 1.06 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+DOMINAGE,DOMINAGE 84.00 ▲ + 0.50 + 0.60 % ·,bank,DSE,,,,https://www.dominage.net/psi/,,,1,added from DSE sector list
+DOREENPWR,DOREENPWR 41.30 ▼ − 0.20 − 0.48 % ·,bank,DSE,,,,http://www.doreenpower.com/#PRICESENSITIVEINFOa,,,1,added from DSE sector list
+DSHGARME,DSHGARME 126.70 ▲ + 2.60 + 2.10 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+DSSL,DSSL 9.70 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+DULAMIACOT,DULAMIACOT 189.80 ▲ + 4.40 + 2.37 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+EASTERNINS,EASTERNINS 66.10 ▲ + 0.20 + 0.30 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+EASTLAND,EASTLAND 31.00 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+EASTRNLUB,"EASTRNLUB 1,417.00 ▲ + 2.30 + 0.16 % ·",bank,DSE,,,,,,,1,added from DSE sector list
+EBL1STMF,EBL1STMF 4.10 ▲ + 0.10 + 2.50 % ·,bank,DSE,,,http://www.racebd.com/index.php?menu=FinancialReport&Fund=eb11mf,,,,1,added from DSE sector list
+EBLNRBMF,EBLNRBMF 3.10 ▬ 0.00 0.00 % ·,bank,DSE,,,http://www.racebd.com/index.php?menu=FinancialReport&Fund=eb1nrbmf,,,,1,added from DSE sector list
+EGEN,EGEN 22.80 ▲ + 0.20 + 0.88 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+EHL,EHL 79.60 ▲ + 0.20 + 0.25 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+EIL,EIL 39.90 ▼ − 0.10 − 0.25 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+EMERALDOIL,EMERALDOIL 26.00 ▼ − 0.10 − 0.38 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+ENVOYTEX,ENVOYTEX 90.00 ▲ + 0.40 + 0.45 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+EPGL,EPGL 16.70 ▼ − 0.10 − 0.60 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+ESQUIRENIT,ESQUIRENIT 23.50 ▲ + 0.70 + 3.07 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+ETL,ETL 12.60 ▲ + 0.20 + 1.61 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+EXIM1STMF,EXIM1STMF 6.20 ▲ + 0.30 + 5.08 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+FAMILYTEX,FAMILYTEX 1.80 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+FARCHEM,FARCHEM 18.40 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+FAREASTLIF,FAREASTLIF 16.20 ▲ + 0.10 + 0.62 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+FBFIF,FBFIF 3.10 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+FEDERALINS,FEDERALINS 28.50 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+FEKDIL,FEKDIL 21.30 ▲ + 0.20 + 0.95 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+FINEFOODS,FINEFOODS 465.00 ▲ + 5.20 + 1.13 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+FORTUNE,FORTUNE 13.20 ▲ + 0.10 + 0.76 % ·,bank,DSE,,,,http://www.fortuneshoesbd.com/psi/,,,1,added from DSE sector list
+FUWANGCER,FUWANGCER 11.20 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+FUWANGFOOD,FUWANGFOOD 8.10 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+GBBPOWER,GBBPOWER 13.30 ▲ + 0.20 + 1.53 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+GEMINISEA,GEMINISEA 87.80 ▲ + 0.80 + 0.92 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+GENEXIL,GENEXIL 34.60 ▲ + 0.30 + 0.87 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+GENNEXT,GENNEXT 2.30 ▲ + 0.10 + 4.55 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+GHAIL,GHAIL 12.30 ▼ − 0.10 − 0.81 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+GHCL,GHCL 18.80 ▲ + 0.20 + 1.08 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+GLDNJMF,GLDNJMF 13.00 ▲ + 0.30 + 2.36 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+GLOBALINS,GLOBALINS 45.50 ▲ + 0.30 + 0.66 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+GOLDENSON,GOLDENSON 8.90 ▲ + 0.10 + 1.14 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+GP,GP 231.00 ▼ − 0.70 − 0.30 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+GPHISPAT,GPHISPAT 16.20 ▲ + 0.10 + 0.62 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+GQBALLPEN,GQBALLPEN 703.00 ▲ + 49.00 + 7.49 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+GRAMEENS2,GRAMEENS2 12.10 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+GREENDELMF,GREENDELMF 5.30 ▲ + 0.10 + 1.92 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+GREENDELT,GREENDELT 62.70 ▲ + 0.10 + 0.16 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+HAKKANIPUL,HAKKANIPUL 64.50 ▼ − 0.10 − 0.15 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+HAMI,HAMI 142.00 ▲ + 5.80 + 4.26 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+HEIDELBCEM,HEIDELBCEM 193.70 ▬ 0.00 0.00 % ·,bank,DSE,,,,https://heidelbergcementbd.com/price-sensitive-information-psi,,,1,added from DSE sector list
+HFL,HFL 9.90 ▲ + 0.20 + 2.06 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+HRTEX,HRTEX 19.00 ▲ + 0.30 + 1.60 % ·,bank,DSE,,,,http://www.pride-grp.com/hrt/pricesensitive.php,,,1,added from DSE sector list
+HWAWELLTEX,HWAWELLTEX 92.30 ▲ + 5.30 + 6.09 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+IBNSINA,IBNSINA 305.00 ▼ − 0.50 − 0.16 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+IBP,IBP 13.50 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+ICB3RDNRB,ICB3RDNRB 6.20 ▲ + 0.10 + 1.64 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+ICBAGRANI1,ICBAGRANI1 8.70 ▲ + 0.10 + 1.16 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+ICBAMCL2ND,ICBAMCL2ND 12.70 ▼ − 0.10 − 0.78 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+ICBEPMF1S1,ICBEPMF1S1 6.80 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+ICBSONALI1,ICBSONALI1 7.10 ▲ + 0.10 + 1.43 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+ICICL,ICICL 40.80 ▼ − 0.90 − 2.16 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+IFADAUTOS,IFADAUTOS 23.60 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+IFIC1STMF,IFIC1STMF 3.70 ▬ 0.00 0.00 % ·,bank,DSE,,,http://www.racebd.com/index.php?menu=FinancialReport&Fund=ific1mf,,,,1,added from DSE sector list
+IFILISLMF1,IFILISLMF1 6.20 ▼ − 0.20 − 3.13 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+INDEXAGRO,INDEXAGRO 67.20 ▲ + 0.90 + 1.36 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+INTECH,INTECH 23.30 ▲ + 0.10 + 0.43 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+INTRACO,INTRACO 25.30 ▲ + 0.10 + 0.40 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+ISLAMIINS,ISLAMIINS 64.60 ▼ − 1.10 − 1.67 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+ISNLTD,ISNLTD 40.80 ▲ + 0.50 + 1.24 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+ITC,ITC 57.80 ▲ + 0.80 + 1.40 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+JAMUNAOIL,JAMUNAOIL 159.00 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+JANATAINS,JANATAINS 40.00 ▼ − 0.20 − 0.50 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+JHRML,JHRML 39.30 ▼ − 0.30 − 0.76 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+KARNAPHULI,KARNAPHULI 58.20 ▼ − 1.20 − 2.02 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+KAY&QUE,KAY&QUE 375.00 ▲ + 4.70 + 1.27 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+KBPPWBIL,KBPPWBIL 30.00 ▲ + 0.20 + 0.67 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+KDSALTD,KDSALTD 47.80 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+KEYACOSMET,KEYACOSMET 4.10 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+KOHINOOR,KOHINOOR 455.40 ▼ − 0.40 − 0.09 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+KPCL,KPCL 10.40 ▬ 0.00 0.00 % ·,bank,DSE,,,https://www.khulnapower.com/annual-audited-financial-statements/           Quarterly financial statements: https://www.khulnapower.com/quarterly-reports/,,,,1,added from DSE sector list
+KPPL,KPPL 14.50 ▲ + 0.20 + 1.40 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+KTL,KTL 17.90 ▲ + 0.20 + 1.13 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+LEGACYFOOT,LEGACYFOOT 63.20 ▲ + 0.10 + 0.16 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+LHB,LHB 49.80 ▲ + 0.10 + 0.20 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+LIBRAINFU,LIBRAINFU 580.50 ▲ + 4.40 + 0.76 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+LINDEBD,LINDEBD 626.20 ▼ − 3.70 − 0.59 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+LOVELLO,LOVELLO 47.30 ▲ + 0.20 + 0.42 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+LRBDL,LRBDL 13.40 ▲ + 0.10 + 0.75 % ·,bank,DSE,,,,https://lub-rref.com/psi,,,1,added from DSE sector list
+LRGLOBMF1,LRGLOBMF1 4.20 ▲ + 0.10 + 2.44 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+MAGURAPLEX,MAGURAPLEX 72.20 ▲ + 0.90 + 1.26 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+MAKSONSPIN,MAKSONSPIN 4.60 ▲ + 0.10 + 2.22 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+MALEKSPIN,MALEKSPIN 80.20 ▲ + 1.10 + 1.39 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+MARICO,"MARICO 2,544.00 ▼ − 1.80 − 0.07 % ·",bank,DSE,,,,,,,1,added from DSE sector list
+MATINSPINN,MATINSPINN 203.30 ▲ + 0.40 + 0.20 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+MBL1STMF,MBL1STMF 7.70 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+MEGCONMILK,MEGCONMILK 33.50 ▲ + 0.20 + 0.60 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+MEGHNACEM,MEGHNACEM 30.00 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+MEGHNAINS,MEGHNAINS 35.50 ▲ + 0.10 + 0.28 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+MEGHNALIFE,MEGHNALIFE 52.80 ▼ − 0.20 − 0.38 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+MEGHNAPET,MEGHNAPET 75.20 ▲ + 0.20 + 0.27 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+MERCINS,MERCINS 43.70 ▼ − 0.30 − 0.68 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+METROSPIN,METROSPIN 8.80 ▲ + 0.10 + 1.15 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+MHSML,MHSML 18.40 ▲ + 0.20 + 1.10 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+MIRACLEIND,MIRACLEIND 30.70 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+MIRAKHTER,MIRAKHTER 27.20 ▲ + 0.30 + 1.12 % ·,bank,DSE,,,http://Financial Reports - Mir Akhter Hossain Limited,https://mirakhter.com/investors/psi/,,,1,added from DSE sector list
+MITHUNKNIT,MITHUNKNIT 16.90 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+MJLBD,MJLBD 86.00 ▲ + 0.30 + 0.35 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+MLDYEING,MLDYEING 12.40 ▲ + 0.10 + 0.81 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+MONNOCERA,MONNOCERA 67.70 ▼ − 0.20 − 0.29 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+MONNOFABR,MONNOFABR 17.90 ▼ − 0.10 − 0.56 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+MONOSPOOL,MONOSPOOL 101.80 ▲ + 0.60 + 0.59 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+MPETROLEUM,MPETROLEUM 200.00 ▼ − 0.90 − 0.45 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+NAHEEACP,NAHEEACP 37.00 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+NATLIFEINS,NATLIFEINS 101.10 ▼ − 1.10 − 1.08 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+NAVANACNG,NAVANACNG 21.70 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+NAVANAPHAR,NAVANAPHAR 60.60 ▼ − 0.10 − 0.16 % ·,bank,DSE,,,,https://navanapharma.com/page/psi,,,1,added from DSE sector list
+NCCBLMF1,NCCBLMF1 6.50 ▲ + 0.10 + 1.56 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+NEWLINE,NEWLINE 4.50 ▲ + 0.10 + 2.27 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+NFML,NFML 14.60 ▲ + 0.20 + 1.39 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+NITOLINS,NITOLINS 57.40 ▼ − 0.20 − 0.35 % ·,bank,DSE,,,,https://www.nitolinsurance.com/principle-of-disclosure-of-material-information-and-psi,,,1,added from DSE sector list
+NORTHRNINS,NORTHRNINS 38.40 ▼ − 0.30 − 0.78 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+NPOLYMER,NPOLYMER 29.80 ▬ 0.00 0.00 % ·,bank,DSE,,,,http://www.nationalpolymer.net/view/investorrelations/price-sensitive-information-psi,,,1,added from DSE sector list
+NTC,NTC 142.40 ▼ − 3.70 − 2.53 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+NTLTUBES,NTLTUBES 58.40 ▲ + 0.10 + 0.17 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+NURANI,NURANI 2.60 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+OAL,OAL 5.90 ▬ 0.00 0.00 % ·,bank,DSE,,,,https://olympicaccessoriesbd.com/Details/page/Investor-Relations/PSI,,,1,added from DSE sector list
+OIMEX,OIMEX 15.40 ▲ + 0.10 + 0.65 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+OLYMPIC,OLYMPIC 140.70 ▼ − 1.40 − 0.99 % ·,bank,DSE,,,,https://www.olympicbd.com/investors/psi-mi,,,1,added from DSE sector list
+ORIONINFU,ORIONINFU 183.60 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+ORIONPHARM,ORIONPHARM 23.80 ▬ 0.00 0.00 % ·,bank,DSE,,,,https://www.orionpharmabd.com/investor/pricesensitiveinformation,,,1,added from DSE sector list
+PADMAOIL,PADMAOIL 181.50 ▼ − 0.90 − 0.49 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+PARAMOUNT,PARAMOUNT 65.20 ▼ − 0.10 − 0.15 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+PBLPBOND,"PBLPBOND 5,900.00 ▲ + 200.00 + 3.51 % ·",bank,DSE,,,,,,,1,added from DSE sector list
+PDL,PDL 4.60 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+PENINSULA,PENINSULA 20.60 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+PEOPLESINS,PEOPLESINS 64.00 ▲ + 0.10 + 0.16 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+PF1STMF,PF1STMF 10.10 ▲ + 0.10 + 1.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+PHARMAID,PHARMAID 478.30 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+PHENIXINS,PHENIXINS 50.00 ▲ + 0.60 + 1.21 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+PHPMF1,PHPMF1 3.20 ▼ − 0.10 − 3.03 % ·,bank,DSE,,,http://www.racebd.com/index.php?menu=FinancialReport&Fund=php1mf,,,,1,added from DSE sector list
+PIONEERINS,PIONEERINS 65.00 ▼ − 0.40 − 0.61 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+POPULAR1MF,POPULAR1MF 3.40 ▲ + 0.10 + 3.03 % ·,bank,DSE,,,http://www.racebd.com/index.php?menu=FinancialReport&Fund=pli1mf,,,,1,added from DSE sector list
+POPULARLIF,POPULARLIF 53.00 ▲ + 0.20 + 0.38 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+POWERGRID,POWERGRID 35.70 ▼ − 0.10 − 0.28 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+PRAGATIINS,PRAGATIINS 75.60 ▼ − 0.20 − 0.26 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+PRAGATILIF,PRAGATILIF 135.10 ▲ + 0.10 + 0.07 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+PREMIERCEM,PREMIERCEM 36.50 ▼ − 0.10 − 0.27 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+PRIME1ICBA,PRIME1ICBA 6.40 ▲ + 0.20 + 3.23 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+PRIMEINSUR,PRIMEINSUR 49.90 ▼ − 1.10 − 2.16 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+PRIMELIFE,PRIMELIFE 36.00 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+PRIMETEX,PRIMETEX 16.60 ▲ + 0.60 + 3.75 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+PROVATIINS,PROVATIINS 55.60 ▼ − 0.60 − 1.07 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+PTL,PTL 73.20 ▲ + 0.20 + 0.27 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+PURABIGEN,PURABIGEN 32.60 ▲ + 0.10 + 0.31 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+QUASEMIND,QUASEMIND 38.80 ▲ + 0.10 + 0.26 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+QUEENSOUTH,QUEENSOUTH 13.30 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+RAHIMAFOOD,RAHIMAFOOD 72.10 ▲ + 0.10 + 0.14 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+RAHIMTEXT,RAHIMTEXT 172.00 ▲ + 1.70 + 1.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+RAKCERAMIC,RAKCERAMIC 27.30 ▼ − 0.20 − 0.73 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+RANFOUNDRY,RANFOUNDRY 143.00 ▲ + 0.30 + 0.21 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+RDFOOD,RDFOOD 23.50 ▼ − 0.10 − 0.42 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+REGENTTEX,REGENTTEX 6.90 ▼ − 0.10 − 1.43 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+RELIANCE1,RELIANCE1 12.30 ▲ + 0.10 + 0.82 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+RELIANCINS,RELIANCINS 100.70 ▲ + 0.30 + 0.30 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+RENATA,RENATA 446.00 ▲ + 2.90 + 0.65 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+RENWICKJA,RENWICKJA 750.50 ▲ + 6.50 + 0.87 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+REPUBLIC,REPUBLIC 42.90 ▼ − 0.10 − 0.23 % ·,bank,DSE,,,,https://riplcbd.com/page/price-sensitive-information-psi,,,1,added from DSE sector list
+RINGSHINE,RINGSHINE 3.20 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+ROBI,ROBI 30.80 ▼ − 0.10 − 0.32 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+RSRMSTEEL,RSRMSTEEL 6.70 ▲ + 0.20 + 3.08 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+RUNNERAUTO,RUNNERAUTO 55.60 ▼ − 0.30 − 0.54 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+RUPALIINS,RUPALIINS 30.30 ▼ − 0.30 − 0.98 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+RUPALILIFE,RUPALILIFE 78.00 ▲ + 0.10 + 0.13 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+SAFKOSPINN,SAFKOSPINN 25.90 ▲ + 0.50 + 1.97 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+SAIFPOWER,SAIFPOWER 6.50 ▼ − 0.10 − 1.52 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+SAIHAMCOT,SAIHAMCOT 25.10 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+SAIHAMTEX,SAIHAMTEX 59.80 ▼ − 2.20 − 3.55 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+SALAMCRST,SALAMCRST 12.40 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+SALVO,SALVO 30.00 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+SAMORITA,SAMORITA 115.40 ▲ + 0.70 + 0.61 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+SANDHANINS,SANDHANINS 23.90 ▼ − 0.20 − 0.83 % ·,bank,DSE,,,,https://sandhanilife.com/psi?pageId=112&pageName=PSI,,,1,added from DSE sector list
+SAPORTL,SAPORTL 61.20 ▲ + 0.50 + 0.82 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+SEAPEARL,SEAPEARL 31.60 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+SEMLFBSLGF,SEMLFBSLGF 7.80 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+SHARPIND,SHARPIND 14.40 ▼ − 0.10 − 0.69 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+SHASHADNIM,SHASHADNIM 26.70 ▲ + 0.30 + 1.14 % ·,bank,DSE,,,,http://shashadenims.com/investors/PSI,,,1,added from DSE sector list
+SHEPHERD,SHEPHERD 13.30 ▲ + 0.50 + 3.91 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+SHURWID,SHURWID 4.50 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+SHYAMPSUG,SHYAMPSUG 288.00 ▲ + 4.70 + 1.66 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+SICL,SICL 50.50 ▲ + 1.00 + 2.02 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+SILCOPHL,SILCOPHL 15.60 ▲ + 0.10 + 0.65 % ·,bank,DSE,,,,http://Price Sensitive Information (PSI) - Silco Pharmaceuticals Limited,,,1,added from DSE sector list
+SILVAPHL,SILVAPHL 12.10 ▼ − 0.10 − 0.82 % ·,bank,DSE,,,,http://Price Sensitive Information – Silva Pharmaceuticals Ltd.,,,1,added from DSE sector list
+SIMTEX,SIMTEX 33.30 ▼ − 0.30 − 0.89 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+SINGERBD,SINGERBD 61.00 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+SINOBANGLA,SINOBANGLA 54.00 ▼ − 0.20 − 0.37 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+SIPLC,SIPLC 173.10 ▲ + 5.20 + 3.10 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+SJIBLPBOND,"SJIBLPBOND 4,150.00 ▼ − 50.00 − 1.19 % ·",bank,DSE,,,,,,,1,added from DSE sector list
+SKTRIMS,SKTRIMS 13.30 ▲ + 0.30 + 2.31 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+SONALIANSH,SONALIANSH 184.80 ▲ + 0.60 + 0.33 % ·,bank,DSE,,,http://sonaliaansh.net/financialstatement/Sonali_Aansh_Industries_Financial_Statement_Site/Financial_Statements/Financial_Statements.html,,,,1,added from DSE sector list
+SONALILIFE,SONALILIFE 77.00 ▲ + 0.30 + 0.39 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+SONALIPAPR,SONALIPAPR 187.40 ▲ + 0.70 + 0.37 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+SONARBAINS,SONARBAINS 41.50 ▼ − 0.10 − 0.24 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+SONARGAON,SONARGAON 181.70 ▼ − 1.40 − 0.76 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+SPCERAMICS,SPCERAMICS 33.40 ▲ + 0.50 + 1.52 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+SPCL,SPCL 61.40 ▲ + 0.30 + 0.49 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+SQUARETEXT,SQUARETEXT 62.80 ▲ + 0.80 + 1.29 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+SQURPHARMA,SQURPHARMA 211.20 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+SSSTEEL,SSSTEEL 5.00 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+STANDARINS,STANDARINS 51.20 ▼ − 0.30 − 0.58 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+STYLECRAFT,STYLECRAFT 61.30 ▼ − 0.60 − 0.97 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+SUMITPOWER,SUMITPOWER 17.70 ▼ − 0.30 − 1.67 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+SUNLIFEINS,SUNLIFEINS 47.30 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+TAKAFULINS,TAKAFULINS 48.50 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+TALLUSPIN,TALLUSPIN 5.90 ▲ + 0.10 + 1.72 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+TAMIJTEX,TAMIJTEX 110.70 ▲ + 2.20 + 2.03 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+TECHNODRUG,TECHNODRUG 37.90 ▲ + 0.40 + 1.07 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+TILIL,TILIL 44.20 ▼ − 0.10 − 0.23 % ·,bank,DSE,,,,https://www.trustislamilife.com/psi.php,,,1,added from DSE sector list
+TITASGAS,TITASGAS 22.20 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+TOSRIFA,TOSRIFA 21.10 ▲ + 0.50 + 2.43 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+TRUSTB1MF,TRUSTB1MF 3.40 ▲ + 0.10 + 3.03 % ·,bank,DSE,,,http://www.racebd.com/index.php?menu=FinancialReport&Fund=tb11mf,,,,1,added from DSE sector list
+TUNGHAI,TUNGHAI 6.20 ▲ + 0.20 + 3.33 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+UNILEVERCL,"UNILEVERCL 1,683.00 ▼ − 9.20 − 0.54 % ·",bank,DSE,,,,,,,1,added from DSE sector list
+UNIONINS,UNIONINS 53.90 ▲ + 0.60 + 1.13 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+UNIQUEHRL,UNIQUEHRL 38.90 ▲ + 0.10 + 0.26 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+UNITEDINS,UNITEDINS 61.10 ▲ + 0.50 + 0.83 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+UPGDCL,UPGDCL 106.90 ▼ − 0.80 − 0.74 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+USMANIAGL,USMANIAGL 49.10 ▲ + 0.40 + 0.82 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+VFSTDL,VFSTDL 13.30 ▲ + 0.20 + 1.53 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+WALTONHIL,WALTONHIL 313.80 ▲ + 0.80 + 0.26 % ·,bank,DSE,,,,https://www.waltonhil.com/investors/investor-info?tab=price-sensitive-information-psi,,,1,added from DSE sector list
+WATACHEM,WATACHEM 185.90 ▲ + 4.90 + 2.71 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+WMSHIPYARD,WMSHIPYARD 7.90 ▲ + 0.10 + 1.28 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+YPL,YPL 18.20 ▲ + 0.10 + 0.55 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+ZAHEENSPIN,ZAHEENSPIN 4.50 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+ZAHINTEX,ZAHINTEX 8.20 ▬ 0.00 0.00 % ·,bank,DSE,,,,,,,1,added from DSE sector list
+DSEBD,,bank,DSE,,,,,,,1,added from DSE sector list
