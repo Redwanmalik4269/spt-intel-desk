@@ -804,3 +804,4 @@ run_id,run_time,runner,source_id,status,rows_parsed,rows_added,rows_revised,rows
 20261220T1731Z-github,2026-12-20T17:31:40Z,github,bb_mmrr,NO_CHANGE,6,0,0,0,0,0,2026-12-20,3.0,
 20261220T1731Z-github,2026-12-20T17:31:40Z,github,fred_daily,SUCCESS,13329,6,0,0,13323,0,2026-12-17,12.5,
 20261221T0447Z-rebuild,2026-12-21T04:47:20Z,rebuild,manual_inputs,NO_CHANGE,4,0,0,0,0,0,2026-12-01,0.1,
+20261221T0515Z-rebuild,2026-12-21T05:15:26Z,rebuild,manual_inputs,NO_CHANGE,4,0,0,0,0,0,2026-12-01,0.0,
