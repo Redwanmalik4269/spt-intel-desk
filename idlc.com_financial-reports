@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <script>
+    (function (w, d, s, l, i) {
+      w[l] = w[l] || [];
+      w[l].push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+      var f = d.getElementsByTagName(s)[0],
+        j = d.createElement(s),
+        dl = l != "dataLayer" ? "&l=" + l : "";
+      j.async = true;
+      j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
+      f.parentNode.insertBefore(j, f);
+    })(window, document, "script", "dataLayer", "GTM-TQR5WVD");
+  </script>
+  <!-- End Google Tag Manager -->
+
+  <meta version="55.0.0" />
+
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <base href="/" />
+  <meta name="description"
+    content="IDLC is the Largest Non-Banking Financial Institution in Bangladesh. See what the largest NBFI in Bangladesh has to offer for all your financial needs" />
+  <meta name="keywords"
+    content="bank, banking, deposit, loan, nbfi, bangladesh, apply loan, nbfi in Bangladesh, Bangladesh" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="IDLC" />
+  <!-- favicon -->
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/Insignia-BSZmi6iy.png" />
+  <link rel="manifest" href="/assets/manifest-BDDZQiz9.json" />
+  <meta name="title" content="IDLC Finance PLC - Loans, Deposits, SME and Corporate Finance" />
+  <meta name="msapplication-TileColor" content="#D62E2F" />
+  <meta name="msapplication-TileImage" content="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAMAAADQmBKKAAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAAAgY0hSTQAAeiYAAICEAAD6AAAAgOgAAHUwAADqYAAAOpgAABdwnLpRPAAAAYNQTFRF/////v7+/f395+fnvby8urm5urq6wL+/39/fvr29S0dIREFBRUJCREBBWFZWsbGx+/v7sa+wJiIjHxscIBwdHhobODU1o6Oj+vr6srCxKiYnIh4fIx8gIR0eOjc4pKSkKSUmsrCwKCUmwb/AUk9QS0lJTEpKQ0BBLSkq6enpwsHCwMDAoJ+fTElJ1NPTXVpb09LSXVpa9PT07ezs7Ozs7+/vjYuLjoyNjIqLnJqa6ejo9/f3gX+AKCQlJSEiQj9A1dTUfnt8PTo61NLTfnx9Pjo79/b3fXp7hIKDKygpLiorwcDAlJKTlZSUlpSVkpGRaGZnJyMk+Pj48/Ly8/Pz7e3toZ+gKicoqaeoKyco+fn5qKen//z8//r6//39+r/B9oWK9oaL+8bI7hgh7hoj7hki7hoi95KW7hwl95OXYmBgQj8/p6amqKeoqKansLCw2dnZ/Pz8HRkaPDg5ycnJeXd3end3end4d3V1iYeI5OTk7u7u7e7t8PDw7hsk7hwk+8vNjb6A2gAAAAFiS0dEAIgFHUgAAAAJcEhZcwAAAEgAAABIAEbJaz4AAAHASURBVHja7dlXU8JQEIbhBFHEGgkqGtGIvaNi74q9dyFgRRF7xY7+dB29c8YhJ+Rkjsz3/oJndi/2YjkOIYSSM95EFk8blGJOTVNfqiXdRBlkzcjMUl92Tq5AGZRnE+3qyy8odFAGFRVLJepzlpZRB8kAxQGxtrJyl1NSk2GgisqqahXV1BoFqqu3xK/B0tgkGQRSWXOLkykQ724FCCBGQHxbeyJ5OgSdQYK5syuBunt6dQb19dsGtOcaHBrWGzRiJzmevxNHx/QGee0JeErEcYCMBk1Mik4tSdQmNDU9o6ViWiBhdm6evIXFpWVKIG5ldU1D6xubtEDacmz52AL5FYCSFhQI0m2bEBTY2d2j2j4hKLh7EKLY4VGYFLQXOqZaBCCAAAIIIIB0A0lMgZpPZN9X8qnCBojzWM8URTm/uLwysQEyOfw/XXNsgP4KIIAAAggggAACCCCAAAIIIIAAYhN0zhroQv5+39/cutkACXfe+2g0+vD49MwGiO97ef3u7ZoNkOoAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIID+N+iQJif2Tg46ogl6j5GCtvfDEap9EIIQSqI+AedPnz6lXSrJAAAAJXRFWHRkYXRlOmNyZWF0ZQAyMDIwLTEyLTE1VDA2OjMzOjA5KzAwOjAwpxgKHAAAACV0RVh0ZGF0ZTptb2RpZnkAMjAyMC0xMi0xNVQwNjozMzowOSswMDowMNZFsqAAAABGdEVYdHNvZnR3YXJlAEltYWdlTWFnaWNrIDYuNy44LTkgMjAxNC0wNS0xMiBRMTYgaHR0cDovL3d3dy5pbWFnZW1hZ2ljay5vcmfchu0AAAAAGHRFWHRUaHVtYjo6RG9jdW1lbnQ6OlBhZ2VzADGn/7svAAAAGHRFWHRUaHVtYjo6SW1hZ2U6OmhlaWdodAAxOTIPAHKFAAAAF3RFWHRUaHVtYjo6SW1hZ2U6OldpZHRoADE5MtOsIQgAAAAZdEVYdFRodW1iOjpNaW1ldHlwZQBpbWFnZS9wbmc/slZOAAAAF3RFWHRUaHVtYjo6TVRpbWUAMTYwODAxMzk4OaDhvnkAAAAPdEVYdFRodW1iOjpTaXplADBCQpSiPuwAAABWdEVYdFRodW1iOjpVUkkAZmlsZTovLy9tbnRsb2cvZmF2aWNvbnMvMjAyMC0xMi0xNS8xZmE4MWJmYmFjOGM1ZDRjNTA4NTlhMzgwMzhiMWM3Ni5pY28ucG5nwBCBbQAAAABJRU5ErkJggg==" />
+  <meta name="theme-color" content="#D62E2F" />
+  <meta name="version" content="version=2.0.0" />
+
+  <title>
+    IDLC Finance PLC - Loans, Deposits, SME and Corporate Finance
+  </title>
+  <script type="module" crossorigin src="/assets/index-Cg-ucPk6.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-CwbNqxWP.css">
+</head>
+
+<body style="padding: 0 !important;">
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TQR5WVD" height="0" width="0"
+      style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+  <div id="app"></div>
+  <div id="fb-root"></div>
+
+  <script
+    async
+    src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBfACkqgIjjTo6G5bQQxrVazyBPzurFgoE&loading=async&v=weekly"></script>
+  <!--  -->
+
+  <script>
+    window.fbAsyncInit = function () {
+      FB.init({
+        xfbml: true,
+        version: "v9.0"
+      });
+    };
+
+    (function (d, s, id) {
+      var js,
+        fjs = d.getElementsByTagName(s)[0];
+      if (d.getElementById(id)) return;
+      js = d.createElement(s);
+      js.id = id;
+      js.src = "https://connect.facebook.net/en_US/sdk/xfbml.customerchat.js";
+      fjs.parentNode.insertBefore(js, fjs);
+    })(document, "script", "facebook-jssdk");
+    // !function(f,b,e,v,n,t,s)
+    // {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    // n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    // if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    // n.queue=[];t=b.createElement(e);t.async=!0;
+    // t.src=v;s=b.getElementsByTagName(e)[0];
+    // s.parentNode.insertBefore(t,s)}(window, document,'script',
+    // 'https://connect.facebook.net/en_US/fbevents.js');
+    // fbq('init', '{906787090152167}');
+
+    // fbq('track', 'PageView');
+
+    /////////////
+    // Facebook Pixel Code
+    !(function (f, b, e, v, n, t, s) {
+      if (f.fbq) return;
+      n = f.fbq = function () {
+        n.callMethod
+          ? n.callMethod.apply(n, arguments)
+          : n.queue.push(arguments);
+      };
+      if (!f._fbq) f._fbq = n;
+      n.push = n;
+      n.loaded = !0;
+      n.version = "2.0";
+      n.queue = [];
+      t = b.createElement(e);
+      t.async = !0;
+      t.src = v;
+      s = b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t, s);
+    })(
+      window,
+      document,
+      "script",
+      "https://connect.facebook.net/en_US/fbevents.js"
+    );
+    fbq("init", "343562700383615");
+    fbq("track", "PageView");
+    ////////////////////////////////
+
+    if (location.protocol === "https:") {
+      (function (h, o, t, j, a, r) {
+        h.hj =
+          h.hj ||
+          function () {
+            (h.hj.q = h.hj.q || []).push(arguments);
+          };
+        h._hjSettings = { hjid: 2024367, hjsv: 6 };
+        a = o.getElementsByTagName("head")[0];
+        r = o.createElement("script");
+        r.async = 1;
+        r.src = t + h._hjSettings.hjid + j + h._hjSettings.hjsv;
+        a.appendChild(r);
+      })(window, document, "https://static.hotjar.com/c/hotjar-", ".js?sv=");
+    }
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=906787090152167&ev=PageView&noscript=1" />
+    <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=343562700383615&ev=PageView&noscript=1" />
+  </noscript>
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-THGRPCENZ5"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+    gtag("js", new Date());
+
+    gtag("config", "G-THGRPCENZ5");
+  </script>
+  <!-- <div class="fb-customerchat"
+    attribution=setup_tool
+    page_id="1204189226319732"
+    theme_color="#fa3c4c"
+    logged_in_greeting="Hi! Welcome to IDLC Finance PLC. How can we help you?"
+    logged_out_greeting="Hi! Welcome to IDLC Finance PLC. How can we help you?">
+</div> -->
+  <script src="https://cdn.jsdelivr.net/npm/es6-promise@4/dist/es6-promise.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/es6-promise@4/dist/es6-promise.auto.min.js"></script>
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TQR5WVD" height="0" width="0"
+      style="display:none;visibility:hidden"></iframe></noscript>
+  <div class="fb-customerchat" attribution="setup_tool" page_id="1204189226319732" theme_color="#fa3c4c"
+    logged_in_greeting="Hi! Welcome to IDLC Finance PLC. How can we help you?"
+    logged_out_greeting="Hi! Welcome to IDLC Finance PLC. How can we help you?"></div>
+</body>
+
+<script>'undefined'=== typeof _trfq || (window._trfq = []);'undefined'=== typeof _trfd && (window._trfd=[]),_trfd.push({'tccl.baseHost':'secureserver.net'},{'ap':'cpbh-mt'},{'server':'p3plmcpnl495303'},{'dcenter':'p3'},{'cp_id':'5443818'},{'cp_cl':'8'}) // Monitoring performance to make your website faster. If you want to opt-out, please contact web hosting support.</script><script src='https://img1.wsimg.com/traffic-assets/js/tccl.min.js'></script></html>
