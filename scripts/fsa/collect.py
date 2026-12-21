@@ -25,6 +25,7 @@ from .store import LocalStore, ReleaseStore
 from .universe import refresh as refresh_universe
 
 STORED = ("stored", "manual-upload")
+VALID_URL = re.compile(r"^https?://[A-Za-z0-9-]+(\.[A-Za-z0-9-]+)+(:\d+)?(/\S*)?$")
 
 
 def log(msg: str) -> None:
@@ -148,7 +149,10 @@ class Run:
         log(f"\n== {t} ({inst.get('name', '')})")
         starts = [inst.get("reports_url", ""), inst.get("psi_url", "")]
         starts += [u.strip() for u in (inst.get("extra_pages") or "").split("|")]
-        starts = [u for u in dict.fromkeys(starts) if u]
+        bad = [u for u in starts if u and not VALID_URL.match(u)]
+        for u in bad:
+            self.queue(inst, "bad_url", u, "Not a usable web address; fix it in config/fsa_universe.csv.")
+        starts = [u for u in dict.fromkeys(starts) if u and VALID_URL.match(u)]
         found: list[tuple[Link, Classification]] = []
         if not starts:
             self.queue(inst, "no_reports_url", detail="No reports page known. Add reports_url or extra_pages in config/fsa_universe.csv.")
@@ -245,13 +249,18 @@ class Run:
 
     def coverage(self, insts: list[dict]) -> list[dict]:
         reqs = self.rules.get("requirements", {})
+        min_pages = self.rules.get("requirement_min_pages", {}) or {}
+
+        def long_enough(r):
+            need = int(min_pages.get(r.get("doc_type"), 0) or 0)
+            return not need or not r.get("pages") or int(r["pages"]) >= need
         rows = []
         for inst in insts:
             mine = [r for r in self.manifest if C.safe_ticker(r.get("ticker", "") or "?") == C.safe_ticker(inst["ticker"])
                     and r.get("status") in STORED]
             for rid, rule in reqs.items():
-                hits = [r["file_name"] for r in mine
-                        if matches_rule(rule, int(r["fiscal_year"]) if r.get("fiscal_year") else None,
+                hits = [r["file_name"] for r in mine if long_enough(r)
+                        and matches_rule(rule, int(r["fiscal_year"]) if r.get("fiscal_year") else None,
                                         r.get("period"), r.get("doc_type"))]
                 rows.append({"ticker": inst["ticker"], "name": inst.get("name", ""), "sector": inst.get("sector", ""),
                              "requirement": rid, "met": "1" if hits else "0", "file_names": " ".join(hits),

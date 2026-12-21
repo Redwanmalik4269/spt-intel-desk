@@ -18,10 +18,12 @@ def fsa(sandbox, tmp_path, monkeypatch):
 
     def pdf(name, lines):
         c = canvas.Canvas(str(site / name))
-        y = 800
-        for line in lines * 6:                              # enough text to count as a text layer
-            c.drawString(40, y, line)
-            y -= 14
+        for _ in range(3):                                  # 3 pages: full statements, not a PSI summary
+            y = 800
+            for line in lines * 6:                          # enough text to count as a text layer
+                c.drawString(40, y, line)
+                y -= 14
+            c.showPage()
         c.save()
         return name
 

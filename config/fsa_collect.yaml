@@ -31,6 +31,11 @@ requirements:
   # Capital disclosures are often a chapter inside the annual report; the separate PDF is preferred.
   pillar3_2025:    {fiscal_year: 2025, doc_type: [basel_pillar3]}
 
+# A statement PDF shorter than this does not meet a requirement (1-2 page PSI summaries are
+# kept, but they are not the full statements needed for extraction).
+requirement_min_pages:
+  fin_statements: 3
+
 # Classification patterns (Python regular expressions, case-insensitive). They are tested against
 # the link text, then the file name in the URL, then the table row or list item around the link,
 # then the nearest heading; the first of these that matches decides. Underscores, dots, dashes

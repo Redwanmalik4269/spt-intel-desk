@@ -84,7 +84,8 @@ def refresh(client, rows: list[dict], log) -> tuple[list[dict], list[str]]:
         except FetchError as e:
             notes.append(f"DSE company page {r['ticker']} failed: {e}")
             continue
-        filled = [k for k in need if det.get(k)]
+        valid = lambda v: bool(re.match(r"^https?://[A-Za-z0-9-]+(\.[A-Za-z0-9-]+)+(/\S*)?$", v)) or v.isdigit()
+        filled = [k for k in need if det.get(k) and valid(det[k])]
         for k in filled:
             r[k] = det[k]
         log(f"  {r['ticker']}: filled {', '.join(filled) or 'nothing'}")
