@@ -1,45 +1,45 @@
 ticker,name,sector,requirement,met,file_names,checked_at_utc
-BRACBANK,BRAC Bank PLC,bank,fy2024_accounts,0,,2026-12-21T04:47:21Z
-BRACBANK,BRAC Bank PLC,bank,fy2025_accounts,0,,2026-12-21T04:47:21Z
-BRACBANK,BRAC Bank PLC,bank,pillar3_2025,0,,2026-12-21T04:47:21Z
-BRACBANK,BRAC Bank PLC,bank,q3_2026_fs,0,,2026-12-21T04:47:21Z
-CITYBANK,City Bank PLC,bank,fy2024_accounts,0,,2026-12-21T04:47:21Z
-CITYBANK,City Bank PLC,bank,fy2025_accounts,0,,2026-12-21T04:47:21Z
-CITYBANK,City Bank PLC,bank,pillar3_2025,0,,2026-12-21T04:47:21Z
-CITYBANK,City Bank PLC,bank,q3_2026_fs,0,,2026-12-21T04:47:21Z
-DBH,DBH Finance PLC,nbfi,fy2024_accounts,0,,2026-12-21T04:47:21Z
-DBH,DBH Finance PLC,nbfi,fy2025_accounts,0,,2026-12-21T04:47:21Z
-DBH,DBH Finance PLC,nbfi,pillar3_2025,0,,2026-12-21T04:47:21Z
-DBH,DBH Finance PLC,nbfi,q3_2026_fs,0,,2026-12-21T04:47:21Z
-DUTCHBANGL,Dutch-Bangla Bank PLC,bank,fy2024_accounts,0,,2026-12-21T04:47:21Z
-DUTCHBANGL,Dutch-Bangla Bank PLC,bank,fy2025_accounts,0,,2026-12-21T04:47:21Z
-DUTCHBANGL,Dutch-Bangla Bank PLC,bank,pillar3_2025,0,,2026-12-21T04:47:21Z
-DUTCHBANGL,Dutch-Bangla Bank PLC,bank,q3_2026_fs,0,,2026-12-21T04:47:21Z
-EBL,Eastern Bank PLC,bank,fy2024_accounts,0,,2026-12-21T04:47:21Z
-EBL,Eastern Bank PLC,bank,fy2025_accounts,0,,2026-12-21T04:47:21Z
-EBL,Eastern Bank PLC,bank,pillar3_2025,0,,2026-12-21T04:47:21Z
-EBL,Eastern Bank PLC,bank,q3_2026_fs,0,,2026-12-21T04:47:21Z
-IDLC,IDLC Finance PLC,nbfi,fy2024_accounts,0,,2026-12-21T04:47:21Z
-IDLC,IDLC Finance PLC,nbfi,fy2025_accounts,0,,2026-12-21T04:47:21Z
-IDLC,IDLC Finance PLC,nbfi,pillar3_2025,0,,2026-12-21T04:47:21Z
-IDLC,IDLC Finance PLC,nbfi,q3_2026_fs,0,,2026-12-21T04:47:21Z
-IPDC,IPDC Finance PLC,nbfi,fy2024_accounts,0,,2026-12-21T04:47:21Z
-IPDC,IPDC Finance PLC,nbfi,fy2025_accounts,0,,2026-12-21T04:47:21Z
-IPDC,IPDC Finance PLC,nbfi,pillar3_2025,0,,2026-12-21T04:47:21Z
-IPDC,IPDC Finance PLC,nbfi,q3_2026_fs,0,,2026-12-21T04:47:21Z
-LANKABAFIN,LankaBangla Finance PLC,nbfi,fy2024_accounts,0,,2026-12-21T04:47:21Z
-LANKABAFIN,LankaBangla Finance PLC,nbfi,fy2025_accounts,0,,2026-12-21T04:47:21Z
-LANKABAFIN,LankaBangla Finance PLC,nbfi,pillar3_2025,0,,2026-12-21T04:47:21Z
-LANKABAFIN,LankaBangla Finance PLC,nbfi,q3_2026_fs,0,,2026-12-21T04:47:21Z
-NHFIL,National Housing Finance PLC,nbfi,fy2024_accounts,0,,2026-12-21T04:47:21Z
-NHFIL,National Housing Finance PLC,nbfi,fy2025_accounts,0,,2026-12-21T04:47:21Z
-NHFIL,National Housing Finance PLC,nbfi,pillar3_2025,0,,2026-12-21T04:47:21Z
-NHFIL,National Housing Finance PLC,nbfi,q3_2026_fs,0,,2026-12-21T04:47:21Z
-PRIMEBANK,Prime Bank PLC,bank,fy2024_accounts,0,,2026-12-21T04:47:21Z
-PRIMEBANK,Prime Bank PLC,bank,fy2025_accounts,0,,2026-12-21T04:47:21Z
-PRIMEBANK,Prime Bank PLC,bank,pillar3_2025,0,,2026-12-21T04:47:21Z
-PRIMEBANK,Prime Bank PLC,bank,q3_2026_fs,0,,2026-12-21T04:47:21Z
-UNITEDFIN,United Finance PLC,nbfi,fy2024_accounts,1,UNITEDFIN_2024_FY_annual-report_unspecified_2ce4ee3a.pdf UNITEDFIN_2024_FY_fin-statements_unspecified_3544973a.pdf,2026-12-21T04:47:21Z
-UNITEDFIN,United Finance PLC,nbfi,fy2025_accounts,1,UNITEDFIN_2025_FY_annual-report_unspecified_ae674f8d.pdf UNITEDFIN_2025_FY_fin-statements_unspecified_df5c9584.pdf,2026-12-21T04:47:21Z
-UNITEDFIN,United Finance PLC,nbfi,pillar3_2025,1,UNITEDFIN_2025_FY_basel-pillar3_combined_d797255a.pdf,2026-12-21T04:47:21Z
-UNITEDFIN,United Finance PLC,nbfi,q3_2026_fs,1,UNITEDFIN_2026_Q3_fin-statements_unspecified_8e5d8c1b.pdf UNITEDFIN_2026_Q3_fin-statements_unspecified_f0ed248d.pdf,2026-12-21T04:47:21Z
+BRACBANK,BRAC Bank PLC,bank,fy2024_accounts,0,,2026-12-21T05:15:33Z
+BRACBANK,BRAC Bank PLC,bank,fy2025_accounts,0,,2026-12-21T05:15:33Z
+BRACBANK,BRAC Bank PLC,bank,pillar3_2025,0,,2026-12-21T05:15:33Z
+BRACBANK,BRAC Bank PLC,bank,q3_2026_fs,0,,2026-12-21T05:15:33Z
+CITYBANK,City Bank PLC,bank,fy2024_accounts,0,,2026-12-21T05:15:33Z
+CITYBANK,City Bank PLC,bank,fy2025_accounts,0,,2026-12-21T05:15:33Z
+CITYBANK,City Bank PLC,bank,pillar3_2025,0,,2026-12-21T05:15:33Z
+CITYBANK,City Bank PLC,bank,q3_2026_fs,0,,2026-12-21T05:15:33Z
+DBH,DBH Finance PLC,nbfi,fy2024_accounts,1,DBH_2024_FY_annual-report_unspecified_4c6368ee.pdf DBH_2024_FY_fin-statements_unspecified_4e9ecded.pdf,2026-12-21T05:15:33Z
+DBH,DBH Finance PLC,nbfi,fy2025_accounts,1,DBH_2025_FY_annual-report_unspecified_83dafc1b.pdf DBH_2025_FY_fin-statements_unspecified_b23886ed.pdf,2026-12-21T05:15:33Z
+DBH,DBH Finance PLC,nbfi,pillar3_2025,0,,2026-12-21T05:15:33Z
+DBH,DBH Finance PLC,nbfi,q3_2026_fs,1,DBH_2026_Q3_fin-statements_unspecified_96248e7a.pdf,2026-12-21T05:15:33Z
+DUTCHBANGL,Dutch-Bangla Bank PLC,bank,fy2024_accounts,0,,2026-12-21T05:15:33Z
+DUTCHBANGL,Dutch-Bangla Bank PLC,bank,fy2025_accounts,0,,2026-12-21T05:15:33Z
+DUTCHBANGL,Dutch-Bangla Bank PLC,bank,pillar3_2025,0,,2026-12-21T05:15:33Z
+DUTCHBANGL,Dutch-Bangla Bank PLC,bank,q3_2026_fs,0,,2026-12-21T05:15:33Z
+EBL,Eastern Bank PLC,bank,fy2024_accounts,0,,2026-12-21T05:15:33Z
+EBL,Eastern Bank PLC,bank,fy2025_accounts,0,,2026-12-21T05:15:33Z
+EBL,Eastern Bank PLC,bank,pillar3_2025,0,,2026-12-21T05:15:33Z
+EBL,Eastern Bank PLC,bank,q3_2026_fs,0,,2026-12-21T05:15:33Z
+IDLC,IDLC Finance PLC,nbfi,fy2024_accounts,0,,2026-12-21T05:15:33Z
+IDLC,IDLC Finance PLC,nbfi,fy2025_accounts,0,,2026-12-21T05:15:33Z
+IDLC,IDLC Finance PLC,nbfi,pillar3_2025,0,,2026-12-21T05:15:33Z
+IDLC,IDLC Finance PLC,nbfi,q3_2026_fs,0,,2026-12-21T05:15:33Z
+IPDC,IPDC Finance PLC,nbfi,fy2024_accounts,0,,2026-12-21T05:15:33Z
+IPDC,IPDC Finance PLC,nbfi,fy2025_accounts,0,,2026-12-21T05:15:33Z
+IPDC,IPDC Finance PLC,nbfi,pillar3_2025,0,,2026-12-21T05:15:33Z
+IPDC,IPDC Finance PLC,nbfi,q3_2026_fs,0,,2026-12-21T05:15:33Z
+LANKABAFIN,LankaBangla Finance PLC,nbfi,fy2024_accounts,1,LANKABAFIN_2024_FY_annual-report_unspecified_869cf81d.pdf LANKABAFIN_2024_FY_fin-statements_combined_8a180752.pdf LANKABAFIN_2024_FY_fin-statements_combined_6efb31f9.pdf,2026-12-21T05:15:33Z
+LANKABAFIN,LankaBangla Finance PLC,nbfi,fy2025_accounts,1,LANKABAFIN_2025_FY_annual-report_unspecified_5f1da2bd.pdf LANKABAFIN_2025_FY_fin-statements_combined_a625ad6f.pdf,2026-12-21T05:15:33Z
+LANKABAFIN,LankaBangla Finance PLC,nbfi,pillar3_2025,0,,2026-12-21T05:15:33Z
+LANKABAFIN,LankaBangla Finance PLC,nbfi,q3_2026_fs,1,LANKABAFIN_2026_Q3_fin-statements_consolidated_6447a3da.pdf LANKABAFIN_2026_Q3_fin-statements_unspecified_23a72e32.pdf,2026-12-21T05:15:33Z
+NHFIL,National Housing Finance PLC,nbfi,fy2024_accounts,0,,2026-12-21T05:15:33Z
+NHFIL,National Housing Finance PLC,nbfi,fy2025_accounts,0,,2026-12-21T05:15:33Z
+NHFIL,National Housing Finance PLC,nbfi,pillar3_2025,0,,2026-12-21T05:15:33Z
+NHFIL,National Housing Finance PLC,nbfi,q3_2026_fs,0,,2026-12-21T05:15:33Z
+PRIMEBANK,Prime Bank PLC,bank,fy2024_accounts,0,,2026-12-21T05:15:33Z
+PRIMEBANK,Prime Bank PLC,bank,fy2025_accounts,1,PRIMEBANK_2025_FY_fin-statements_unspecified_466e157c.pdf,2026-12-21T05:15:33Z
+PRIMEBANK,Prime Bank PLC,bank,pillar3_2025,1,PRIMEBANK_2025_FY_basel-pillar3_combined_30aa4fcb.pdf,2026-12-21T05:15:33Z
+PRIMEBANK,Prime Bank PLC,bank,q3_2026_fs,1,PRIMEBANK_2026_Q3_fin-statements_unspecified_c8ee665d.pdf,2026-12-21T05:15:33Z
+UNITEDFIN,United Finance PLC,nbfi,fy2024_accounts,1,UNITEDFIN_2024_FY_annual-report_unspecified_2ce4ee3a.pdf UNITEDFIN_2024_FY_fin-statements_unspecified_3544973a.pdf,2026-12-21T05:15:33Z
+UNITEDFIN,United Finance PLC,nbfi,fy2025_accounts,1,UNITEDFIN_2025_FY_annual-report_unspecified_ae674f8d.pdf UNITEDFIN_2025_FY_fin-statements_unspecified_df5c9584.pdf,2026-12-21T05:15:33Z
+UNITEDFIN,United Finance PLC,nbfi,pillar3_2025,1,UNITEDFIN_2025_FY_basel-pillar3_combined_d797255a.pdf,2026-12-21T05:15:33Z
+UNITEDFIN,United Finance PLC,nbfi,q3_2026_fs,1,UNITEDFIN_2026_Q3_fin-statements_unspecified_8e5d8c1b.pdf UNITEDFIN_2026_Q3_fin-statements_unspecified_f0ed248d.pdf,2026-12-21T05:15:33Z
