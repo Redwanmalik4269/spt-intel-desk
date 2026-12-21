@@ -3,7 +3,7 @@ name: Tests
 
 on:
   push:
-    paths: ["pipeline/**", "parsers/**", "config/**", "tests/**", "requirements.txt"]
+    paths: ["pipeline/**", "parsers/**", "scripts/**", "config/**", "tests/**", "requirements.txt"]
   pull_request:
   workflow_dispatch:
 

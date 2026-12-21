@@ -1,0 +1,172 @@
+# Phase 3: financial statement PDF collection (scripts/fsa/).
+# Edit through the GitHub web interface (pencil icon) and commit; the next run picks it up.
+#
+# How it works, in short:
+#   1. For each institution in config/fsa_universe.csv, open its reports page(s) and find PDF links.
+#   2. Classify each link (fiscal year, period, document type, scope) with the patterns below.
+#   3. Download only the documents that the chosen priority wants.
+#   4. Upload each PDF as an asset on a GitHub Release (one Release per batch); PDFs never go in git.
+#   5. Write manifests and a manual queue to data/fsa/ (these ARE committed).
+
+# Fiscal years in scope. Banks and NBFIs in Bangladesh use calendar years (Jan to Dec).
+fiscal_years: [2022, 2023, 2024, 2025, 2026]
+
+# Which documents each priority wants. A link is downloaded when it matches any rule of the
+# chosen priority ("priority-a" in the workflow = only A; "all" = A and B).
+# Omit a field to mean "any value".
+wanted:
+  A:
+    - {fiscal_year: [2026], period: [Q3], doc_type: [fin_statements]}
+    - {fiscal_year: [2024, 2025], period: [FY], doc_type: [annual_report, fin_statements]}
+    - {fiscal_year: [2024, 2025, 2026], doc_type: [basel_pillar3]}
+  B:
+    - {fiscal_year: [2022, 2023, 2024, 2025, 2026], doc_type: [annual_report, fin_statements, basel_pillar3]}
+
+# Priority-A coverage checks. Each requirement is met by any one document matching it.
+# A requirement that no document meets goes to data/fsa/manual_queue.csv.
+requirements:
+  q3_2026_fs:      {fiscal_year: 2026, period: Q3, doc_type: [fin_statements]}
+  fy2025_accounts: {fiscal_year: 2025, period: FY, doc_type: [fin_statements, annual_report]}
+  fy2024_accounts: {fiscal_year: 2024, period: FY, doc_type: [fin_statements, annual_report]}
+  # Capital disclosures are often a chapter inside the annual report; the separate PDF is preferred.
+  pillar3_2025:    {fiscal_year: 2025, doc_type: [basel_pillar3]}
+
+# Classification patterns (Python regular expressions, case-insensitive). They are tested against
+# the link text, then the file name in the URL, then the table row or list item around the link,
+# then the nearest heading; the first of these that matches decides. Underscores, dots, dashes
+# and plus signs are turned into spaces first, so "Q3_2026.pdf" reads as "q3 2026 pdf".
+doc_types:
+  # Checked in this order; the first match wins.
+  basel_pillar3:
+    - 'basel'
+    - 'pillar[\s_-]*(3|iii)\b'
+    - 'market[\s_-]*discipline'
+    - 'risk[\s_-]*based[\s_-]*capital'
+    - 'capital[\s_-]*adequacy'
+  annual_report:
+    - 'annual[\s_-]*report'
+    - 'integrated[\s_-]*report'
+  fin_statements:
+    - 'financial[\s_-]*statement'
+    - 'financial[\s_-]*report'
+    - 'financials?\b'
+    - 'quarterly'
+    - 'half[\s_-]*year'
+    - 'un[\s_-]*audited'
+    - '\baudited'
+    - '\bq[1-3]\b'
+    - '(first|second|third|1st|2nd|3rd)[\s_-]*quarter'
+    - 'balance[\s_-]*sheet'
+
+# Links matching any of these are never downloaded, even if they also match a doc type.
+skip_patterns:
+  - 'prospectus'
+  - 'agm[\s_-]*notice'
+  - 'proxy[\s_-]*form'
+  - 'credit[\s_-]*rating'
+  - 'sustainability'
+  - '\bcsr\b'
+  - 'dividend[\s_-]*(distribution|policy|declaration)'
+  - 'unclaimed'
+  - 'redemption'
+  - 'presentation'
+
+periods:
+  # Quarters are checked before FY, so "un-audited ... 30 September" is Q3, not FY.
+  Q1:
+    - '\bq1\b'
+    - '(first|1st)[\s_-]*quarter'
+    - '31(st)?[\s_.-]*mar'
+    - 'mar(ch)?[\s_.-]*31'
+    - '\b31[\s_.-]+0?3[\s_.-]+20\d\d'
+  Q2:
+    - '\bq2\b'
+    - '\bh1\b'
+    - 'semi[\s_-]*annual'
+    - 'half[\s_-]*year'
+    - '(second|2nd)[\s_-]*quarter'
+    - '30(th)?[\s_.-]*jun'
+    - 'june?[\s_.-]*30'
+    - '\b30[\s_.-]+0?6[\s_.-]+20\d\d'
+  Q3:
+    - '\bq3\b'
+    - '(third|3rd)[\s_-]*quarter'
+    - '30(th)?[\s_.-]*sep'
+    - 'sep(t|tember)?[\s_.-]*30'
+    - 'nine[\s_-]*months'
+    - '\b30[\s_.-]+0?9[\s_.-]+20\d\d'
+  FY:
+    - 'annual'
+    - '(?<!un)(?<!un-)(?<!un )audited'
+    - '\bfy\b'
+    - 'year[\s_-]*end'
+    - '31(st)?[\s_.-]*dec'
+    - 'dec(ember)?[\s_.-]*31'
+    - '\b31[\s_.-]+12[\s_.-]+20\d\d'
+
+# Annual reports and capital disclosures with no quarter in their text are treated as FY.
+default_period:
+  annual_report: FY
+  basel_pillar3: FY
+
+scope:
+  consolidated: ['consolidated', '\bgroup\b']
+  standalone:   ['separate', 'stand[\s_-]*alone', '\bsolo\b', '(bank|company)[\s_-]*only']
+
+# Crawling limits (politeness and run time). Per-host delay and robots.txt come from settings.yaml.
+crawl:
+  # Follow same-site links from the start pages this many levels deep.
+  depth: 1
+  max_pages_per_institution: 20
+  # Only follow a sub-page whose URL or link text matches one of these.
+  follow_patterns:
+    - 'financial'
+    - 'report'
+    - 'investor'
+    - 'disclosure'
+    - 'basel'
+    - 'pillar'
+    - 'market[\s_-]*discipline'
+    - 'quarter'
+    - 'annual'
+    - 'price[\s_-]*sensitive'
+  # Never follow these (logins, carts, search, social media).
+  never_follow:
+    - 'login'
+    - 'signin'
+    - 'register'
+    - 'logout'
+    - 'search'
+    - 'facebook\.com'
+    - 'linkedin\.com'
+    - 'twitter\.com'
+    - 'x\.com'
+    - 'youtube\.com'
+    - 'mailto:'
+    - 'tel:'
+    - 'javascript:'
+
+download:
+  max_bytes: 200000000          # 200 MB; GitHub allows up to 2 GB per Release asset
+  max_files_per_institution: 30
+  max_bytes_per_run: 4000000000 # 4 GB, well inside the runner's free disk
+  # Text that marks a challenge or block page instead of a PDF. Such a site goes to the manual queue;
+  # the collector never tries to get past it.
+  challenge_markers:
+    - 'captcha'
+    - 'cf-challenge'
+    - 'challenge-platform'
+    - 'attention required'
+    - 'access denied'
+    - 'request rejected'
+    - 'are you a robot'
+    - 'just a moment'
+    - 'incapsula'
+    - 'sucuri'
+
+# Where to read listed institutions from, to refresh config/fsa_universe.csv.
+dse:
+  sector_pages:
+    bank: 'https://www.dse.com.bd/companies?sector=bank'
+    nbfi: 'https://www.dse.com.bd/companies?sector=financial-institutions'
+  company_page: 'https://www.dse.com.bd/company/{code}'

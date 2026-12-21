@@ -1,0 +1,109 @@
+# Phase 3: collect financial statement PDFs of listed banks and NBFIs.
+# PDFs are uploaded as assets on a GitHub Release (one Release per batch, e.g. fsa-pdfs-2026q3);
+# they are NEVER committed to git. Only the manifests and queue in data/fsa/ are committed.
+# Sites that refuse access, show a CAPTCHA/WAF page or block robots go to data/fsa/manual_queue.csv.
+name: FSA PDF collection
+
+on:
+  workflow_dispatch:
+    inputs:
+      tickers:
+        description: "Only these tickers (space separated). Blank = pilot institutions."
+        required: false
+        default: ""
+      all_institutions:
+        description: "Every enabled institution in config/fsa_universe.csv (ignored if tickers given)"
+        type: boolean
+        default: false
+      priority:
+        description: "A = Q3 2026, FY2024/25 accounts, Pillar 3. all = everything FY2022-FY2026."
+        type: choice
+        options: [A, all]
+        default: A
+      release_tag:
+        description: "Release that holds this batch of PDFs"
+        required: true
+        default: "fsa-pdfs-2026q3"
+      refresh_universe:
+        description: "First fill blank website / reports links from DSE company pages"
+        type: boolean
+        default: false
+      sync_release:
+        description: "Register PDFs uploaded to the Release by hand"
+        type: boolean
+        default: false
+      dry_run:
+        description: "Do not upload; keep PDFs as a 3-day workflow artifact instead"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fsa-collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      PYTHONUNBUFFERED: "1"
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Collect
+        env:
+          IN_TICKERS: ${{ inputs.tickers }}
+          IN_ALL: ${{ inputs.all_institutions }}
+          IN_PRIORITY: ${{ inputs.priority }}
+          IN_TAG: ${{ inputs.release_tag }}
+          IN_REFRESH: ${{ inputs.refresh_universe }}
+          IN_SYNC: ${{ inputs.sync_release }}
+          IN_DRY: ${{ inputs.dry_run }}
+        run: |
+          set -o pipefail
+          ARGS=(--tag "$(echo "$IN_TAG" | tr -cd 'A-Za-z0-9._-')" --priority "$IN_PRIORITY")
+          if [ -n "$IN_TICKERS" ]; then
+            read -r -a T <<< "$(echo "$IN_TICKERS" | tr 'a-z' 'A-Z' | tr -cd 'A-Z0-9 &-')"
+            ARGS+=(--tickers "${T[@]}")
+          elif [ "$IN_ALL" = "true" ]; then ARGS+=(--all-institutions); fi
+          if [ "$IN_REFRESH" = "true" ]; then ARGS+=(--refresh-universe); fi
+          if [ "$IN_SYNC" = "true" ]; then ARGS+=(--sync-release); fi
+          if [ "$IN_DRY" = "true" ]; then ARGS+=(--dry-run); fi
+          python -m scripts.fsa.collect "${ARGS[@]}" 2>&1 | tee fsa_run.log
+
+      - name: Keep the run log (and dry-run PDFs)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: fsa-run
+          path: |
+            fsa_run.log
+            data/raw/fsa_store/
+          retention-days: 3
+          if-no-files-found: ignore
+
+      - name: Commit manifests and push
+        if: ${{ !inputs.dry_run }}
+        run: |
+          git config user.name "spt-data-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/fsa config/fsa_universe.csv
+          git diff --cached --quiet && { echo "Nothing to commit"; exit 0; }
+          git commit -m "fsa: PDF collection ${{ inputs.release_tag }} $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3 4; do
+            if git pull --rebase -X theirs && git push; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep 15
+          done
+          echo "Push failed after 4 attempts"; exit 1

@@ -5,3 +5,6 @@ __pycache__/
 .pytest_cache/
 desktop/*.log
 .DS_Store
+# PDFs belong on GitHub Release assets, never in git (Phase 3)
+data/fsa/**/*.pdf
+*.pdf.part
