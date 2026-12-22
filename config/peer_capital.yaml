@@ -1,0 +1,14 @@
+bank:
+  min_crar_pct: 10.0
+  ccb_pct: 2.5
+  required_crar_pct: 12.5
+  min_cet1_pct: 4.5
+  required_cet1_pct: 7.0
+  min_tier1_pct: 6.0
+  min_leverage_pct: 3.75
+  min_lcr_pct: 100.0
+  min_nsfr_pct: 100.0
+nbfi:
+  min_car_pct: 10.0
+  min_tier1_pct: 5.0
+  min_capital_floor_bdt_mn: 1000

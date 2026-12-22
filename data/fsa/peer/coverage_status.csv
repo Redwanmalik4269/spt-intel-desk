@@ -1,0 +1,58 @@
+ticker,name,sector,latest_fy,car,coverage,gaps
+ABBANK,AB Bank,Bank,2025.0,-3.78,Full,
+ALARABANK,Al-Arafah Islami Bank,Bank,2025.0,10.72,Full,
+BRACBANK,BRAC Bank,Bank,2025.0,15.63,Full,
+BANKASIA,Bank Asia,Bank,2025.0,15.32,Full,
+CITYBANK,City Bank,Bank,2025.0,15.74,Full,
+DHAKABANK,Dhaka Bank,Bank,2025.0,13.39,Full,
+EBL,Eastern Bank,Bank,2025.0,15.49,Full,
+ICBIBANK,ICB Islamic Bank,Bank,2025.0,-286.55,Full,
+IFIC,IFIC Bank,Bank,2025.0,1.82,Full,
+ISLAMIBANK,Islami Bank Bangladesh,Bank,2025.0,6.42,Full,
+JAMUNABANK,Jamuna Bank,Bank,2025.0,16.75,Full,
+MERCANBANK,Mercantile Bank,Bank,2025.0,12.52,Full,
+MIDLANDBNK,Midland Bank,Bank,2025.0,15.92,Full,
+MTB,Mutual Trust Bank,Bank,2025.0,13.59,Full,
+NCCBANK,NCC Bank,Bank,2025.0,15.54,Full,
+NRBBANK,NRB Bank,Bank,2025.0,13.97,Full,
+NBL,National Bank,Bank,2025.0,-5.48,Full,
+ONEBANKPLC,ONE Bank,Bank,2025.0,11.12,Full,
+PREMIERBAN,Premier Bank,Bank,2025.0,5.7,Full,
+PRIMEBANK,Prime Bank,Bank,2025.0,18.07,Full,
+RUPALIBANK,Rupali Bank,Bank,2025.0,2.93,Full,
+SBACBANK,SBAC Bank,Bank,2025.0,13.4,Full,
+STANDBANKL,Standard Islami Bank,Bank,2025.0,12.59,Full,
+TRUSTBANK,Trust Bank,Bank,2025.0,12.94,Full,
+UCB,United Commercial Bank,Bank,2025.0,8.42,Full,
+UTTARABANK,Uttara Bank,Bank,2025.0,17.11,Full,
+BDFINANCE,Bangladesh Finance,NBFI,2025.0,-31.96,Full,
+BIFC,Bangladesh Industrial Finance,NBFI,2025.0,-161.95,Full,
+BAYLEASING,Bay Leasing,NBFI,2025.0,-31.43,Full,
+DBH,DBH Finance,NBFI,2025.0,30.72,Full,
+FASFIN,FAS Finance,NBFI,2025.0,-316.87,Full,
+FIRSTFIN,First Finance,NBFI,2025.0,-71.18,Full,
+GSPFINANCE,GSP Finance,NBFI,2025.0,-25.08,Full,
+IDLC,IDLC Finance,NBFI,2025.0,17.82,Full,
+IPDC,IPDC Finance,NBFI,2025.0,17.14,Full,
+ICB,Investment Corporation of Bangladesh,NBFI,2026.0,18.22,Full,
+ISLAMICFIN,Islamic Finance & Investment,NBFI,2025.0,1.75,Full,
+LANKABAFIN,LankaBangla Finance,NBFI,2025.0,11.13,Full,
+MIDASFIN,MIDAS Financing,NBFI,2025.0,-26.44,Full,
+NHFIL,National Housing Finance,NBFI,2025.0,18.74,Full,
+PREMIERLEA,Premier Leasing,NBFI,2025.0,-83.43,Full,
+UNITEDFIN,United Finance,NBFI,2025.0,18.45,Full,
+NRBCBANK,NRBC Bank,Bank,,,Not covered,folder empty; nothing on collector release
+SHAHJABANK,Shahjalal Islami Bank,Bank,,,Not covered,folder empty; nothing on collector release
+SOUTHEASTB,Southeast Bank,Bank,,,Not covered,folder empty; nothing on collector release
+EXIMBANK,EXIM Bank,Bank,2024.0,9.71,Partial,no FY2025 report; prior-year capital/RWA not available
+FIRSTSBANK,First Security Islami Bank,Bank,2024.0,4.92,Partial,no FY2025 report
+PUBALIBANK,Pubali Bank,Bank,2023.0,13.87,Partial,latest report in folder is FY2023
+SIBL,Social Islami Bank,Bank,2024.0,6.43,Partial,no FY2025 report
+UNIONBANK,Union Bank,Bank,2023.0,11.11,Partial,latest report in folder is FY2023
+FAREASTFIN,Fareast Finance,NBFI,2024.0,-79.5,Partial,no FY2025 report
+ILFSL,International Leasing,NBFI,2024.0,-117.27,Partial,no FY2025 report
+PLFSL,Peoples Leasing,NBFI,2025.0,-554.95,Partial,prior-year ratio does not reconcile
+PHOENIXFIN,Phoenix Finance,NBFI,2025.0,-108.81,Partial,prior-year ratio does not reconcile
+PRIMEFIN,Prime Finance,NBFI,2023.0,1.78,Partial,latest report in folder is FY2023
+UNIONCAP,Union Capital,NBFI,2025.0,-83.02,Partial,Tier 1 ratio not disclosed
+UTTARAFIN,Uttara Finance,NBFI,2021.0,-5.72,Partial,latest report in folder is FY2021; prior-year ratio not available

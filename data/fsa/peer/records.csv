@@ -1,0 +1,189 @@
+ticker,fy,scope,tier1,tier2,total_capital,rwa,car_pct,tier1_ratio_pct,cet1_ratio_pct,surplus,source_file,pdf_page,notes
+IDLC,2025,solo,16728,999,17727,99464,17.82,16.82,,,IDLC_2025_Annual_Report,170;267,BDT mn
+IDLC,2025,conso,21806,1003,22809,102297,22.30,21.32,,,IDLC_2025_Annual_Report,170;267,
+IDLC,2024,solo,15637,972,16609.90,98510.44,16.86,15.87,,6758.85,IDLC_2024_Annual_Report,152;248;330,
+IDLC,2024,conso,20061,988,21049.46,99794.00,21.09,20.10,,11070.06,IDLC_2024_Annual_Report,152;248;330,
+IDLC,2023,solo,,,15577.29,97915.40,15.91,,,5785.75,IDLC_2024_Annual_Report,330,prior-year column
+IDLC,2023,conso,,,19702.48,102166.63,19.28,,,9485.82,IDLC_2024_Annual_Report,330,prior-year column
+IPDC,2025,solo,6874.88,1990.07,8864.94,51707.12,17.14,13.30,,3694.23,IPDC_2025_Annual_Report,204;285,no subsidiaries consolidated
+IPDC,2024,solo,6618.63,2354.88,8973.51,49593.15,18.09,,,4014.20,IPDC_2025_Annual_Report,285,prior-year column; 5-yr table on p204 prints RWA 49493 (typo; 49593 reconciles to 18.09%)
+IPDC,2023,solo,,,9017,49765,18.12,,,,IPDC_2025_Annual_Report,204,5-year table
+IPDC,2022,solo,,,7756,48708,15.92,,,,IPDC_2025_Annual_Report,204,5-year table
+IPDC,2021,solo,,,7508,47970,15.65,,,,IPDC_2025_Annual_Report,204,5-year table
+LANKABAFIN,2025,conso,,,9055.25,68572.32,13.21,11.98,,2198.02,LANKABAFIN_2025_Annual_Report,145,
+LANKABAFIN,2024,conso,,,11570.55,58796.19,19.68,18.19,,5690.93,LANKABAFIN_2025_Annual_Report,145,prior-year column
+LANKABAFIN,2025,solo,,,7239.26,65021.76,11.13,10.54,,737.09,LANKABAFIN_2025_Annual_Report,145,
+LANKABAFIN,2024,solo,,,7128.00,55283.02,12.89,12.20,,1599.69,LANKABAFIN_2025_Annual_Report,145,prior-year column
+LANKABAFIN,2023,conso,,,12451.75,75416.35,16.51,14.52,,4910.11,LANKABAFIN_2024_Annual_Report,139,prior-year column
+LANKABAFIN,2023,solo,,,9713.72,68627.40,14.15,12.13,,2850.98,LANKABAFIN_2024_Annual_Report,139,prior-year column
+UNIONCAP,2025,solo,,,-10949.21,13188.09,-83.02,,,-12268.02,UNIONCAP_2025_Annual_Report,189,TC derived = surplus + 10% RWA
+UNIONCAP,2024,solo,,,-10579.78,13830.09,-76.50,,,-11962.79,UNIONCAP_2025_Annual_Report,189,prior-year column; TC derived
+UNIONCAP,2025,conso,-11301.04,145.09,-11155.96,11979.99,-93.12,-94.33,,-12353.95,UNIONCAP_2025_Annual_Report,189;95,
+UNIONCAP,2024,conso,-10876.08,153.00,-10723.09,12568.76,-85.32,-86.54,,-11979.96,UNIONCAP_2025_Annual_Report,189;24,prior-year column
+NHFIL,2025,solo,2196.08,142.70,2338.78,12478.25,18.74,,,1090.96,NHFIL_2025_Annual_Report,100;158,
+NHFIL,2024,solo,,,2245.39,12808.02,17.53,,,964.59,NHFIL_2025_Annual_Report,158,prior-year column
+PLFSL,2025,solo,-44286.79,2.57,-44284.21,7979.90,-554.95,-554.98,,-45082.20,PLFSL_2025_Annual_Report,117,Pillar 3 table p44 prints -552.34%
+PLFSL,2024,solo,-42674.63,1.30,-42673.33,9040.50,-391.60,-393.28,,-43673.33,PLFSL_2025_Annual_Report,117,CHECK: reported CAR does not reconcile (TC/RWA = -472%)
+FIRSTFIN,2025,solo,,,-5907.53,8298.99,-71.18,-71.30,,-6907.53,FIRSTFIN_2025_Annual_Report,104;68,required = Tk100 crore floor; auditor notes CRAR -71.18%
+FIRSTFIN,2024,solo,,,-5212.32,8280.54,-62.95,-63.02,,-6212.32,FIRSTFIN_2025_Annual_Report,104,prior-year column
+GSPFINANCE,2025,conso,-4039.44,1076.02,-2963.42,13259.41,-22.35,-30.46,,-4289.36,GSPFINANCE_2025_Audited_Financial_Statements,52,scanned; read from page image
+GSPFINANCE,2024,conso,-1113.74,974.85,-138.89,13909.62,-1.00,-8.01,,-1529.95,GSPFINANCE_2025_Audited_Financial_Statements,52,prior-year column; scanned
+GSPFINANCE,2025,solo,-4333.50,1073.81,-3263.19,13013.50,-25.08,,,-4564.54,GSPFINANCE_2025_Audited_Financial_Statements,52;68,scanned; CAR computed TC/RWA; components sum to -3259.69
+GSPFINANCE,2024,solo,-1642.18,974.85,-667.33,13338.17,-5.00,,,,GSPFINANCE_2025_Audited_Financial_Statements,52;68,prior-year column; CAR computed
+BDFINANCE,2025,solo,-5805.76,442.39,-5363.37,16779.78,-31.96,-34.60,,-7041.34,BDFINANCE_2025_Annual_Report,143;330;390,
+BDFINANCE,2024,solo,-5950.61,449.01,-5501.60,16269.98,-33.81,-36.57,,-7128.60,BDFINANCE_2025_Annual_Report,143,5-year table
+BDFINANCE,2023,solo,1385.07,481.99,1867.06,17480.97,10.68,7.92,,118.97,BDFINANCE_2025_Annual_Report,143,5-year table
+BDFINANCE,2022,solo,2631.85,419.38,3051.23,17186.67,17.75,15.31,,1332.57,BDFINANCE_2025_Annual_Report,143,5-year table
+BDFINANCE,2021,solo,2543.56,407.21,2950.76,16156.55,18.26,15.74,,1335.11,BDFINANCE_2025_Annual_Report,143,5-year table
+BDFINANCE,2025,conso,,,,,-24.39,,,-7142.11,BDFINANCE_2025_Annual_Report,46;390,CAR from group 5-year highlights
+BDFINANCE,2024,conso,,,,,-25.12,,,,BDFINANCE_2025_Annual_Report,46,group 5-year highlights
+ISLAMICFIN,2025,solo,84.43,84.43,168.87,9624.80,1.75,0.88,,-831.13,ISLAMICFIN_2025_Annual_Report,167;21,required = Tk100 crore floor; Tier 2 capped at Tier 1; BB-approved deferral of Tk62.07 crore provision not deducted from Tier 1
+ISLAMICFIN,2024,solo,28.17,28.17,56.33,11066.97,0.51,0.25,,-1050.37,ISLAMICFIN_2025_Annual_Report,167,prior-year column
+PREMIERLEA,2025,solo,,,-12958.39,15532.50,-83.43,-84.92,,-14511.64,PREMIERLEA_2025_Annual_Report,129;143,
+PREMIERLEA,2024,solo,,,-10044.84,16053.90,-62.57,-63.98,,-11650.23,PREMIERLEA_2025_Annual_Report,129,prior-year column
+PREMIERLEA,2025,conso,-13611.04,231.39,-13379.66,15343.60,-87.20,-88.71,,-14914.02,PREMIERLEA_2025_Annual_Report,130;79,
+PREMIERLEA,2024,conso,,,-10452.64,16441.80,-63.95,-65.34,,-12087.08,PREMIERLEA_2025_Annual_Report,130,prior-year column
+PHOENIXFIN,2025,solo,-17497.63,251.02,-17246.61,15849.51,-108.81,-109.68,,-18831.56,PHOENIXFIN_2025_Annual_Report,140;103,auditor qualification on CRAR; CHECK-T1: reported Tier 1 ratio -109.68% vs Tier 1/RWA -110.40%
+PHOENIXFIN,2024,solo,-14194.58,462.77,-13731.81,16172.21,-84.91,-87.77,,-15349.03,PHOENIXFIN_2025_Annual_Report,140,prior-year column; Tier 2 derived
+BIFC,2025,solo,-13825.88,190.30,-13635.58,8419.51,-161.95,,,-14635.58,BIFC_2025_Annual_Report,107,scanned; read from page image; required = Tk100 crore floor
+BIFC,2024,solo,-13082.60,194.99,-12887.61,9001.11,-143.18,,,-13887.61,BIFC_2025_Annual_Report,107,prior-year column; scanned
+EBL,2025,solo,47203.07,14454.33,61657.40,397918.94,15.49,11.86,11.86,,EBL_2025_Annual_Report,274;216,leverage 5.46%
+EBL,2024,solo,40343.01,11502.65,51845.66,343105.40,15.11,11.76,11.76,,EBL_2025_Annual_Report,274,prior-year column; ratios computed; leverage 5.66%
+EBL,2025,conso,45889,14454,60344,405665,14.88,11.31,11.31,,EBL_2025_Annual_Report,215;216,
+BRACBANK,2025,conso,106774.27,20653.17,127427.45,648694.34,19.64,16.46,16.46,46340.66,BRACBANK_2025_Annual_Report,551;460,reported surplus vs 12.5%
+BRACBANK,2024,conso,86095.85,12662.62,98758.48,518414.11,19.05,16.61,16.61,33956.71,BRACBANK_2025_Annual_Report,551,prior-year column; ratios computed
+BRACBANK,2025,solo,72488.91,20653.17,93142.09,596040.69,15.63,12.16,12.16,18637.00,BRACBANK_2025_Annual_Report,551;460,
+BRACBANK,2024,solo,58978.92,12662.62,71641.54,479280.73,14.95,12.31,12.31,11731.45,BRACBANK_2025_Annual_Report,551,prior-year column; ratios computed
+ISLAMIBANK,2025,conso,75609.99,24996.30,100606.29,1524596.39,6.60,4.96,4.24,-89968.26,ISLAMIBANK_2025_Annual_Report,301;136,BB forbearance; surplus vs 12.5%
+ISLAMIBANK,2025,solo,73555.61,24996.30,98551.91,1536073.55,6.42,4.79,4.07,-93457.29,ISLAMIBANK_2025_Annual_Report,301;136;218,BB forbearance; auditor: provision shortfall Tk84615 crore; CRAR without forbearance -48.67%
+ISLAMIBANK,2024,conso,75228.25,27208.40,102436.65,1329695.44,7.70,5.66,4.83,-63775.28,ISLAMIBANK_2025_Annual_Report,301,prior-year column
+UCB,2025,solo,37314.27,17491.55,54805.83,651217.42,8.42,5.73,4.85,-26596.35,UCB_2025_Annual_Report,324;190;206,below 10% minimum; auditor: unadjusted shortfall Tk5594.93 crore (provisions and other assets)
+UCB,2024,solo,36171.85,17687.16,53859.01,508702.24,10.59,7.11,5.99,-9728.77,UCB_2025_Annual_Report,324;190,prior-year column; ratios computed
+UCB,2025,conso,34915.85,17959.71,52875.56,664475.00,7.96,5.25,4.40,-30183.82,UCB_2025_Annual_Report,324;206,
+UCB,2024,conso,34371.22,17756.15,52127.37,512385.42,10.17,6.71,5.60,-11920.81,UCB_2025_Annual_Report,324,prior-year column; ratios computed
+TRUSTBANK,2025,solo,30974.70,15922.74,46897.44,362465.69,12.94,8.55,7.44,,TRUSTBANK_2025_Annual_Report,328;329;230,
+TRUSTBANK,2024,solo,28759.03,14414.29,43173.31,327365.35,13.19,8.79,7.56,,TRUSTBANK_2025_Annual_Report,328;329,prior-year column; RWA summed from components
+TRUSTBANK,2025,conso,,,46346.18,363098.61,12.76,8.45,7.35,,TRUSTBANK_2025_Annual_Report,230;330,
+BANKASIA,2025,solo,34179.05,12225.49,46404.53,302900.61,15.32,11.28,10.07,8541.96,BANKASIA_2025_Annual_Report,351;165,surplus vs 12.5%
+BANKASIA,2024,solo,31180.60,10366.17,41546.77,266182.74,15.61,11.71,10.33,8273.93,BANKASIA_2025_Annual_Report,351,prior-year column; Tier 1 derived
+BANKASIA,2025,conso,34189.92,12225.49,46415.40,306762.27,15.13,11.15,9.95,8070.12,BANKASIA_2025_Annual_Report,351;165,
+BANKASIA,2024,conso,31207.26,10366.17,41573.43,270139.96,15.39,11.55,10.19,7805.94,BANKASIA_2025_Annual_Report,351,prior-year column; CRAR computed
+NCCBANK,2025,solo,31501.40,8403.00,39904.40,256790.90,15.54,12.27,10.32,7805.53,NCCBANK_2025_Annual_Report,320;73;204,surplus vs 12.5%; Tier 2 from Pillar 3 (crore); CET1 from Pillar 3 (crore)
+NCCBANK,2024,solo,,,32216.27,212837.61,15.14,,,5611.56,NCCBANK_2025_Annual_Report,320,prior-year column; TC and RWA derived from surplus and 12.5% requirement
+NCCBANK,2025,conso,,,40500.65,255841.33,15.83,,,,NCCBANK_2025_Annual_Report,320;73,CRAR computed
+NCCBANK,2024,conso,,,32637.54,212588.94,15.35,,,,NCCBANK_2025_Annual_Report,320,prior-year column; CRAR computed
+MIDLANDBNK,2025,solo,9370.07,684.56,10054.63,63142.51,15.92,14.84,14.84,,MIDLANDBNK_2025_Annual_Report,165;76,BDT mn
+MIDLANDBNK,2024,solo,,,9389.35,55955.60,16.78,,,,MIDLANDBNK_2025_Annual_Report,76,prior-year; TC computed from CRAR x RWA
+MIDLANDBNK,2025,conso,9363.12,684.56,10047.68,,15.91,14.82,14.82,,MIDLANDBNK_2025_Annual_Report,165,
+MTB,2025,conso,28075.51,14128.18,42203.69,311418.25,13.55,9.02,7.73,11061.87,MTB_2025_Annual_Report,346;428,surplus vs 10%
+MTB,2025,solo,27596.93,14128.18,41725.12,306953.72,13.59,8.99,7.69,11029.74,MTB_2025_Annual_Report,346;428,surplus vs 10%
+MTB,2024,conso,24675.36,12337.83,37013.20,271812.96,13.62,9.08,7.61,9831.90,MTB_2025_Annual_Report,346,prior-year column
+MTB,2024,solo,24296.73,12093.88,36390.61,267645.43,13.60,9.08,7.58,9626.06,MTB_2025_Annual_Report,346;428,prior-year column
+JAMUNABANK,2025,solo,27335.40,8594.80,35930.18,214565.84,16.75,12.74,10.88,9109.50,JAMUNABANK_2025_Annual_Report,416;422;641;641,Tier split from crore table; surplus vs 12.5%; CET1 Tk23335.39 mn
+JAMUNABANK,2024,solo,23307.30,8039.90,31347.20,191521.40,16.37,12.17,,,JAMUNABANK_2025_Annual_Report,416,prior-year column (crore x10)
+JAMUNABANK,2025,conso,27218.80,8676.50,35895.27,214997.49,16.70,12.66,,9020.60,JAMUNABANK_2025_Annual_Report,422;641,Tier split derived from ratios
+MERCANBANK,2025,solo,28612.21,7419.25,36031.46,287786.45,12.52,9.94,8.68,58.15,MERCANBANK_2025_Annual_Report,287;66;162,surplus vs 12.5% only Tk58 mn
+MERCANBANK,2024,solo,27715.38,11033.18,38748.56,296518.31,13.07,9.35,8.12,1683.77,MERCANBANK_2025_Annual_Report,287,prior-year column; ratios computed
+MERCANBANK,2025,conso,,,,,12.51,9.97,8.72,,MERCANBANK_2025_Annual_Report,162,
+NRBBANK,2025,solo,8092.15,1967.72,10059.86,71997.42,13.97,11.24,11.24,,NRBBANK_2025_Annual_Report,112;122;232,BB-approved deferral of Tk1800 mn provision shortfall
+NRBBANK,2025,conso,8121.32,1968.26,10089.58,71690.90,14.07,11.33,11.33,,NRBBANK_2025_Annual_Report,112,
+NRBBANK,2024,solo,7882.94,1211.59,9094.53,62548.30,14.54,,,,NRBBANK_2025_Annual_Report,232,prior-year column; RWA not captured; CRAR from p232; RWA derived = TC/CRAR
+UTTARABANK,2025,conso,28994.06,3343.80,32337.86,188704.81,17.14,15.36,15.36,,UTTARABANK_2025_Annual_Report,179;249,column order (conso/solo) assumed; values near-identical
+UTTARABANK,2025,solo,28913.34,3343.80,32257.14,188495.86,17.11,15.34,15.34,,UTTARABANK_2025_Annual_Report,179;250,column order assumed
+UTTARABANK,2024,conso,24514.29,1339.50,25853.79,158486.31,16.31,15.47,15.47,,UTTARABANK_2025_Annual_Report,179,prior-year column
+UTTARABANK,2024,solo,24514.76,1339.50,25854.26,158662.55,16.30,15.45,15.45,,UTTARABANK_2025_Annual_Report,179,prior-year column
+PREMIERBAN,2025,solo,14094.32,9808.77,23903.08,419256.80,5.70,3.36,2.88,-28504.02,PREMIERBAN_2025_Annual_Report,268;106;157,below 10% minimum; surplus vs 12.5%
+PREMIERBAN,2025,conso,13656.69,9808.77,23465.45,419950.51,5.59,3.25,2.78,-29028.36,PREMIERBAN_2025_Annual_Report,106;268,
+PREMIERBAN,2024,solo,24252.79,11714.85,35967.64,341087.45,10.54,7.11,6.52,-6668.29,PREMIERBAN_2025_Annual_Report,106;268,prior-year column
+PREMIERBAN,2024,conso,23955.64,11714.85,35670.49,341256.17,10.45,7.02,6.43,-6986.53,PREMIERBAN_2025_Annual_Report,106,prior-year column
+ABBANK,2025,conso,,,-17285.06,513928.83,-3.36,,,-81526.16,ABBANK_2025_Annual_Report,196;136,TC derived = 12.5% RWA + surplus
+ABBANK,2024,conso,,,18327.58,478513.07,3.83,,,-41486.55,ABBANK_2025_Annual_Report,196,prior-year column; TC derived
+ABBANK,2025,solo,-28947.42,9708.29,-19239.13,509363.08,-3.78,-5.68,-6.80,,ABBANK_2025_Annual_Report,196,RWA as printed p196
+ABBANK,2024,solo,7432.73,9081.13,16513.86,475985.66,3.47,,,,ABBANK_2025_Annual_Report,196,prior-year Tier 1 only; prior-year column p196
+NBL,2025,solo,-37586.40,3346.30,-34240.10,624840.10,-5.48,-6.02,-6.02,-112345.10,NBL_2025_Annual_Report,85;118,crore x10; BB forbearance on provision shortfall Tk18608.33 crore; surplus vs 12.5%
+NBL,2025,conso,-37431.80,3346.30,-34085.50,625201.70,-5.45,-5.99,-5.99,,NBL_2025_Annual_Report,85,crore x10
+NBL,2024,solo,,,3830.90,592756.00,0.65,,,-70263.60,NBL_2025_Annual_Report,118,from auditor report: required Tk7409.45 crore at 12.5% and shortfall Tk7026.36 crore
+STANDBANKL,2025,solo,23258.30,5780.00,29038.28,230568.72,12.59,10.09,8.19,5981.40,STANDBANKL_2025_Annual_Report,308;168,surplus vs 10%; provision deferral not adjusted from CET1
+STANDBANKL,2024,solo,,,29784.19,190303.88,15.65,,,10753.80,STANDBANKL_2025_Annual_Report,308,prior-year; TC derived
+STANDBANKL,2025,conso,23201.70,5780.00,28981.67,235099.70,12.33,9.87,8.03,5471.70,STANDBANKL_2025_Annual_Report,308;168,
+STANDBANKL,2024,conso,,,29800.95,195280.34,15.26,,,10272.91,STANDBANKL_2025_Annual_Report,308,prior-year; TC derived
+RUPALIBANK,2025,solo,15359.00,2126.30,17485.30,596301.90,2.93,2.58,2.58,-42144.90,RUPALIBANK_2025_Annual_Report,73;139,state-owned; crore x10; surplus vs 10%
+RUPALIBANK,2024,solo,15512.50,1124.10,16636.60,563462.00,2.95,2.75,2.75,-39709.60,RUPALIBANK_2025_Annual_Report,139,prior-year; RWA derived from 10% requirement
+ONEBANKPLC,2025,solo,18303.63,6724.11,25027.74,225059.21,11.12,8.13,6.63,2521.82,ONEBANKPLC_2025_Annual_Report,231;135,surplus vs 10%; below 12.5% incl buffer
+ONEBANKPLC,2024,solo,21694.27,8394.59,30088.86,221314.35,13.60,9.80,8.00,7957.43,ONEBANKPLC_2025_Annual_Report,231,prior-year column
+ONEBANKPLC,2025,conso,18862.90,6713.82,25576.72,225840.22,11.33,8.35,6.85,2992.70,ONEBANKPLC_2025_Annual_Report,232;135,
+ONEBANKPLC,2024,conso,22160.66,8396.40,30557.06,222002.00,13.76,9.98,8.18,8356.86,ONEBANKPLC_2025_Annual_Report,232,prior-year column
+ALARABANK,2025,solo,27513.83,13921.78,41435.61,386640.53,10.72,7.12,5.82,,ALARABANK_2025_Annual_Report,258;259;57,BB allowed unadjusted provision shortfall Tk5393.19 crore
+ALARABANK,2025,conso,29352.53,13921.78,43274.31,390407.86,11.08,7.52,6.24,,ALARABANK_2025_Annual_Report,258;259,
+ALARABANK,2024,solo,27320.31,13442.83,40763.14,336052.27,12.13,8.13,,,ALARABANK_2025_Annual_Report,57,prior-year; RWA derived from CRAR
+ALARABANK,2024,conso,,,42982.77,,,,,,ALARABANK_2025_Annual_Report,57,prior-year TC only
+SIBL,2024,solo,24898.92,8531.24,33430.15,519943.53,6.43,4.79,3.83,-18564.20,SIBL_2024_Annual_Report,294;87,surplus vs 10%; no FY2025 report in folder; BB deferral of provision shortfall
+SIBL,2023,solo,26306.00,12438.63,38744.63,305922.96,12.66,8.60,7.07,8152.33,SIBL_2024_Annual_Report,294,prior-year column; CRAR computed
+SIBL,2024,conso,24957.85,8531.24,33489.09,521134.54,6.43,4.79,3.83,-18624.37,SIBL_2024_Annual_Report,295,
+SIBL,2023,conso,26402.42,12488.16,38890.58,306807.99,12.68,8.61,7.08,8209.78,SIBL_2024_Annual_Report,295,prior-year column
+CITYBANK,2025,solo,59034.90,17298.03,76332.94,485050.73,15.74,12.17,11.35,,CITYBANK_2025_Annual_Report,356;357;170;173,
+CITYBANK,2024,solo,47898.98,17479.92,65378.90,409301.33,15.97,11.70,10.73,,CITYBANK_2025_Annual_Report,356;357,prior-year column
+CITYBANK,2025,conso,58957.88,16619.79,75577.67,487240.88,15.51,12.10,11.28,,CITYBANK_2025_Annual_Report,356;357,
+CITYBANK,2024,conso,47576.96,16773.16,64350.12,420621.84,15.30,11.31,10.36,,CITYBANK_2025_Annual_Report,356;357,prior-year column
+DHAKABANK,2025,solo,24931.40,13931.40,38869.11,290237.43,13.39,8.59,7.90,2589.43,DHAKABANK_2025_Annual_Report,362,TC and RWA derived from 12.5% requirement and surplus; tiers from ratios; CET1 ratio computed: Tier 1 less Tk2000 mn AT1
+DHAKABANK,2024,solo,22857.50,12660.40,35507.02,264861.06,13.41,8.63,,2399.38,DHAKABANK_2025_Annual_Report,362,prior-year; derived
+DHAKABANK,2025,conso,25600.89,14489.39,40090.28,292014.64,13.73,8.77,,3588.46,DHAKABANK_2025_Annual_Report,362;363,RWA derived from 12.5% requirement
+DHAKABANK,2024,conso,23344.11,12959.98,36304.09,270566.72,13.42,8.63,,2483.25,DHAKABANK_2025_Annual_Report,363,prior-year; RWA derived
+IFIC,2025,solo,2445.57,8197.76,10643.33,584798.35,1.82,0.42,0.42,,IFIC_2025_FY_basel-pillar3_combined_1e0b85fe,9;10,from collector release (Pillar 3); Tier 1 net of DTA deduction; RWA derived = TC/CRAR
+IFIC,2025,conso,6298.62,8484.14,14782.76,603378.00,2.45,1.04,1.04,,IFIC_2025_FY_basel-pillar3_combined_1e0b85fe,9;10,from collector release; RWA derived; tiers derived from ratios
+PRIMEBANK,2025,solo,41023.60,9868.90,50892.50,281593.20,18.07,14.57,14.57,,PRIMEBANK_2025_FY_basel-pillar3_combined_30aa4fcb,3;4,from collector release (Pillar 3); crore x10; eligible capital after deductions; Tier 1 net of regulatory deductions (gross Tier 1 less Tk432.05 crore)
+PRIMEBANK,2025,conso,40556.20,9868.90,50425.10,283139.00,17.81,14.32,14.32,,PRIMEBANK_2025_FY_basel-pillar3_combined_30aa4fcb,3;4,crore x10; Tier 1 net of regulatory deductions (gross Tier 1 less Tk472.40 crore)
+PRIMEBANK,2024,solo,,,46234.40,266198.10,17.37,12.74,12.74,,PRIMEBANK_2024_FY_basel-pillar3_combined_07c926b8,4,crore x10
+PRIMEBANK,2024,conso,,,45298.80,266466.00,17.00,12.38,12.38,,PRIMEBANK_2024_FY_basel-pillar3_combined_07c926b8,4,crore x10
+IFIC,2024,solo,26355.60,10266.12,36621.72,503737.55,7.27,5.23,5.23,,IFIC_2024_FY_basel-pillar3_combined_7948e8fc,4;5,from collector release; RWA derived; tiers derived from ratios
+IFIC,2024,conso,30188.20,10540.38,40728.58,511665.58,7.96,5.90,5.90,,IFIC_2024_FY_basel-pillar3_combined_7948e8fc,4;5,from collector release; RWA derived
+UNITEDFIN,2025,solo,3349.10,153.00,3502.10,18979.20,18.45,17.65,,1604.20,UNITEDFIN_2025_FY_basel-pillar3_combined_d797255a,2,from collector release (Pillar 3); crore x10; CAR computed; surplus vs 10%
+ICBIBANK,2025,solo,-15477.60,15.00,-15462.60,5396.00,-286.55,-286.82,-286.82,-20462.60,ICBIBANK_2025_FY_basel-pillar3_combined_3274c5b6,3,"from collector release; crore x10; required = Tk500 crore floor; RWA derived; no AT1, so CET1 ratio = Tier 1 ratio"
+DBH,2025,solo,10051.66,356.78,10408.44,33875.96,30.72,29.67,,7020.84,DBH_2025_FY_annual-report_unspecified_83dafc1b,299;19,from collector release; CAR computed
+DBH,2024,solo,9398.26,338.89,9737.15,31965.79,30.46,29.40,,6540.57,DBH_2025_FY_annual-report_unspecified_83dafc1b,299,prior-year column; CAR computed
+BAYLEASING,2025,solo,-3419.71,253.67,-3166.03,10074.50,-31.43,-33.94,,-4173.48,BAYLEASING_2025_FY_annual-report_unspecified_d0d27ce5,116,from collector release
+BAYLEASING,2024,solo,-3159.46,256.74,-2902.72,10214.60,-28.42,-30.93,,-3924.18,BAYLEASING_2025_FY_annual-report_unspecified_d0d27ce5,116,prior-year column
+BAYLEASING,2025,conso,-3063.50,253.70,-2809.80,11497.00,-24.44,-26.65,,,BAYLEASING_2025_FY_annual-report_unspecified_d0d27ce5,51;50,crore x10; CHECK: p51 table differs from note 13.03 and page does not label it consolidated
+FAREASTFIN,2024,solo,-8360.76,136.06,-8224.71,10345.13,-79.50,-80.82,,-9259.22,FAREASTFIN_2024_FY_fin-statements_unspecified_aa95574b,43,from collector release; scanned; read from page image; no FY2025 report
+FAREASTFIN,2023,solo,-7519.04,138.66,-7380.38,10558.97,-69.90,-71.21,,-8436.28,FAREASTFIN_2024_FY_fin-statements_unspecified_aa95574b,43,prior-year column
+EXIMBANK,2024,solo,36551.90,15154.50,51706.40,532506.70,9.71,6.86,5.74,,EXIMBANK_2024_Annual_Report,163;164;256,crore x10; RWA derived = TC/CRAR; BB allowed unadjusted provision shortfall Tk11087.97 crore; no FY2025 report
+EXIMBANK,2024,conso,,,52148.50,533216.80,9.78,6.92,,,EXIMBANK_2024_Annual_Report,164,crore x10; RWA derived
+EXIMBANK,2023,solo,,,,,14.48,,,,EXIMBANK_2024_Annual_Report,256,5-year table
+FIRSTSBANK,2024,solo,24952.98,3408.28,28361.26,575894.04,4.92,4.33,3.29,-29228.15,FIRSTSBANK_2024_Audited_Financial_Statements,84;3,scanned; read from page image; surplus vs 10%; auditor: CRAR about -80% if unadjusted provision shortfall were deducted; no FY2025 report
+FIRSTSBANK,2023,solo,29560.84,11114.02,40674.86,341455.47,11.91,8.66,7.12,6529.31,FIRSTSBANK_2024_Audited_Financial_Statements,84,prior-year column
+FASFIN,2025,conso,-22261.83,67.32,-22194.51,6799.08,-326.43,,,-23194.51,FASFIN_2025_Audited_Financial_Statements,60;61,scanned; read from page image; required = Tk100 crore floor; operational-risk RWA reported negative (-2681.85 mn)
+FASFIN,2025,solo,-21718.83,67.32,-21651.51,6833.03,-316.87,-317.85,,-22651.51,FASFIN_2025_Audited_Financial_Statements,65,scanned (OCR); CAR computed; Tier 1 and Tier 2 from OCR text p65
+MIDASFIN,2025,solo,-2660.13,120.08,-2540.05,9606.10,-26.44,-27.69,,-3500.66,MIDASFIN_2025_Annual_Report,134,scanned; read from page image
+MIDASFIN,2024,solo,692.77,119.40,812.18,9996.79,8.12,6.93,,-187.50,MIDASFIN_2025_Annual_Report,134,prior-year column; below 10%
+IDLC,2022,solo,,,,,15.99,,,,IDLC_2025_Annual_Report,170,5-year chart
+IDLC,2021,solo,,,,,15.27,,,,IDLC_2025_Annual_Report,170,5-year chart
+IDLC,2022,conso,,,,,19.29,,,,IDLC_2025_Annual_Report,170,5-year chart
+IDLC,2021,conso,,,,,18.27,,,,IDLC_2025_Annual_Report,170,5-year chart
+ILFSL,2024,solo,-46390.66,17.11,-46373.55,39544.55,-117.27,-117.31,,-50328.00,ILFSL_2024_Annual_Report,170,scanned; read from page image; no FY2025 report
+ILFSL,2023,solo,-38061.82,41.07,-38020.75,37120.89,-102.42,-102.53,,-41732.83,ILFSL_2024_Annual_Report,170,prior-year column
+SBACBANK,2025,solo,10977.70,1189.50,12168.40,90800.00,13.40,12.09,12.09,,SBACBANK_2025_Annual_Report,179;178,scanned; read from page image; crore x10; RWA derived from 10% requirement (Tk908 crore)
+SBACBANK,2025,conso,11010.30,1185.90,12193.90,91220.00,13.37,12.07,12.07,,SBACBANK_2025_Annual_Report,179;178,scanned; read from page image; crore x10; RWA derived; tiers from ratios
+UNIONBANK,2023,solo,16237.96,5398.00,21635.96,194684.74,11.11,8.34,8.34,2167.48,UNIONBANK_2023_Annual_Report,227;16;157,latest report in folder is FY2023; surplus vs 10%; merged into Sammilito Islami Bank
+UNIONBANK,2022,solo,15174.57,6263.40,21437.97,187564.46,11.43,8.09,8.09,2681.52,UNIONBANK_2023_Annual_Report,227,prior-year column; Tier 2 derived
+PRIMEFIN,2023,solo,-119.98,405.25,285.26,15986.30,1.78,-0.75,,-1313.37,PRIMEFIN_2023_Annual_Report,109;56,latest report in folder is FY2023
+PRIMEFIN,2022,solo,1309.17,414.76,1723.93,13888.40,12.41,9.43,,335.09,PRIMEFIN_2023_Annual_Report,109,prior-year column
+PUBALIBANK,2022,solo,38872.16,19592.04,58464.20,422330.73,13.84,9.20,8.02,16231.13,PUBALIBANK_2022_Annual_Report,298;72,FY2023 report being read; surplus vs 10%; RWA derived from 10% requirement
+PUBALIBANK,2021,solo,,,52591.30,369575.88,14.23,9.10,8.35,15633.71,PUBALIBANK_2022_Annual_Report,298,prior-year column; RWA derived
+PUBALIBANK,2022,conso,39512.06,19592.04,59104.10,425175.79,13.90,9.29,,16586.52,PUBALIBANK_2022_Annual_Report,299;72,RWA derived
+PUBALIBANK,2021,conso,,,52626.25,372942.60,14.11,9.03,,15331.99,PUBALIBANK_2022_Annual_Report,299,prior-year column; derived
+UTTARAFIN,2021,solo,-3943.13,647.63,-3295.50,57623.06,-5.72,-6.84,,-9057.80,UTTARAFIN_2021_Audited_Financial_Statements,3;59,latest report in folder is FY2021; auditor report p3; Tier 2 derived
+ICB,2025,solo,24107.74,10294.21,34401.95,154368.35,22.29,15.62,,18965.12,ICB_FY2024-25_Audited_Annual_Accounts,41,June year-end: FY2024-25 (to 30 Jun 2025) shown as 2025; state-owned investment corporation
+ICB,2024,solo,36567.79,10787.76,47355.55,155882.23,30.38,23.46,,31767.33,ICB_FY2024-25_Audited_Annual_Accounts,41,FY2023-24 (to 30 Jun 2024); prior-year column
+ICB,2025,conso,32480.89,10619.96,43100.85,163794.91,26.31,19.83,,26721.36,ICB_FY2024-25_Audited_Annual_Accounts,41,FY2024-25 (June)
+ICB,2024,conso,45054.46,11113.47,56167.93,166468.88,33.74,27.06,,39521.05,ICB_FY2024-25_Audited_Annual_Accounts,41,FY2023-24 (June); prior-year column
+ICB,2026,solo,17519.29,10276.73,27796.02,152583.48,18.22,11.48,,12537.67,ICB_FY2025-26_Audited_Annual_Accounts,49,FY2025-26 (to 30 Jun 2026); scanned; read from page image; state-owned investment corporation
+ICB,2026,conso,26244.34,10601.54,36845.88,168977.73,21.81,15.53,,19948.11,ICB_FY2025-26_Audited_Annual_Accounts,49,FY2025-26 (to 30 Jun 2026); scanned; read from page image
+PUBALIBANK,2023,solo,43630.59,21801.21,65431.79,471883.27,13.87,9.25,8.19,18243.47,PUBALIBANK_2023_Annual_Report,343,latest report in folder is FY2023; scanned; read from page image; RWA derived from surplus vs 10%
+PUBALIBANK,2023,conso,44216.41,21801.21,66017.62,477844.75,13.82,9.25,,18233.15,PUBALIBANK_2023_Annual_Report,343,scanned; read from page image
+UNITEDFIN,2024,solo,3338.20,159.90,3498.10,17655.00,19.81,18.91,,,UNITEDFIN_2024_FY_basel-pillar3_combined_251b52e7,2,from collector release (Pillar 3); crore x10
+ICBIBANK,2024,solo,-14383.00,15.00,-14368.00,8356.00,-171.95,-172.13,-172.13,-19368.10,ICBIBANK_2024_FY_basel-pillar3_combined_45d96f63,3,from collector release; crore x10; RWA derived = TC/CRAR; required = Tk500 crore floor
+ISLAMIBANK,2024,solo,73463.75,27208.40,100672.15,1329222.04,7.57,5.52,4.70,-65480.61,ISLAMIBANK_2024_Annual_Report,293;127;212,BB forbearance; auditor: CRAR without forbearance -44.92%; surplus vs 12.5%; CET1 ratio computed
+FASFIN,2024,solo,-16993.59,70.14,-16923.45,9499.65,-178.15,-178.89,,-17923.45,FASFIN_2024_Annual_Report,121;27,required = Tk100 crore floor
+FASFIN,2024,conso,-18873.28,70.14,-18803.15,9624.46,-195.37,,,-19803.15,FASFIN_2024_Annual_Report,118,Tier 1 derived
+SBACBANK,2024,solo,10974.90,793.10,11769.90,85275.00,13.80,12.87,12.87,,SBACBANK_2024_Annual_Report,194,scanned; read from page image; crore x10; RWA derived from 10% requirement (Tk852.75 crore); tiers from ratios
+SBACBANK,2024,conso,11003.20,798.20,11798.90,85828.00,13.75,12.82,12.82,,SBACBANK_2024_Annual_Report,194,scanned; read from page image; crore x10; RWA derived; tiers from ratios

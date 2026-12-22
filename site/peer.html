@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Peer analysis | SP&amp;T Intelligence Desk</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <p class="brand">SP&amp;T Economic &amp; Market Intelligence Desk</p>
+    <nav aria-label="Sections">
+      <a href="index.html">Data Refresh Centre</a>
+      <a href="index.html#figures">Latest figures</a>
+      <a href="index.html#library">Data library</a>
+      <a href="global.html">Global &amp; commodities</a>
+      <a href="sectors.html">Sectors</a>
+      <a href="peer.html" aria-current="page">Peer analysis</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <section class="summary">
+    <h1>Peer analysis: capital adequacy</h1>
+    <p id="lede" class="lede">Loading…</p>
+    <dl id="kpis" class="counts"></dl>
+  </section>
+
+  <div class="peer-controls" id="controls" aria-label="Filters"></div>
+
+  <section id="rank-sec">
+    <div class="section-head"><h2 id="rank-title">Capital ratio ranking</h2><p class="hint" id="rank-hint"></p></div>
+    <div class="chart" id="rank"></div>
+  </section>
+
+  <section id="adj-sec">
+    <div class="section-head"><h2>How much does forbearance flatter the ratio?</h2>
+      <p class="hint">Reported capital ratio against the ratio if the provision shortfall the regulator allowed them to defer were charged against capital. Only institutions that disclose an uncharged shortfall are shown.</p></div>
+    <div class="chart" id="adj"></div>
+  </section>
+
+  <section>
+    <div class="section-head"><h2>Bad loans against capital</h2>
+      <p class="hint">Each dot is one institution. Bottom right is the danger zone: high non-performing loans and thin capital. Dashed lines mark the requirement and a 10% NPL level. Values beyond the frame are pinned to its edge.</p></div>
+    <div class="chart" id="scatter"></div>
+  </section>
+
+  <div class="two-col">
+    <section>
+      <div class="section-head"><h2>Quality of capital</h2>
+        <p class="hint">Tier 1 (core) and Tier 2 (supplementary) capital as % of risk-weighted assets. Institutions with negative capital are left out.</p></div>
+      <div class="chart" id="structure"></div>
+    </section>
+    <section>
+      <div class="section-head"><h2>Change over the year</h2>
+        <p class="hint">Change in the capital ratio from the prior year, in percentage points.</p></div>
+      <div class="chart" id="change"></div>
+    </section>
+  </div>
+
+  <section id="compare-sec">
+    <div class="section-head"><h2 id="compare-title">IDLC against chosen peers</h2>
+      <p class="hint">Pick up to five peers in the filters. The rank is among all institutions of the same sector in this analysis (1 = best).</p></div>
+    <div class="table-scroll"><table class="figures" id="compare"></table></div>
+    <h3 class="sub-h">Capital ratio over time</h3>
+    <p class="hint" id="trend-hint"></p>
+    <div class="chart" id="trend"></div>
+  </section>
+
+  <section>
+    <div class="section-head"><h2>Risk map</h2>
+      <p class="hint">Each cell tests one rule. ✕ fails, ✓ passes, a dash means not disclosed. Sorted by number of failures.</p></div>
+    <div class="table-scroll"><table class="heat" id="heat"></table></div>
+  </section>
+
+  <section>
+    <div class="section-head"><h2>All institutions</h2>
+      <p class="hint">Click a column heading to sort. Click a row for every metric, its source pages and the data checks.</p></div>
+    <div class="table-scroll"><table class="figures" id="table"></table></div>
+  </section>
+
+  <section id="trust">
+    <div class="section-head"><h2>Can I trust these numbers?</h2>
+      <p class="hint">Every figure was read from an annual report and recorded with its file and PDF page.</p></div>
+    <div id="trust-body"></div>
+  </section>
+</main>
+<footer class="wrap foot">
+  <p id="source-note"></p>
+  <p>Banks: requirement is a 12.5% capital to risk-weighted assets ratio (10% minimum plus a 2.5% conservation buffer), Basel III as applied by Bangladesh Bank. NBFIs: 10% of risk-weighted assets or Tk 100 crore, whichever is higher. Thresholds live in config/peer_capital.yaml. Amounts are in BDT crore.</p>
+  <p>Solo figures are used where the report labels them clearly; consolidated figures where it does not. This is an analysis of published reports, not a rating or a forecast.</p>
+  <p id="generated"></p>
+</footer>
+<div class="tip" id="tip" role="tooltip" hidden></div>
+<script src="assets/peer.js"></script>
+</body>
+</html>

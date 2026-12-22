@@ -8,6 +8,7 @@ Outputs
   refresh_status.json    source health for the Data Refresh Centre
   global.json            global economy and commodity prices in USD and BDT
   sectors.json           market size and growth by sector, export earnings, import bill
+  peer.json              capital adequacy peer analysis of listed banks and NBFIs (from data/fsa/peer/)
   catalog.json           indicator and source definitions (Methodology page, later phases)
   raw_series_index.json  list of auto-harvested met_* series awaiting mapping
   observations_current.csv  download of all current values (curated + manual)
@@ -25,7 +26,7 @@ import sys
 from datetime import date, datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
-from . import config, global_view, sector_view, state, store
+from . import config, global_view, peer_view, sector_view, state, store
 from .periods import month_end
 from .validate import find_gaps
 
@@ -273,6 +274,9 @@ def main(argv=None) -> int:
     _write_json(d / "library.json", out["library"])
     _write_json(d / "global.json", out["global"])
     _write_json(d / "sectors.json", out["sectors"])
+    peer = peer_view.build()
+    if peer.get("available"):
+        _write_json(d / "peer.json", {"generated_at": out["latest"]["generated_at"], **peer})
     sd = d / "series"
     sd.mkdir(parents=True, exist_ok=True)
     keep = set()

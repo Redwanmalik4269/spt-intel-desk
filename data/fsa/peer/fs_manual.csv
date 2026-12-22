@@ -1,0 +1,25 @@
+ticker,scope,total_assets,total_assets_prev,equity,equity_prev,retained,retained_prev,npat,npat_prev,bs_page,pl_page,note
+ALARABANK,conso,645256.74,618563.31,24370.85,24012.44,252.84,170.78,854.36,764.67,139.0,141.0,equity attributable to parent; NCI 1684.26
+ALARABANK,solo,640489.25,613307.7,24216.2,23853.17,98.19,11.5,865.12,744.24,145.0,147.0,
+ONEBANKPLC,solo,360112.87,338119.31,23367.33,23550.25,4572.34,4757.7,216.81,1279.79,166.0,168.0,
+ABBANK,solo,419108.16,409877.3,-32282.95,4780.26,-53507.36,-16416.65,-37062.21,-19179.48,145.0,147.0,
+ABBANK,conso,421894.09,412079.58,-32461.17,6439.56,-53892.09,-14963.19,-38891.72,-19056.93,140.0,142.0,equity attributable to parent
+FIRSTFIN,solo,8762.72,8867.34,-5453.71,-4488.31,-7009.1,-6043.7,-789.79,-696.76,76.0,77.0,total assets = total liabilities and equity
+GSPFINANCE,conso,,,-674.37,722.67,-4636.29,-3239.24,-1397.04,,12.0,14.0,scanned; equity attributable to parent
+PHOENIXFIN,solo,27381.3,27584.56,-16995.58,-13603.03,-20025.98,-16652.6,-3392.56,-8082.32,106.0,137.0,total assets = total liabilities and equity
+PREMIERLEA,conso,18013.26,18181.65,-13240.92,-10314.43,-15165.33,-12247.53,,,,,equity attributable to parent; NCI 425.88
+PREMIERLEA,solo,17727.66,17893.16,-13236.3,-10295.53,-15160.71,-12228.63,-2932.08,,100.0,,NPAT approximated by change in retained earnings (EPS -22.12 x 132.97m shares = -2941)
+BAYLEASING,conso,12939.05,13428.83,-2768.54,-3550.13,,,-968.41,-4389.81,,121.0,
+BAYLEASING,solo,12012.17,12445.92,,,,,-265.97,-3688.09,,117.0,
+STANDBANKL,conso,288112.84,270818.83,18897.44,18552.66,97.48,29.42,804.61,828.39,,,total assets = total liabilities and equity
+STANDBANKL,solo,285455.6,268227.74,18898.19,18535.9,98.41,12.83,820.49,812.58,262.0,264.0,
+TRUSTBANK,conso,623726.43,551099.49,28350.6,25284.93,5862.16,5051.08,3363.28,3525.95,259.0,261.0,equity attributable to parent
+TRUSTBANK,solo,620113.82,547114.68,28336.09,24985.58,5853.19,4753.61,3542.08,3604.69,264.0,268.0,NPAT from statement of changes in equity
+ONEBANKPLC,conso,360533.64,338651.62,23940.05,24043.49,5102.48,5212.69,296.28,1323.02,161.0,163.0,NPAT attributable to parent (total 297.54/1323.86)
+EXIMBANK,solo,626122.98,575618.92,31167.01,32700.58,,,464.83,3233.25,198.0,197.0,FY2024; from horizontal-analysis pages; basis not stated (assumed solo)
+PRIMEBANK,conso,648977.0,548118.0,46394.0,39020.0,,,8904.0,7446.0,8.0,8.0,BDT mn highlights; basis not stated - treated as consolidated
+FAREASTFIN,solo,10601.3,10910.39,-8287.27,-7439.54,,,,,13.0,,FY2024; scanned; total assets = total liabilities and equity
+SBACBANK,solo,132911.98,124498.70,11174.66,11075.58,,,6.50,112.41,294,296,scanned; OCR; balance sheet balances (liabilities 121737.32 + equity 11174.66)
+SBACBANK,conso,133029.48,124608.94,11214.72,11115.10,,,7.05,113.14,287,289,scanned; OCR
+FIRSTSBANK,solo,691205.74,659114.06,,,,,-3993.40,3240.09,100,100,FY2024; from financial highlights (solo) Annexure B; scanned - read from page image
+MIDASFIN,solo,,,,,,,-3366.7,,,72,NPAT from management discussion p72 (Tk336.67 crore loss); statements scanned

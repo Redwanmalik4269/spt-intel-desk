@@ -1,0 +1,48 @@
+ticker,npl_pct,npl_pct_prev,classified_mn,classified_mn_prev,prov_required_mn,prov_maintained_mn,prov_short_mn,deferral_mn,leverage_pct,leverage_pct_prev,lcr_pct,nsfr_pct,pages,note
+IDLC,4.43,4.45,,,,,,,,,,,159;204,classified loans to total loans (solo); a scorecard on p185 states 3.58% - not used
+IPDC,5.97,,,,3309.02,,,,7.12,7.49,,,84;140;276;70,total provision required p276; leverage from 5-year table p70
+DBH,0.84,0.97,,,,,,,,,,,19;83,
+LANKABAFIN,18.51,13.30,11478,8446,,,-9719.4,9719.4,,,,,55;62;77,"auditor: short provision Tk6850.9 mn on loans + Tk2868.5 mn on investment in subsidiaries, deferred by BB (Tk9719.4 mn); material uncertainty on going concern (p77); NPL company 18.51%, group 18.07%"
+NHFIL,9.88,11.46,,,,,,,,,,,13;60,
+UNITEDFIN,5.95,,,,,,,,,,,,82,
+BRACBANK,2.27,,,,18306,18750,444,,5.87,5.99,291.95,108.20,32;445;434;454;162,provision surplus; leverage solo 2025 5.87 / 2024 5.99 (p434 table: min 3.75 then solo/conso by year)
+EBL,2.24,3.34,10675,13718,,,,,5.46,5.66,252.73,113.11,68;74;80;274;65;81,
+CITYBANK,2.5,3.7,,,10995.71,14431.82,3436.11,,6.03,5.81,231.5,104.6,95;342;343;170;357;95,maintained = unclassified 10046.17 + classified 4385.65; coverage of classified loans 127%
+JAMUNABANK,3.94,6.92,,,10412.26,9278.66,-1133.60,,5.76,,279.32,114.12,127;599;606;334;438;81,maintained below required by Tk1133.6 mn (2024: 1090.9 mn) - check deferral
+MIDLANDBNK,3.08,3.78,,,,,,,6.83,8.23,224.89,100.70,71;14;152;176;152,
+NCCBANK,4.12,7.27,,,11261.47,11261.47,0,,6.70,7.49,122.23,106.27,74;300;98;76;98,required = maintained (incl. BB-directed provisions); NPL corrected 22 Dec: p74 table runs 2024 then 2025 (classified fell 38% to Tk10835.8 mn); narrative p74 says 4.15%; p361 4.11% / p362 4.12% (2025)
+BANKASIA,8.38,,24705.07,33477.95,29032.61,,,,5.36,,399.23,104.75,48;35;335;174;173,leverage 5.36 (solo p174); p48 quotes 5.66
+UTTARABANK,4.84,4.89,,,5974.9,7095.30,1120.40,,8.65,8.62,349.45,116.28,67;171;261;260;66;171,NPL: computed: NPL Tk10646.6 mn (2024: 10619.3) / (unclassified + NPL); Uttara 4.84% matches Bonik Barta report of the audited year-end NPL ratio
+MTB,5.77,6.95,,,,,,,4.73,,199.81,116.03,56;264;264,leverage p264 row: minimum 3.75 then 4.73 and 4.78 - solo/conso order assumed
+DHAKABANK,3.77,,10402,14341,19144.61,19144.61,0,,4.42,4.20,112.87,105.44,47;18;345;280;280;278,2024: required 24575.6 vs maintained 19575.8 (shortfall 4999.8 mn)
+TRUSTBANK,4.39,6.36,,,,,,,4.46,4.57,173.17,104.97,331;245;280;110,NPL series on p110 has unclear year order - not used; leverage solo (conso 4.39 / 4.55); NPL: NPL year order confirmed by narrative p280
+MERCANBANK,15.19,,43420.7,,33902.3,,-21393.1,21393.1,5.32,5.38,243.45,109.24,67;213;166;156,auditor: unadjusted provision shortfall Tk2139.31 crore; classified Tk4342.07 crore
+STANDBANKL,29.89,29.96,,,42173.66,8940.88,-52378.7,52378.7,7.43,7.35,122.92,112.18,166;168;292;180;180;334;249,"auditor: provision of Tk5237.87 crore not adjusted, incl. loans under court stay (p168); provision table p292 shows required 42173.66 vs kept 8940.88 mn (gap 33232.8 mn); BB deferral; NPL: classified investments to total investments; auditor p249 also 29.89%"
+ONEBANKPLC,19.61,17.47,,,54935.8,,-39030.4,39030.4,4.95,6.15,202.99,134.65,135;153;232;147;250,auditor: required provisions Tk3903.04 crore not recognised (deferral); leverage solo 2025 4.95 / 2024 6.15; NPL: classified loans to total loans (solo)
+ALARABANK,17.16,,,,69838.9,,-53931.9,53931.9,3.99,4.22,113.49,105.72,131;132;271;270;131,BB deferral of provision shortfall Tk5393.19 crore; NPL table on p79 has unclear year order; NPL: NPI ratio per auditor report p131
+UCB,15.50,14.90,,,76794.22,,-55949.3,55949.3,4.04,4.26,127.50,156.21,78;193;165;206;195,"auditor: unadjusted shortfall Tk5594.93 crore; NPL 15.50% first value in p78 series (check); NPL from audited highlights p340 (2025 15.50%, 2024 14.90%); p78 six-year series has mixed order - not used"
+NRBBANK,9.05,15.61,,,,,-1800,1800,6.88,,476.96,102.70,92;114;118;122;118,BB-approved deferral Tk1800 mn
+NBL,59.69,64.64,,,197694.2,19321.8,-186083.3,186083.3,,,,,98;160;118;178,BB forbearance on provision shortfall Tk18608.33 crore; NPL: classified loans to total loans
+ABBANK,65.96,,236637.3,,203514.3,,-201158.2,,-6.95,,20.97,79.61,131;132;229;227,auditor: required provision Tk22413.36 crore vs maintained Tk2297.54 crore (shortfall Tk20115.82 crore); auditor puts classified at 79.30%
+ISLAMIBANK,49.65,42.36,,,925375.6,79224.1,-846151.5,846151.5,3.15,,201.29,100.12,195;217;147;146,BB forbearance; leverage below 3.75% minimum
+PREMIERBAN,31.01,22.92,103893.9,,,,-97992.6,97992.6,2.72,4.46,,,93;108;159;208;171,BB deferral Tk97992.6 mn; leverage below minimum
+RUPALIBANK,39.05,41.60,200150.3,213578.1,,,-140144.8,140144.8,1.78,1.83,,,175;302;148;160,BB forbearance on shortfall Tk14014.48 crore; leverage below minimum
+IFIC,61.47,54.97,,,,,-212181.0,,,,,,51;84,specific provision excess/(short) per statements note p51 (2024: -185570.3 mn); NPL: classified loans to total loans (highlights)
+SIBL,20.2,,236579.5,,,,-216554.4,216554.4,5.05,,,,80;66;192;214,FY2024; auditor: CRAR -33.95% after deferred shortfall
+EXIMBANK,28.40,3.64,,,,,-110879.7,110879.7,5.73,6.21,,,27;164,FY2024; BB allowed unadjusted provision shortfall Tk11087.97 crore
+FIRSTSBANK,91.75,3.95,,,,,-490987.1,,,,,,2;100,FY2024; auditor: provision shortfall Tk49098.71 crore; NPL: FY2024; classified investments to total investments (solo highlights; read from page image)
+BDFINANCE,13.75,9.26,,,1109.15,,,,,,,,40;382,NPL from 5-year table (2021-2025 order as CAR row on p40)
+BAYLEASING,45.79,20.20,,,3426.38,,,,,,,,43;110,
+FIRSTFIN,88.24,94.84,,,2724.25,2260.44,-463.80,,,,,,27;96;11,2024 shortfall 730.02 mn
+GSPFINANCE,97.97,,,,,,,,,,,,3;3,auditor: company enjoying a BB deferral facility (amount not captured); NPL: per auditor report; scanned
+ISLAMICFIN,46.29,58.57,,,2531.40,1910.66,-620.74,620.74,,,,,22;43;117,BB deferral
+PHOENIXFIN,68.21,88.66,,,,,,,,,,,12;33,
+PREMIERLEA,66.35,,8602.22,,8825.84,8693.13,-132.71,,,,,,86;49;74,NPL computed = classified / (classified + unclassified)
+UNIONCAP,94.14,95.91,,,7242.36,7285.40,43.04,,,,,,176;159,
+SBACBANK,19.92,,,,,,,,,,,,54,NPL: computed: classified Tk18814.9 mn / loans Tk94458 mn (solo); scanned - OCR; SBAC amounts confirmed from page image p54 (classified Tk18814.9 mn; loans Tk94458.1 mn solo)
+PLFSL,98.09,,,,,,,,,,,,75,NPL: per auditor report
+BIFC,97.65,,,,,,,,,,,,30,NPL: scanned - OCR
+FASFIN,99.99,,,,,,,,,,,,6,NPL: per auditor report; scanned
+FAREASTFIN,98.10,,,,,,,,,,,,4,NPL: FY2024; per auditor report; scanned
+MIDASFIN,54.83,,,,,,,,,,,,72,NPL: read from page image; report also states consolidated CAR -26.98% (2024: 7.78%)
+ILFSL,97.72,,,,,,,,,,,,121,NPL: FY2024; per auditor report
