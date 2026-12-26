@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-21T21:29:54Z",
+ "generated_at": "2026-12-24T19:21:17Z",
  "fx": {
-  "value": 124.98,
-  "period_date": "2026-12-21",
+  "value": 124.91,
+  "period_date": "2026-12-24",
   "status": "VERIFIED",
   "source_url": "https://www.bb.org.bd/en/index.php/econdata/exchangerate"
  },
@@ -16,11 +16,11 @@
      "unit": "percent",
      "decimals": 2,
      "frequency": "daily",
-     "period_date": "2026-12-17",
+     "period_date": "2026-12-22",
      "value": 4.14,
      "status": "VERIFIED",
      "source_url": "https://fred.stlouisfed.org/series/DFF",
-     "retrieved_at": "2026-12-20T17:31:40Z",
+     "retrieved_at": "2026-12-24T19:17:10Z",
      "change_1m": 0.26,
      "change_12m": 0.5,
      "spark": [
@@ -30,7 +30,6 @@
       3.64,
       3.64,
       3.64,
-      3.64,
       3.63,
       3.63,
       3.63,
@@ -75,6 +74,7 @@
       3.88,
       3.89,
       3.89,
+      4.14,
       4.14
      ]
     },
@@ -84,66 +84,66 @@
      "unit": "percent",
      "decimals": 2,
      "frequency": "daily",
-     "period_date": "2026-12-18",
-     "value": 4.81,
+     "period_date": "2026-12-22",
+     "value": 4.85,
      "status": "VERIFIED",
      "source_url": "https://fred.stlouisfed.org/series/DGS2",
-     "retrieved_at": "2026-12-21T21:20:38Z",
-     "change_1m": 0.01,
-     "change_12m": 1.35,
+     "retrieved_at": "2026-12-24T19:17:10Z",
+     "change_1m": 0.22,
+     "change_12m": 1.41,
      "spark": [
-      3.56,
-      3.52,
+      3.61,
       3.48,
-      3.45,
+      3.48,
       3.47,
-      3.53,
-      3.6,
+      3.49,
       3.56,
-      3.57,
+      3.6,
       3.52,
+      3.5,
+      3.4,
+      3.43,
       3.47,
-      3.42,
-      3.57,
-      3.76,
-      3.79,
-      3.96,
-      3.79,
-      3.78,
-      3.78,
+      3.56,
+      3.68,
       3.83,
-      3.88,
-      3.92,
-      4.0,
-      4.08,
-      3.98,
+      3.82,
+      3.84,
+      3.78,
+      3.72,
+      3.78,
+      3.95,
+      3.95,
+      4.07,
+      4.01,
+      4.05,
+      4.13,
+      4.05,
+      4.11,
       4.17,
-      4.09,
-      4.24,
-      4.1,
+      4.16,
+      4.16,
+      4.37,
+      4.23,
+      4.25,
+      4.15,
       4.19,
-      4.18,
-      4.26,
-      4.26,
       4.2,
-      4.22,
-      4.19,
-      4.17,
-      4.39,
-      4.43,
-      4.74,
-      4.85,
-      4.88,
-      4.77,
-      4.77,
-      4.65,
-      4.61,
-      4.46,
-      4.88,
+      4.34,
       4.63,
-      4.74,
-      4.79,
-      4.72
+      4.76,
+      4.81,
+      4.83,
+      4.8,
+      4.77,
+      4.68,
+      4.59,
+      4.56,
+      4.8,
+      4.63,
+      4.86,
+      4.78,
+      4.71
      ]
     },
     {
@@ -152,66 +152,66 @@
      "unit": "percent",
      "decimals": 2,
      "frequency": "daily",
-     "period_date": "2026-12-18",
-     "value": 4.98,
+     "period_date": "2026-12-22",
+     "value": 5.02,
      "status": "VERIFIED",
      "source_url": "https://fred.stlouisfed.org/series/DGS10",
-     "retrieved_at": "2026-12-21T21:20:38Z",
-     "change_1m": -0.09,
-     "change_12m": 0.86,
+     "retrieved_at": "2026-12-24T19:17:10Z",
+     "change_1m": 0.1,
+     "change_12m": 0.85,
      "spark": [
-      4.14,
+      4.18,
+      4.15,
+      4.18,
+      4.18,
       4.19,
-      4.16,
+      4.17,
+      4.24,
+      4.26,
+      4.22,
+      4.04,
+      4.03,
+      4.05,
       4.12,
-      4.18,
-      4.18,
-      4.26,
-      4.26,
-      4.29,
-      4.18,
-      4.08,
-      4.02,
-      4.13,
-      4.27,
-      4.25,
-      4.42,
-      4.31,
-      4.29,
-      4.32,
+      4.23,
       4.34,
-      4.4,
-      4.41,
-      4.47,
-      4.57,
+      4.35,
+      4.34,
+      4.3,
+      4.26,
+      4.35,
       4.45,
-      4.55,
-      4.48,
-      4.51,
-      4.38,
-      4.55,
-      4.58,
-      4.63,
+      4.42,
       4.61,
-      4.63,
-      4.7,
+      4.5,
+      4.46,
+      4.53,
+      4.43,
+      4.41,
+      4.48,
+      4.54,
+      4.57,
       4.71,
-      4.64,
-      4.79,
-      4.83,
-      5.01,
-      5.11,
-      5.29,
-      5.28,
-      5.1,
+      4.68,
+      4.69,
+      4.63,
+      4.69,
+      4.67,
+      4.77,
       4.96,
-      4.98,
-      4.84,
-      5.15,
-      4.92,
-      4.93,
       5.01,
-      4.86
+      5.17,
+      5.28,
+      5.24,
+      5.15,
+      5.0,
+      4.91,
+      4.88,
+      5.1,
+      4.91,
+      5.07,
+      4.92,
+      4.9
      ]
     },
     {
@@ -335,15 +335,14 @@
      "unit": "usd_per_bbl",
      "decimals": 2,
      "frequency": "daily",
-     "period_date": "2026-12-15",
-     "value": 83.33,
+     "period_date": "2026-12-22",
+     "value": 93.05,
      "status": "VERIFIED",
      "source_url": "https://www.eia.gov/dnav/pet/hist_xls/RBRTEd.xls",
-     "retrieved_at": "2026-12-17T18:06:08Z",
-     "change_1m": -12.44,
-     "change_12m": 35.39,
+     "retrieved_at": "2026-12-23T19:21:13Z",
+     "change_1m": 0.31,
+     "change_12m": 49.55,
      "spark": [
-      64.42,
       62.11,
       61.35,
       62.3,
@@ -394,10 +393,11 @@
       92.88,
       96.11,
       101.81,
-      95.7
+      95.7,
+      85.39
      ],
-     "bdt_value": 10414.58,
-     "bdt_change_12m": 38.09
+     "bdt_value": 11622.88,
+     "bdt_change_12m": 52.58
     },
     {
      "indicator_id": "oil_wti_d",
@@ -405,15 +405,14 @@
      "unit": "usd_per_bbl",
      "decimals": 2,
      "frequency": "daily",
-     "period_date": "2026-12-15",
-     "value": 77.73,
+     "period_date": "2026-12-22",
+     "value": 86.64,
      "status": "VERIFIED",
      "source_url": "https://www.eia.gov/dnav/pet/hist_xls/RWTCd.xls",
-     "retrieved_at": "2026-12-17T18:06:08Z",
-     "change_1m": -15.47,
-     "change_12m": 36.44,
+     "retrieved_at": "2026-12-23T19:21:13Z",
+     "change_1m": -1.08,
+     "change_12m": 48.92,
      "spark": [
-      59.09,
       58.67,
       56.07,
       58.72,
@@ -464,10 +463,11 @@
       89.53,
       82.24,
       87.39,
-      83.93
+      83.93,
+      80.1
      ],
-     "bdt_value": 9714.7,
-     "bdt_change_12m": 39.16
+     "bdt_value": 10822.2,
+     "bdt_change_12m": 51.94
     },
     {
      "indicator_id": "gas_henryhub_d",
@@ -475,15 +475,14 @@
      "unit": "usd_per_mmbtu",
      "decimals": 2,
      "frequency": "daily",
-     "period_date": "2026-12-15",
-     "value": 3.29,
+     "period_date": "2026-12-22",
+     "value": 2.7,
      "status": "VERIFIED",
      "source_url": "https://www.eia.gov/dnav/ng/hist_xls/RNGWHHDd.xls",
-     "retrieved_at": "2026-12-16T18:01:33Z",
-     "change_1m": 0.92,
-     "change_12m": -15.64,
+     "retrieved_at": "2026-12-23T19:21:13Z",
+     "change_1m": -17.93,
+     "change_12m": -26.43,
      "spark": [
-      5.08,
       5.19,
       3.9,
       3.67,
@@ -534,10 +533,11 @@
       3.1,
       3.3,
       3.1,
-      2.9
+      2.9,
+      3.55
      ],
-     "bdt_value": 411.18,
-     "bdt_change_12m": -13.96
+     "bdt_value": 337.26,
+     "bdt_change_12m": -24.94
     },
     {
      "indicator_id": "diesel_nyh_d",
@@ -545,15 +545,14 @@
      "unit": "usd_per_gal",
      "decimals": 3,
      "frequency": "daily",
-     "period_date": "2026-12-15",
-     "value": 3.163,
+     "period_date": "2026-12-22",
+     "value": 3.388,
      "status": "VERIFIED",
      "source_url": "https://www.eia.gov/dnav/pet/hist_xls/EER_EPD2DXL0_PF4_Y35NY_DPGd.xls",
-     "retrieved_at": "2026-12-17T18:06:08Z",
-     "change_1m": -27.2,
-     "change_12m": 41.9,
+     "retrieved_at": "2026-12-23T19:21:13Z",
+     "change_1m": -15.81,
+     "change_12m": 53.58,
      "spark": [
-      2.35,
       2.333,
       2.225,
       2.212,
@@ -604,10 +603,11 @@
       4.093,
       3.793,
       3.834,
-      3.408
+      3.408,
+      3.288
      ],
-     "bdt_value": 395.31,
-     "bdt_change_12m": 44.74
+     "bdt_value": 423.2,
+     "bdt_change_12m": 56.7
     },
     {
      "indicator_id": "gasoline_nyh_d",
@@ -615,15 +615,14 @@
      "unit": "usd_per_gal",
      "decimals": 3,
      "frequency": "daily",
-     "period_date": "2026-12-15",
-     "value": 2.12,
+     "period_date": "2026-12-22",
+     "value": 2.304,
      "status": "VERIFIED",
      "source_url": "https://www.eia.gov/dnav/pet/hist_xls/EER_EPMRU_PF4_Y35NY_DPGd.xls",
-     "retrieved_at": "2026-12-17T18:06:08Z",
-     "change_1m": -12.32,
-     "change_12m": 22.26,
+     "retrieved_at": "2026-12-23T19:21:13Z",
+     "change_1m": -0.56,
+     "change_12m": 31.66,
      "spark": [
-      1.837,
       1.8,
       1.72,
       1.758,
@@ -674,10 +673,11 @@
       2.328,
       2.237,
       2.374,
-      2.29
+      2.29,
+      2.217
      ],
-     "bdt_value": 264.96,
-     "bdt_change_12m": 24.7
+     "bdt_value": 287.79,
+     "bdt_change_12m": 34.33
     },
     {
      "indicator_id": "jetfuel_usgc_d",
@@ -685,15 +685,14 @@
      "unit": "usd_per_gal",
      "decimals": 3,
      "frequency": "daily",
-     "period_date": "2026-12-15",
-     "value": 2.712,
+     "period_date": "2026-12-22",
+     "value": 2.955,
      "status": "VERIFIED",
      "source_url": "https://www.eia.gov/dnav/pet/hist_xls/EER_EPJK_PF4_RGC_DPGd.xls",
-     "retrieved_at": "2026-12-17T18:06:08Z",
-     "change_1m": -32.74,
-     "change_12m": 41.54,
+     "retrieved_at": "2026-12-23T19:21:13Z",
+     "change_1m": -18.46,
+     "change_12m": 51.62,
      "spark": [
-      2.03,
       2.013,
       1.915,
       1.962,
@@ -744,10 +743,11 @@
       3.763,
       3.397,
       3.29,
-      2.935
+      2.935,
+      2.816
      ],
-     "bdt_value": 338.95,
-     "bdt_change_12m": 44.37
+     "bdt_value": 369.11,
+     "bdt_change_12m": 54.69
     }
    ]
   },
@@ -793,7 +793,7 @@
       125.0,
       95.3
      ],
-     "bdt_value": 11910.59,
+     "bdt_value": 11903.92,
      "bdt_change_12m": 52.63
     },
     {
@@ -835,7 +835,7 @@
       102.7,
       90.2
      ],
-     "bdt_value": 11273.2,
+     "bdt_value": 11266.88,
      "bdt_change_12m": 44.01
     },
     {
@@ -877,7 +877,7 @@
       97.7,
       86.9
      ],
-     "bdt_value": 10860.76,
+     "bdt_value": 10854.68,
      "bdt_change_12m": 48.51
     },
     {
@@ -919,7 +919,7 @@
       152.3,
       146.4
      ],
-     "bdt_value": 18297.07,
+     "bdt_value": 18286.82,
      "bdt_change_12m": 32.43
     },
     {
@@ -961,7 +961,7 @@
       100.0,
       100.8
      ],
-     "bdt_value": 12597.98,
+     "bdt_value": 12590.93,
      "bdt_change_12m": 12.09
     },
     {
@@ -1003,7 +1003,7 @@
       2.96,
       2.94
      ],
-     "bdt_value": 367.44,
+     "bdt_value": 367.24,
      "bdt_change_12m": -20.99
     },
     {
@@ -1045,7 +1045,7 @@
       28.5,
       28.37
      ],
-     "bdt_value": 3545.68,
+     "bdt_value": 3543.7,
      "bdt_change_12m": 177.32
     },
     {
@@ -1087,7 +1087,7 @@
       16.2,
       16.66
      ],
-     "bdt_value": 2082.17,
+     "bdt_value": 2081.0,
      "bdt_change_12m": 52.19
     }
    ]
@@ -1134,7 +1134,7 @@
       420.0,
       414.4
      ],
-     "bdt_value": 51791.71,
+     "bdt_value": 51762.7,
      "bdt_change_12m": 3.13
     },
     {
@@ -1176,7 +1176,7 @@
       803.1,
       779.8
      ],
-     "bdt_value": 97459.4,
+     "bdt_value": 97404.82,
      "bdt_change_12m": 12.14
     },
     {
@@ -1218,7 +1218,7 @@
       692.0,
       675.6
      ],
-     "bdt_value": 84436.49,
+     "bdt_value": 84389.2,
      "bdt_change_12m": 8.15
     },
     {
@@ -1260,7 +1260,7 @@
       357.5,
       354.3
      ],
-     "bdt_value": 44280.41,
+     "bdt_value": 44255.61,
      "bdt_change_12m": 2.0
     },
     {
@@ -1302,7 +1302,7 @@
       170.0,
       130.0
      ],
-     "bdt_value": 16247.4,
+     "bdt_value": 16238.3,
      "bdt_change_12m": -13.17
     }
    ]
@@ -1349,7 +1349,7 @@
       4105.0,
       3821.0
      ],
-     "bdt_value": 477548.58,
+     "bdt_value": 477281.11,
      "bdt_change_12m": -4.77
     },
     {
@@ -1391,7 +1391,7 @@
       57.0,
       47.4
      ],
-     "bdt_value": 5924.05,
+     "bdt_value": 5920.73,
      "bdt_change_12m": -4.2
     },
     {
@@ -1433,7 +1433,7 @@
       14508.0,
       13109.0
      ],
-     "bdt_value": 1638362.82,
+     "bdt_value": 1637445.19,
      "bdt_change_12m": 23.5
     }
    ]
@@ -1480,7 +1480,7 @@
       2029.0,
       2134.0
      ],
-     "bdt_value": 266707.32,
+     "bdt_value": 266557.94,
      "bdt_change_12m": -10.92
     },
     {
@@ -1522,7 +1522,7 @@
       1125.0,
       1086.0
      ],
-     "bdt_value": 135728.28,
+     "bdt_value": 135652.26,
      "bdt_change_12m": 12.53
     },
     {
@@ -1564,7 +1564,7 @@
       1546.0,
       1420.0
      ],
-     "bdt_value": 177471.6,
+     "bdt_value": 177372.2,
      "bdt_change_12m": 28.23
     },
     {
@@ -1606,7 +1606,7 @@
       489.0,
       512.0
      ],
-     "bdt_value": 63989.76,
+     "bdt_value": 63953.92,
      "bdt_change_12m": 41.72
     },
     {
@@ -1648,7 +1648,7 @@
       317.0,
       281.0
      ],
-     "bdt_value": 35119.38,
+     "bdt_value": 35099.71,
      "bdt_change_12m": 16.4
     },
     {
@@ -1690,7 +1690,7 @@
       220.3,
       211.8
      ],
-     "bdt_value": 26470.76,
+     "bdt_value": 26455.94,
      "bdt_change_12m": 6.8
     },
     {
@@ -1732,7 +1732,7 @@
       0.43,
       0.39
      ],
-     "bdt_value": 48.74,
+     "bdt_value": 48.71,
      "bdt_change_12m": 24.14
     },
     {
@@ -1774,7 +1774,7 @@
       2.0,
       1.99
      ],
-     "bdt_value": 248.71,
+     "bdt_value": 248.57,
      "bdt_change_12m": 22.11
     }
    ]
