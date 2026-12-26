@@ -25,3 +25,4 @@ FIRSTSBANK,solo,691205.74,659114.06,,,,,-3993.40,3240.09,100,100,FY2024; from fi
 MIDASFIN,solo,,,,,,,-3366.7,,,72,NPAT from management discussion p72 (Tk336.67 crore loss); statements scanned
 NCCBANK,solo,398829.08,348205.98,30162.02,26870.89,,,4861.23,4372.96,263,265,"FY2025 balance sheet has three columns (2025, 2024, restated 1 Jan 2024); automatic reading had taken the 2024 columns. Found by the Q3 2026 Dec-2025 comparative check"
 NCCBANK,conso,399319.36,348715.92,30201.65,27005.93,,,4765.82,4376.17,257,259,"FY2025 balance sheet has three columns (2025, 2024, restated 1 Jan 2024); automatic reading had taken the 2024 columns. Found by the Q3 2026 Dec-2025 comparative check"
+UTTARAFIN,solo,48811.42,58200.86,-3943.13,-850.39,,,,,16,,"audit 26 Dec 2026: total assets from garbled OCR line 'Total assets 48,81 1,417,366 58,200,863,30'; matches total liabilities and equity 48,811.45"

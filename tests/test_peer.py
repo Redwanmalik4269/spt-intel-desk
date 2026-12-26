@@ -132,3 +132,28 @@ def test_ncc_fy2025_balance_sheet_uses_2025_column():
     m = pd.read_csv(peer_view.PEER / "metrics_inst.csv")
     r = m[(m.ticker == "NCCBANK") & (m.scope == "solo")].iloc[0]
     assert r.total_assets == 398829.08 and r.equity == 30162.02
+
+
+# ---- audit 26 Dec 2026: regressions for errors found in the full recheck ----
+
+def test_uttara_solo_and_conso_not_swapped():
+    r = pd.read_csv(peer_view.PEER / "records.csv")
+    u = r[(r.ticker == "UTTARABANK") & (r.fy == 2025)].set_index("scope")
+    assert u.loc["solo", "car_pct"] == 17.14 and u.loc["conso", "car_pct"] == 17.11
+
+
+def test_sbac_deferral_counted(peer):
+    s = by(peer, "SBACBANK")
+    assert abs(s["deferral_mn"] - 10235.75) < 0.1 and s["car_adjusted"] < 12.5
+
+
+def test_bay_leasing_ranked_on_labelled_solo_note(peer):
+    b = by(peer, "BAYLEASING")
+    assert b["basis"] == "Solo" and b["car"] == -31.43
+
+
+def test_prior_year_leverage_is_not_the_consolidated_column():
+    a = pd.read_csv(peer_view.PEER / "aq_manual.csv").set_index("ticker")
+    for t in ("UTTARABANK", "STANDBANKL", "ALARABANK", "RUPALIBANK", "MERCANBANK"):
+        assert pd.isna(a.loc[t, "leverage_pct_prev"]), t
+    assert a.loc["IPDC", "leverage_pct"] == 6.96

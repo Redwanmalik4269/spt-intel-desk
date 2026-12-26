@@ -25,9 +25,7 @@ F = pd.concat([S, M], ignore_index=True)
 F["bs_balances"] = F["bs_balances"].astype(str)
 
 # basis: which scope we compare on
-UNCLEAR = {"UTTARABANK": "solo/conso column labels not printed on CRAR page",
-           "BAYLEASING": "a second CAR table (p51) is not labelled solo or consolidated",
-           "PRIMEBANK": "balance-sheet figures come from a highlights page that does not state solo or consolidated"}
+UNCLEAR = {"PRIMEBANK": "balance-sheet figures come from a highlights page that does not state solo or consolidated"}
 rows, checks = [], []
 def chk(t, sc, name, ok, detail):
     res = "n/a" if ok is None else ("pass" if bool(ok) else "fail")
@@ -177,7 +175,7 @@ for _, c in (T.iterrows() if HAVE_PAGES else []):
                       detail=f"{c.source_file} p{c.pdf_page}: {c.car_pct}%"))
 V = pd.concat([V, pd.DataFrame(extra)], ignore_index=True)
 EXPLAINED = {("IFIC", "Tier 1 consistent with book equity"): "explained: Tier 1 is after a Tk282 crore deferred-tax-asset deduction",
-             ("ISLAMICFIN", "Tier 1 consistent with book equity"): "review: Tier 1 after deductions and capped Tier 2 (note p167)"}
+             ("ISLAMICFIN", "Tier 1 consistent with book equity"): "explained: book equity includes a Tk 30.5 crore asset revaluation reserve (p168) that is not Tier 1 (half counts as Tier 2, capped at Tier 1); Tier 1 = paid-up capital + statutory and other reserves less accumulated losses = Tk 8.44 crore (p167)"}
 V["explanation"] = [EXPLAINED.get((r.ticker, r.check), "") for r in V.itertuples()]
 V.to_csv("validation.csv", index=False)
 print("with page checks:", V.result.value_counts().to_dict())
