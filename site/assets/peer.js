@@ -245,6 +245,110 @@
     return s + `</svg><p class="key"><span class="k k-up">Improved</span><span class="k k-down">Weakened</span></p>`;
   }
 
+  // ---------- latest quarter (Q3 2026) ----------
+  const crs = (mn) => mn == null ? "-" : fmt(mn / 10, 1);
+  const crsS = (mn) => mn == null ? "-" : `${mn > 0 ? "+" : ""}${fmt(mn / 10, 1)}`;
+  function q3Shown() {
+    const Q = (D.q3 && D.q3.institutions) || [];
+    return Q.filter((r) => r.sector === st.sector && (!st.groups.size || st.groups.has(r.peer_group)));
+  }
+  function q3CapChart(rows) {
+    rows = rows.filter((r) => r.car != null).sort((a, b) => b.car - a.car);
+    if (!rows.length) return empty(st.sector === "NBFI" ? "No NBFI discloses its capital ratio in its Q3 2026 statements, IDLC included. The audited FY2025 ratios above remain the latest." : "None of the banks shown disclose a capital ratio at Q3.");
+    const q = D.requirements[st.sector === "Bank" ? "bank" : "nbfi"];
+    const vals = rows.flatMap((r) => [r.car, r.car_prior]).filter((v) => v != null);
+    const lo = Math.min(0, ...vals), hi = Math.max(...vals, q.required_pct) + 3;
+    const L = 230, R = 40, top = 34, rh = 28, H = top + rows.length * rh + 30;
+    const x = (v) => L + (v - lo) / (hi - lo) * (W - L - R);
+    let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Capital ratio December 2025 and September 2026">`;
+    s += `<g class="legend-svg"><circle cx="${L}" cy="12" r="6" class="dot-prior"/><text x="${L + 12}" y="17">31 Dec 2025</text><circle cx="${L + 120}" cy="12" r="6" fill="${SERIES[0]}" stroke="#fff" stroke-width="2"/><text x="${L + 132}" y="17">30 Sep 2026</text></g>`;
+    for (const t of axisTicks(lo, hi)) s += `<line class="grid" x1="${x(t)}" x2="${x(t)}" y1="${top - 6}" y2="${H - 26}"/><text class="tick" x="${x(t)}" y="${H - 10}" text-anchor="middle">${t}%</text>`;
+    s += `<line class="req" x1="${x(q.required_pct)}" x2="${x(q.required_pct)}" y1="${top - 8}" y2="${H - 26}"/><text class="req-l" x="${x(q.required_pct) + 4}" y="${H - 30}">Required ${q.required_pct}%</text>`;
+    rows.forEach((r, i) => {
+      const y = top + i * rh + rh / 2;
+      s += `<g class="row"${tipAttr([r.name + (r.basis_matches_fy ? "" : ` (${r.basis.toLowerCase()})`), `31 Dec 2025: ${pc(r.car_prior)}`, `30 Sep 2026: ${pc(r.car)}`, `Change: ${pp(r.car_change)}`, `Source: ${r.source}`])}>`;
+      s += `<rect class="hit" x="0" y="${y - rh / 2}" width="${W}" height="${rh}"/><text class="lab" x="${L - 10}" y="${y + 5}" text-anchor="end">${esc(short(r.name))}</text>`;
+      if (r.car_prior != null) s += `<line class="link" x1="${x(r.car_prior)}" x2="${x(r.car)}" y1="${y}" y2="${y}"/><circle class="dot-prior" cx="${x(r.car_prior)}" cy="${y}" r="6"/>`;
+      s += `<circle cx="${x(r.car)}" cy="${y}" r="7" fill="${SERIES[0]}" stroke="#fff" stroke-width="2"/><text class="val" x="${Math.max(x(r.car), x(r.car_prior ?? r.car)) + 12}" y="${y + 4}">${pc(r.car)} (${pp(r.car_change)})</text></g>`;
+    });
+    return s + "</svg>";
+  }
+  function q3EqChart(rows) {
+    const pos = rows.filter((r) => r.equity_change_pct != null).sort((a, b) => b.equity_change_pct - a.equity_change_pct);
+    const neg = rows.filter((r) => r.equity_change_pct == null && r.equity != null && r.equity_prior != null);
+    let s = "";
+    if (pos.length) {
+      const m = Math.min(60, Math.max(5, ...pos.map((r) => Math.abs(r.equity_change_pct)))) * 1.1;
+      const W = 560, L = 175, R = 20, top = 10, rh = 24, H = top + pos.length * rh + 28;
+      const x = (v) => L + (Math.max(-m, Math.min(m, v)) + m) / (2 * m) * (W - L - R);
+      s += `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Change in equity since December 2025">`;
+      for (const t of axisTicks(-m, m, 6)) s += `<line class="grid" x1="${x(t)}" x2="${x(t)}" y1="${top}" y2="${H - 24}"/><text class="tick" x="${x(t)}" y="${H - 8}" text-anchor="middle">${t > 0 ? "+" : ""}${t}%</text>`;
+      s += `<line class="zero" x1="${x(0)}" x2="${x(0)}" y1="${top}" y2="${H - 24}"/>`;
+      pos.forEach((r, i) => {
+        const y = top + i * rh, v = r.equity_change_pct, clipped = Math.abs(v) > m;
+        s += `<g class="row${isIDLC(r) ? " me" : ""}"${tipAttr([r.name, `Equity ${r.comparison_date === "2026-06-30" ? "30 Jun 2026" : "31 Dec 2025"}: Tk ${cr(r.equity_prior)} crore`, `Equity 30 Sep 2026: Tk ${cr(r.equity)} crore`, `Change: ${v > 0 ? "+" : ""}${fmt(v, 1)}%`, `Source: ${r.source}`])}>`;
+        s += `<rect class="hit" x="0" y="${y}" width="${W}" height="${rh}"/><text class="lab" x="${L - 10}" y="${y + rh / 2 + 5}" text-anchor="end">${esc(short(r.name, 21))}</text>`;
+        s += `<rect class="bar ${v > 0 ? "b-up" : v < 0 ? "b-down" : "b-idle"}" x="${Math.min(x(0), x(v))}" y="${y + 4}" width="${Math.max(1.5, Math.abs(x(v) - x(0)))}" height="${rh - 8}" rx="2"/>`;
+        s += `<text class="val" x="${v >= 0 ? x(v) + 5 : x(0) + 5}" y="${y + rh / 2 + 5}">${v > 0 ? "+" : ""}${fmt(v, 1)}%${clipped ? " (beyond frame)" : ""}</text></g>`;
+      });
+      s += "</svg>";
+    }
+    if (neg.length) s += `<p class="hint">Negative equity at the start of the period (change in Tk crore): ${neg.sort((a, b) => a.equity_change - b.equity_change).map((r) => `${esc(r.name)} ${crsS(r.equity_change)}${r.equity < 0 && r.equity_prior >= 0 ? " (turned negative)" : ""}`).join("; ")}.</p>`;
+    return s || empty("No Q3 figures for the institutions shown.");
+  }
+  function q3RoeChart(rows) {
+    rows = rows.filter((r) => r.roe_ann != null).sort((a, b) => b.roe_ann - a.roe_ann);
+    if (!rows.length) return empty("No Q3 figures for the institutions shown.");
+    const vals = rows.flatMap((r) => [r.roe_ann, r.fy_roe]).filter((v) => v != null);
+    const lo = Math.max(-40, Math.min(0, ...vals)), hi = Math.min(40, Math.max(...vals)) + 2;
+    const W = 560, L = 175, R = 50, top = 30, rh = 24, H = top + rows.length * rh + 28;
+    const x = (v) => L + (Math.max(lo, Math.min(hi, v)) - lo) / (hi - lo) * (W - L - R);
+    let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Return on equity FY2025 and 9M 2026">`;
+    s += `<g class="legend-svg"><circle cx="${L}" cy="12" r="6" class="dot-prior"/><text x="${L + 12}" y="17">FY2025</text><circle cx="${L + 85}" cy="12" r="6" fill="${SERIES[0]}" stroke="#fff" stroke-width="2"/><text x="${L + 97}" y="17">9M 2026, annualised</text></g>`;
+    for (const t of axisTicks(lo, hi, 5)) s += `<line class="grid" x1="${x(t)}" x2="${x(t)}" y1="${top - 6}" y2="${H - 24}"/><text class="tick" x="${x(t)}" y="${H - 8}" text-anchor="middle">${t}%</text>`;
+    s += `<line class="zero" x1="${x(0)}" x2="${x(0)}" y1="${top - 6}" y2="${H - 24}"/>`;
+    rows.forEach((r, i) => {
+      const y = top + i * rh + rh / 2;
+      s += `<g class="row${isIDLC(r) ? " me" : ""}"${tipAttr([r.name, `FY2025 ROE: ${pc(r.fy_roe)}`, `9M 2026 annualised: ${pc(r.roe_ann)}`, `9M profit: Tk ${crs(r.npat)} crore (9M 2025: ${crs(r.npat_prev)})`])}>`;
+      s += `<rect class="hit" x="0" y="${y - rh / 2}" width="${W}" height="${rh}"/><text class="lab" x="${L - 10}" y="${y + 5}" text-anchor="end">${esc(short(r.name, 21))}</text>`;
+      if (r.fy_roe != null) s += `<line class="link" x1="${x(r.fy_roe)}" x2="${x(r.roe_ann)}" y1="${y}" y2="${y}"/><circle class="dot-prior" cx="${x(r.fy_roe)}" cy="${y}" r="5"/>`;
+      s += `<circle cx="${x(r.roe_ann)}" cy="${y}" r="6" fill="${SERIES[0]}" stroke="#fff" stroke-width="2"/><text class="val" x="${Math.max(x(r.roe_ann), x(r.fy_roe ?? r.roe_ann)) + 10}" y="${y + 4}">${pc(r.roe_ann, 1)}</text></g>`;
+    });
+    return s + "</svg>";
+  }
+  function renderQ3() {
+    const all = (D.q3 && D.q3.institutions) || [];
+    const sec = $("#q3-sec");
+    if (!all.length) { sec.hidden = true; return; }
+    const rows = q3Shown();
+    const nB = all.filter((r) => r.sector === "Bank").length, nN = all.filter((r) => r.sector === "NBFI").length;
+    $("#q3-hint").textContent = `Unaudited Q3 statements for ${nB} banks and ${nN} NBFIs (${rows.length} shown). Most do not disclose a capital ratio at Q3, so profit and the change in equity show whether capital is being built or eroded. The rankings above stay on the audited FY2025 figures.`;
+    const prof = rows.filter((r) => r.npat != null), up = prof.filter((r) => /up|narrowed|Turned to profit/.test(r.profit_trend)).length;
+    const loss = prof.filter((r) => r.npat < 0).length;
+    const eqUp = rows.filter((r) => r.equity_change != null && r.equity_change > 0).length;
+    const me = all.find(isIDLC);
+    $("#q3-kpis").innerHTML = [
+      st.sector === "NBFI" && me && ["c-ok", "IDLC 9M 2026 profit (solo)", `Tk ${crs(me.npat)} cr`, `${me.npat_growth >= 0 ? "+" : ""}${fmt(me.npat_growth, 1)}% on 9M 2025; ROE ${pc(me.roe_ann, 1)} annualised`],
+      ["", "Profit improved on 9M 2025", `${up} of ${prof.length}`, "higher profit, smaller loss, or back to profit"],
+      ["c-failed", "Loss-making in 9M 2026", `${loss} of ${prof.length}`, ""],
+      ["c-review", "Equity up since year-end", `${eqUp} of ${rows.filter((r) => r.equity_change != null).length}`, ""],
+    ].filter(Boolean).map(([c, t, v, s]) => `<div class="${c}"><dt>${esc(t)}</dt><dd>${v}</dd>${s ? `<dd class="kpi-sub">${esc(s)}</dd>` : ""}</div>`).join("");
+    $("#q3-cap").innerHTML = q3CapChart(rows);
+    $("#q3-eq").innerHTML = q3EqChart(rows);
+    $("#q3-roe").innerHTML = q3RoeChart(rows);
+    const sorted = rows.slice().sort((a, b) => (isIDLC(b) - isIDLC(a)) || ((b.npat ?? -1e12) - (a.npat ?? -1e12)));
+    let h = `<thead><tr><th scope="col">Institution</th><th scope="col">Basis</th><th scope="col" class="num">9M 2026 profit (Tk cr)</th><th scope="col" class="num">9M 2025</th><th scope="col">Trend</th><th scope="col" class="num">ROE, annualised</th><th scope="col" class="num">Equity change since year-end</th><th scope="col" class="num">Asset growth</th><th scope="col" class="num">Capital ratio Sep 2026</th><th scope="col">Warnings</th></tr></thead><tbody>`;
+    for (const r of sorted) {
+      h += `<tr class="${isIDLC(r) ? "me" : ""}"><td><b>${esc(r.name)}</b>${r.months !== 9 ? `<span class="sub">${r.months} months (Jul-Sep 2026)</span>` : ""}</td><td>${esc(r.basis)}${r.basis_matches_fy ? "" : '<span class="sub">only basis published</span>'}</td>
+        <td class="num">${crs(r.npat)}</td><td class="num">${crs(r.npat_prev)}</td><td>${esc(r.profit_trend)}${r.npat_growth != null ? ` (${r.npat_growth > 0 ? "+" : ""}${fmt(r.npat_growth, 0)}%)` : ""}</td>
+        <td class="num">${pc(r.roe_ann, 1)}</td><td class="num">${r.equity_change_pct != null ? `${r.equity_change_pct > 0 ? "+" : ""}${fmt(r.equity_change_pct, 1)}%` : `${crsS(r.equity_change)} cr`}</td>
+        <td class="num">${r.assets_growth != null ? `${r.assets_growth > 0 ? "+" : ""}${fmt(r.assets_growth, 1)}%` : "-"}</td>
+        <td class="num">${r.car != null ? `${pc(r.car)}<span class="sub">Dec: ${pc(r.car_prior)}</span>` : '<span class="none">not disclosed</span>'}</td>
+        <td class="warn-cell" title="${esc(r.source + (r.note ? " | " + r.note : ""))}">${r.flags.length ? r.flags.map(esc).join("<br>") : '<span class="none">None</span>'}</td></tr>`;
+    }
+    $("#q3-table").innerHTML = h + "</tbody>";
+  }
+
   // ---------- compare + trend ----------
   function rankIn(rows, r, key, higher = true) {
     const vals = rows.map((x) => x[key]).filter((v) => v != null);
@@ -273,13 +377,20 @@
     for (const [label, key, f, hi] of M) {
       h += `<tr><th scope="row">${esc(label)}</th>${set.map((r) => `<td class="num${isIDLC(r) ? " me-col" : ""}">${f(r[key])}${hi != null && r[key] != null ? `<span class="sub">rank ${rankIn(pool, r, key, hi)}</span>` : ""}</td>`).join("")}</tr>`;
     }
+    const Q3R = [["9M 2026 profit (Tk crore)", (q) => crs(q.npat)], ["9M 2025 profit (Tk crore)", (q) => crs(q.npat_prev)],
+      ["ROE, 9M 2026 annualised", (q) => pc(q.roe_ann, 1)], ["Equity change since year-end", (q) => q.equity_change_pct != null ? `${q.equity_change_pct > 0 ? "+" : ""}${fmt(q.equity_change_pct, 1)}%` : `${q.equity_change == null ? "-" : (q.equity_change > 0 ? "+" : "") + fmt(q.equity_change / 10, 1)} cr`],
+      ["Capital ratio, 30 Sep 2026", (q) => q.car != null ? pc(q.car) : "not disclosed"]];
+    if (set.some((r) => r.q3)) {
+      h += `<tr class="grp"><th scope="row" colspan="${set.length + 1}">Q3 2026, unaudited</th></tr>`;
+      for (const [label, f] of Q3R) h += `<tr><th scope="row">${esc(label)}</th>${set.map((r) => `<td class="num${isIDLC(r) ? " me-col" : ""}">${r.q3 ? f(r.q3) : "-"}</td>`).join("")}</tr>`;
+    }
     h += `<tr><th scope="row">Warnings</th>${set.map((r) => `<td class="num warn-cell">${r.flags.length ? r.flags.map(esc).join("<br>") : '<span class="none">None</span>'}</td>`).join("")}</tr></tbody>`;
     $("#compare").innerHTML = h;
 
     // trend lines
-    const years = ["2021", "2022", "2023", "2024", "2025", "2026"].filter((y) => set.some((r) => r.trend[y] != null));
+    const years = ["2021", "2022", "2023", "2024", "2025", "2026", "Sep 2026"].filter((y) => set.some((r) => r.trend[y] != null));
     const withHist = set.filter((r) => Object.keys(r.trend).length >= 2);
-    $("#trend-hint").textContent = `Year-end ratios on each institution's comparison basis. ${set.length - set.filter((r) => Object.keys(r.trend).length >= 3).length} of ${set.length} have only two years in the reports read so far; longer lines need older reports added.`;
+    $("#trend-hint").textContent = `Year-end ratios on each institution's comparison basis; "Sep 2026" is the unaudited Q3 ratio where the bank discloses one. ${set.length - set.filter((r) => Object.keys(r.trend).length >= 3).length} of ${set.length} have only two years in the reports read so far; longer lines need older reports added.`;
     if (!withHist.length) { $("#trend").innerHTML = empty("No history for the institutions chosen."); return; }
     const vals = withHist.flatMap((r) => Object.values(r.trend));
     const q = req(set[0]);
@@ -371,6 +482,7 @@
       <h3>Sources</h3><ul class="src-list"><li>Capital: ${esc(src.capital)}${src.capital_note && src.capital_note !== "BDT mn" ? ` <span class="sub">${esc(src.capital_note)}</span>` : ""}</li>
       ${src.statements ? `<li>Statements: ${esc(src.statements)}</li>` : ""}${src.asset_quality ? `<li>Asset quality: ${esc(src.asset_quality)}${src.asset_quality_note ? ` <span class="sub">${esc(src.asset_quality_note)}</span>` : ""}</li>` : ""}</ul>
       <h3>Basis</h3><p>${esc(r.basis)}: ${esc(r.basis_reason || "only basis available")}</p>
+      ${r.q3 ? `<h3>Q3 2026 (unaudited, ${esc(r.q3.basis.toLowerCase())})</h3><p>9M profit Tk ${crs(r.q3.npat)} crore (9M 2025: ${crs(r.q3.npat_prev)}); equity ${r.q3.equity_change_pct != null ? `${r.q3.equity_change_pct > 0 ? "+" : ""}${fmt(r.q3.equity_change_pct, 1)}%` : `${crs(r.q3.equity_change)} crore`} since the year-end${r.q3.car != null ? `; capital ratio ${pc(r.q3.car)} (Dec ${pc(r.q3.car_prior)})` : ""}. <span class="sub">${esc(r.q3.source)}</span></p>` : ""}
       <h3>Data checks</h3><p>${r.checks.pass} passed, ${r.checks.fail} failed, ${r.checks.na} not applicable.${r.gaps ? ` Missing: ${esc(r.gaps)}.` : ""}</p></div></div>`;
   }
   function renderTable() {
@@ -434,6 +546,7 @@
     $("#scatter").innerHTML = scatter(rows);
     $("#structure").innerHTML = structure(rows);
     $("#change").innerHTML = changeChart(rows);
+    renderQ3();
     renderCompare();
     renderHeat(rows);
     renderTable();

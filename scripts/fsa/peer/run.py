@@ -23,7 +23,7 @@ DATA = HERE.parents[2] / "data" / "fsa" / "peer"
 
 def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
-    steps = ["analyze", "metrics", "coverage"] + (["build_xlsx", "build_metrics_xlsx"] if "--excel" in argv else [])
+    steps = ["analyze", "metrics", "q3", "coverage"] + (["build_xlsx", "build_metrics_xlsx", "build_q3_xlsx"] if "--excel" in argv else [])
     os.chdir(DATA)
     sys.path.insert(0, str(HERE.parents[2]))
     for s in steps:

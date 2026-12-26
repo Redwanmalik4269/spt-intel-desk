@@ -247,3 +247,9 @@ tr.detail td { background: #FAFBFA; }
 #table .badge { font-size: .78rem; }
 .prof-side { overflow-wrap: anywhere; }
 #table td:nth-child(2) { min-width: 6rem; }
+#compare tr.grp th { background: var(--surface); color: var(--muted); font-size: .8rem; text-transform: uppercase; letter-spacing: .04em; padding-top: .9rem; }
+#q3-table { font-size: .88rem; }
+#q3-table td:first-child { min-width: 12rem; }
+#q3-table .none { color: var(--muted); }
+#q3-kpis { margin-bottom: 1rem; }
+.chart .dot-prior { fill: #8A958F; stroke: #fff; stroke-width: 2; }

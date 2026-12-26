@@ -96,3 +96,39 @@ def test_values_are_json_safe():
     assert peer_view._v(1.23456) == 1.23
     assert peer_view._v(None) is None
     assert not math.isnan(peer_view._v(0.0))
+
+
+# ---- Q3 2026 (nine months to 30 Sep 2026, unaudited) ----
+
+def test_q3_rows_have_sources_and_period(peer):
+    q3 = peer["q3"]["institutions"]
+    assert len(q3) >= 40
+    for r in q3:
+        assert r["source"] and "p" in r["source"], r["ticker"]
+        assert r["period_end"] == "2026-09-30"
+        assert r["months"] in (3, 9)
+
+
+def test_q3_idlc_matches_statement(peer):
+    q = by(peer, "IDLC")["q3"]
+    assert q["npat"] == 1419.3 and q["npat_prev"] == 1364.6
+    assert q["equity"] == 17498.0 and q["equity_prior"] == 16727.8
+    assert q["car"] is None  # IDLC does not disclose a capital ratio at Q3
+
+
+def test_q3_comparatives_agree_with_audited_accounts():
+    v = pd.read_csv(peer_view.PEER / "validation.csv", keep_default_na=False)
+    q = v[v.check.str.startswith("Q3:")]
+    assert len(q) > 0
+    assert (q.result != "fail").all(), q[q.result == "fail"].to_dict("records")
+
+
+def test_q3_capital_point_added_to_trend(peer):
+    assert by(peer, "BRACBANK")["trend"]["Sep 2026"] == 15.76
+    assert "Sep 2026" not in by(peer, "IDLC")["trend"]
+
+
+def test_ncc_fy2025_balance_sheet_uses_2025_column():
+    m = pd.read_csv(peer_view.PEER / "metrics_inst.csv")
+    r = m[(m.ticker == "NCCBANK") & (m.scope == "solo")].iloc[0]
+    assert r.total_assets == 398829.08 and r.equity == 30162.02

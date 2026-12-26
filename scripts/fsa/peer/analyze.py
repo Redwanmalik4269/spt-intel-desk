@@ -10,6 +10,7 @@ META = {
  "ALARABANK": ("Al-Arafah Islami Bank", "Bank", "Islamic"),
  "BANKASIA": ("Bank Asia", "Bank", "Private conventional"),
  "BRACBANK": ("BRAC Bank", "Bank", "Private conventional"),
+ "DUTCHBANGL": ("Dutch-Bangla Bank", "Bank", "Private conventional"),
  "CITYBANK": ("City Bank", "Bank", "Private conventional"),
  "DHAKABANK": ("Dhaka Bank", "Bank", "Private conventional"),
  "EBL": ("Eastern Bank", "Bank", "Private conventional"),

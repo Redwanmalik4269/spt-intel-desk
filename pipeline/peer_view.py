@@ -85,6 +85,34 @@ def _pages(file, pages):
     return f"{f.replace('_', ' ')}, p{p.replace(';', ', p')}" if p else f.replace("_", " ")
 
 
+def q3_rows(peer_dir: Path) -> list[dict]:
+    """Latest interim period (Q3 2026) from q3_metrics.csv, one dict per institution."""
+    f = peer_dir / "q3_metrics.csv"
+    if not f.exists():
+        return []
+    Q = pd.read_csv(f, keep_default_na=False, na_values=[""])
+    out = []
+    for q in Q.itertuples():
+        pages = [f"balance sheet p{_s(q.bs_page)}", f"profit and loss p{_s(q.pl_page).replace(';', ', p')}"]
+        if _s(q.cap_page):
+            pages.append(f"capital p{_s(q.cap_page)}")
+        out.append({
+            "ticker": q.ticker, "name": q.name, "sector": q.sector, "peer_group": q.peer_group,
+            "scope": q.scope, "basis": "Consolidated" if q.scope == "conso" else "Solo", "basis_matches_fy": bool(q.basis_matches_fy),
+            "period_end": q.period_end, "months": int(q.months), "comparison_date": q.comparison_date,
+            "total_assets": _v(q.total_assets, 1), "assets_growth": _v(q.assets_growth_pct, 1),
+            "equity": _v(q.equity, 1), "equity_prior": _v(q.equity_prior, 1), "equity_change": _v(q.equity_change, 1),
+            "equity_change_pct": _v(q.equity_change_pct, 1), "equity_to_assets": _v(q.equity_to_assets),
+            "npat": _v(q.npat, 1), "npat_prev": _v(q.npat_prev_period, 1), "npat_growth": _v(q.npat_growth_pct, 1),
+            "profit_trend": _s(q.profit_trend), "roe_ann": _v(q.roe_annualised), "roa_ann": _v(q.roa_annualised), "fy_roe": _v(q.fy2025_roe),
+            "car": _v(q.car), "car_prior": _v(q.car_prior), "car_change": _v(q.car_change), "car_status": _s(q.car_status),
+            "tier1_ratio": _v(q.tier1_ratio), "npl": _v(q.npl), "npl_prior": _v(q.npl_prior),
+            "flags": [x for x in _s(q.flags).split("; ") if x],
+            "source": f"{_s(q.source_file).replace('_', ' ')}: " + ", ".join(pages), "note": _s(q.note),
+        })
+    return out
+
+
 def build(peer_dir: Path = PEER, config_path: Path = CONFIG) -> dict:
     if not (peer_dir / "metrics_inst.csv").exists():
         return {"available": False}
@@ -96,6 +124,8 @@ def build(peer_dir: Path = PEER, config_path: Path = CONFIG) -> dict:
     V = pd.read_csv(peer_dir / "validation.csv", keep_default_na=False)
     C = pd.read_csv(peer_dir / "coverage_status.csv")
     cov = {r.ticker: r for r in C.itertuples()}
+    q3 = q3_rows(peer_dir)
+    q3_by = {r["ticker"]: r for r in q3}
 
     insts = []
     for m in M[M.comparison_basis.astype(bool)].itertuples():
@@ -145,6 +175,10 @@ def build(peer_dir: Path = PEER, config_path: Path = CONFIG) -> dict:
             },
         }
         r["flags"] = flags(r, bank, req)
+        if m.ticker in q3_by:
+            r["q3"] = q3_by[m.ticker]
+            if r["q3"]["car"] is not None and r["q3"]["scope"] == m.scope:
+                r["trend"]["Sep 2026"] = r["q3"]["car"]
         v = V[V.ticker == m.ticker]
         r["checks"] = {"pass": int(v.result.str.startswith("pass").sum()), "fail": int((v.result == "fail").sum()),
                        "na": int((v.result == "n/a").sum())}
@@ -169,6 +203,9 @@ def build(peer_dir: Path = PEER, config_path: Path = CONFIG) -> dict:
         "coverage": {k: int(v) for k, v in C.coverage.value_counts().items()},
         "validation": {"checks": int(len(V)), "pass": int(sum(v for k, v in counts.items() if str(k).startswith("pass"))),
                        "fail": int(counts.get("fail", 0)), "na": int(counts.get("n/a", 0)), "fails": fails},
+        "q3": {"period": "Nine months to 30 September 2026 (unaudited)", "institutions": q3,
+               "note": ("From the institutions' unaudited Q3 2026 statements. Most do not disclose a capital ratio at Q3; "
+                        "profit and the change in equity show whether capital is being built or eroded.")},
         "workbook": WORKBOOK,
         "source_note": ("Audited annual reports (FY2024 and FY2025; ICB to June 2026) and Basel III Pillar 3 "
                         "disclosures, read by hand with each figure's report file and PDF page recorded."),

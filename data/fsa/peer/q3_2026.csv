@@ -1,0 +1,43 @@
+ticker,scope,period_end,months,comparison_date,total_assets,total_assets_prior,equity,equity_prior,npat,npat_prev_period,car_pct,car_prior,tier1,tier2,total_capital,total_capital_prior,rwa,rwa_prior,npl_pct,npl_prior,source_file,bs_page,pl_page,cap_page,note
+IDLC,solo,2026-09-30,9,2025-12-31,175128.44,172924.45,17498.05,16727.81,1419.27,1364.56,,,,,,,,,,,IDLC_Q3_2026,9,11;33,,"group: TA 183283.58, equity 23224.19, NPAT 2067.18 vs 1762.76 (p4, p6)"
+IPDC,solo,2026-09-30,9,2025-12-31,105733.85,98729.12,7462.37,7303.16,353.84,262.13,,,,,,,,,,,IPDC_Q3_2026,1,1,,
+DBH,solo,2026-09-30,9,2025-12-31,62405.15,68718.55,10555.04,10051.66,807.68,743.81,,,,,,,,,,,DBH_Q3_2026,1,1,,
+UNITEDFIN,solo,2026-09-30,9,2025-12-31,31742.12,29388.07,3228.33,3349.12,66.32,42.57,,,,,,,,,,,UNITEDFIN_Q3_2026,2,4,,
+BRACBANK,solo,2026-09-30,9,2025-12-31,1357173.62,1179672.23,125936.02,99701.64,15838.11,10551.95,15.76,15.63,,,,,689897.0,,2.27,2.27,BRACBANK_Q3_2026,7,9,24,"cap p24 (columns: conso Sep26, conso Dec25, solo Sep26, solo Dec25); group CRAR 19.87% (Dec 19.64%), group NPL 2.45%"
+CITYBANK,solo,2026-09-30,9,2025-12-31,1036134.87,843340.67,71711.83,61102.21,8560.35,7061.49,16.4,15.74,,,,,581749.95,,,,CITYBANK_Q3_2026,7,9,13,"cap p13 (conso Sep26, conso Dec25, solo Sep26, solo Dec25); group CRAR 16.07% (Dec 15.51%)"
+ABBANK,solo,2026-09-30,9,2025-12-31,419521.5,419108.16,-57483.47,-32282.95,-25137.96,-31136.11,,,,,,,,,,,ABBANK_Q3_2026,7,9,,
+EBL,solo,2026-09-30,9,2025-12-31,826873.85,761603.66,54292.28,50850.0,6640.02,6267.77,,,,,,,,,3.7,2.24,EBL_Q3_2026,6,8,15,"NPL p15 (conso Sep26 3.91, conso Dec25 2.42, solo Sep26 3.70, solo Dec25 2.24)"
+ONEBANKPLC,solo,2026-09-30,9,2025-12-31,396390.15,360112.87,23861.86,23367.33,758.56,1104.58,,,,,,,,,,,ONEBANKPLC_Q3_2026,7,8,,
+TRUSTBANK,solo,2026-09-30,9,2025-12-31,690448.94,620113.82,30317.25,28336.09,2365.55,2749.27,,,,,,,,,,,TRUSTBANK_Q3_2026,7,9,,
+SBACBANK,solo,2026-09-30,9,2025-12-31,142559.69,132911.98,11329.91,11174.66,164.75,117.69,,,,,,,,,,,SBACBANK_Q3_2026,8,10,,
+JAMUNABANK,solo,2026-09-30,9,2025-12-31,497172.31,428225.05,28186.19,25852.53,4991.64,4162.61,,,,,,,,,,,JAMUNABANK_Q3_2026,6,8,,
+BANKASIA,solo,2026-09-30,9,2025-12-31,677245.43,589486.81,39754.79,35228.64,4813.0,3521.44,,,,,,,,,,,BANKASIA_Q3_2026_v2,7,9,,
+DHAKABANK,solo,2026-09-30,9,2025-12-31,464036.49,445206.06,24151.11,24344.35,1080.92,1325.17,,,,,,,,,,,DHAKABANK_Q3_2026,7,9,,
+MIDLANDBNK,solo,2026-09-30,9,2025-12-31,144000.23,126365.08,10857.4,10481.02,715.44,389.45,,,,,,,,,,,MIDLANDBNK_Q3_2026,6,8,,P&L read from page image (shaded columns)
+MERCANBANK,solo,2026-09-30,9,2025-12-31,482384.05,477887.53,27127.61,26465.41,463.05,2057.19,,,,,,,,,,,MERCANBANK_Q3_2026,10,12,,"read from page images; net interest income negative (Tk -3,762.6 mn) in 9M 2026"
+NCCBANK,solo,2026-09-30,9,2025-12-31,450562.34,398829.08,31449.86,30162.02,3346.63,2271.19,,,,,,,,,,,NCCBANK_Q3_2026,8,10,,
+UTTARABANK,conso,2026-09-30,9,2025-12-31,396881.49,321731.25,35161.63,30999.98,4305.94,3352.61,,,,,,,,,,,UTTARABANK_Q3_2026,2,4,,"consolidated basis, as in FY2025 (solo/conso labels unclear in the annual report); solo TA 396655.86, equity 35345.37"
+ISLAMIBANK,solo,2026-09-30,9,2025-12-31,2339017.18,2360589.62,35846.98,69623.93,-33025.68,787.66,,,,,,,,,,,ISLAMIBANK_Q3_2026,6,9,,"9M loss Tk 3,302.6 crore; no CRAR disclosed at Q3"
+ICBIBANK,solo,2026-09-30,9,2025-12-31,11481.87,11856.5,-15332.87,-14623.9,-708.97,-460.86,,,,,,,,,,,ICBIBANK_Q3_2026,2,4,,"equity sign from retained deficit (Tk -22,515.0 mn); OCR dropped brackets"
+RUPALIBANK,solo,2026-09-30,9,2025-12-31,855787.84,846286.18,7490.9,16633.77,-10011.74,-1614.89,1.04,2.93,4620.89,,6747.18,,647328.2,,,,RUPALIBANK_Q3_2026,8,10,46,"cap p46: CET1 4620.89, Tier 2 2126.30, total 6747.18; consolidated CRAR 1.11% (Dec 2.99%), p47"
+NBL,solo,2026-09-30,9,2025-12-31,508878.61,505200.87,-54125.37,-23966.13,-30170.81,-14588.65,,,,,,,,,,,NBL_Q3_2026,5,7,,"Dec 2025 equity in Q3 statement (-23,966.1 mn) differs slightly from audited (-24,002.9 mn)"
+ALARABANK,solo,2026-09-30,9,2025-12-31,671405.04,640489.25,24849.92,24216.2,1007.7,398.21,,,,,,,,,,,ALARABANK_Q3_2026,6,8;28,,"solo NPAT = PBT 1692.54 - tax 684.84 (p8), matches basic earnings p28"
+UCB,solo,2026-09-30,9,2025-12-31,1021497.47,884056.45,43600.82,42053.92,575.63,702.63,,,,,,,,,,,UCB_Q3_2026,7,9,,
+DUTCHBANGL,solo,2026-09-30,9,2025-12-31,940729.9,817797.57,63896.65,60070.49,6242.92,2557.0,17.77,17.13,54022.62,28522.54,82545.17,74749.1,464579.09,436262.25,,,DUTCHBANGL_Q3_2026,2,4,36,not in the FY2025 annual set (no annual report in the folder); CRAR note p36 read from page image
+MTB,conso,2026-09-30,9,2025-12-31,588416.17,504693.36,30603.53,30403.33,2130.71,2328.46,,,,,,,,,,,MTB_Q3_2026,1,1,,only consolidated statements published at Q3 (newspaper format)
+NRBBANK,conso,2026-09-30,9,2025-12-31,144649.16,112284.39,9171.24,8928.01,101.66,-1389.6,,,,,,,,,,,NRBBANK_Q3_2026,1,1,,only consolidated statements published at Q3; Dec 2025 equity (8928.0) differs from audited conso (8899.5)
+PREMIERBAN,conso,2026-09-30,9,2025-12-31,467565.21,423820.15,11188.78,16767.8,-5579.02,-6777.5,,,,,,,,,,,PREMIERBAN_Q3_2026,1,1,,only consolidated statements published at Q3
+NHFIL,solo,2026-09-30,9,2025-12-31,20796.07,17050.52,2188.53,2196.08,121.19,119.86,,,,,,,,,,,NHFIL_Q3_2026,1,3,,
+BIFC,solo,2026-09-30,9,2025-12-31,8545.77,8590.77,-13947.27,-13448.85,-498.42,-895.78,,,,,,,,,,,BIFC_Q3_2026,1,3,,no FY2025 annual figures in the peer set
+MIDASFIN,solo,2026-09-30,9,2025-12-31,9876.67,10009.51,-3555.56,-2660.13,-895.44,-673.7,,,,,,,,,,,MIDASFIN_Q3_2026,6,7,,"equity OCR '(B,555,564,132)' read as -3555.56 (= Dec -2660.13 less 9M loss 895.44)"
+PHOENIXFIN,solo,2026-09-30,9,2025-12-31,26958.81,27381.3,-18824.61,-16995.58,-1829.03,-3241.81,,,,,,,,,,,PHOENIXFIN_Q3_2026,1,3,,equity from NAV note p7
+PREMIERLEA,solo,2026-09-30,9,2025-12-31,17816.43,17727.66,-13855.03,-13236.3,-622.57,-634.29,,,,,,,,,,,PREMIERLEA_Q3_2026,8,9,,
+BAYLEASING,conso,2026-09-30,9,2025-12-31,12952.96,12939.05,-3054.16,-2768.54,-285.62,-472.62,,,,,,,,,,,BAYLEASING_Q3_2026,1,1,,consolidated basis as in FY2025
+FIRSTFIN,solo,2026-09-30,9,2025-12-31,8631.47,8762.72,-5889.35,-5453.71,-435.46,-570.3,,,,,,,,,,,FIRSTFIN_Q3_2026,1,1,,
+UNIONCAP,solo,2026-09-30,9,2025-12-31,,15167.83,-10981.7,-11007.5,25.7,-271.6,,,,,,,,,,,UNIONCAP_Q3_2026,1,1,,"price-sensitive summary only (BDT crore): NAV -1,098.17 crore, 9M profit 2.57 crore; provision released on rescheduled loans"
+ICB,solo,2026-09-30,3,2026-06-30,186862.43,187500.88,15629.57,17519.29,-1889.72,-1564.17,,,,,,,,,,,ICB_Q1_FY2026-27_Jul-Sep2026,6,8,,"June year-end: Q1 FY2026-27 (Jul-Sep 2026, 3 months); comparison columns are 30 Jun 2026 and Jul-Sep 2025"
+LANKABAFIN,conso,2026-09-30,9,2025-12-31,92252.06,91713.95,7994.46,7537.81,515.51,309.99,,,,,,,,,,,LANKABAFIN_Q3_2026,1,1,,"only consolidated statements published at Q3 (newspaper format, read from page image); profit after a Tk 1,287.2 mn net provision write-back and Tk 2,001.9 mn deferred-tax credit; operating profit before provisions Tk 103.8 mn; attributable to shareholders 457.27 vs 293.59"
+ISLAMICFIN,solo,2026-09-30,9,2025-12-31,10854.97,11401.7,-30.34,334.22,-366.24,-271.68,,,,,,,,,,,ISLAMICFIN_Q3_2026,1,1,,equity turned negative in 2026
+BDFINANCE,conso,2026-09-30,9,2025-12-31,19234.93,19190.18,-5359.37,-5471.49,90.66,114.22,,,,,,,,,,,BDFINANCE_Q3_2026,1,1,,"only consolidated statements published at Q3; loss before tax, profit from deferred-tax benefit; attributable 112.12 vs 106.85"
+GSPFINANCE,solo,2026-09-30,9,2025-12-31,13747.94,12990.26,-1915.89,-971.92,-943.97,-818.5,,,,,,,,,,,GSPFINANCE_Q3_2026,6,8,,read from page images (text layer corrupted)
+PLFSL,solo,2026-09-30,9,2025-12-31,13109.24,13245.69,-47049.41,-44286.79,-2913.99,-2788.74,,,,,,,,,,,PLFSL_Q3_2026,2,4,,P&L read from page image
