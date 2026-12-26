@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T19:21:17Z",
+ "generated_at": "2026-12-26T08:21:40Z",
  "last_run_finished_at": "2026-12-24T19:21:11Z",
  "runs": {
   "github": {
@@ -1337,8 +1337,8 @@
    "connected": true,
    "health": "OK",
    "last_status": "NO_CHANGE",
-   "last_success_at": "2026-12-24T19:17:10Z",
-   "last_attempt_at": "2026-12-24T19:17:10Z",
+   "last_success_at": "2026-12-26T08:21:33Z",
+   "last_attempt_at": "2026-12-26T08:21:33Z",
    "latest_period": "2026-12-01",
    "next_expected_release": null,
    "error": null,
@@ -2897,22 +2897,6 @@
  ],
  "log_tail": [
   {
-   "run_id": "20261224T1453Z-github",
-   "run_time": "2026-12-24T14:53:44Z",
-   "runner": "github",
-   "source_id": "bb_mmrr",
-   "status": "SUCCESS",
-   "rows_parsed": "6",
-   "rows_added": "6",
-   "rows_revised": "0",
-   "rows_flagged": "0",
-   "rows_unchanged": "0",
-   "rows_rejected": "0",
-   "latest_period": "2026-12-24",
-   "duration_s": "3.0",
-   "error": ""
-  },
-  {
    "run_id": "20261224T1917Z-github",
    "run_time": "2026-12-24T19:17:10Z",
    "runner": "github",
@@ -3854,6 +3838,22 @@
    "rows_rejected": "0",
    "latest_period": "2026-11-30",
    "duration_s": "20.5",
+   "error": ""
+  },
+  {
+   "run_id": "20261226T0821Z-rebuild",
+   "run_time": "2026-12-26T08:21:33Z",
+   "runner": "rebuild",
+   "source_id": "manual_inputs",
+   "status": "NO_CHANGE",
+   "rows_parsed": "4",
+   "rows_added": "0",
+   "rows_revised": "0",
+   "rows_flagged": "0",
+   "rows_unchanged": "0",
+   "rows_rejected": "0",
+   "latest_period": "2026-12-01",
+   "duration_s": "0.1",
    "error": ""
   }
  ],
