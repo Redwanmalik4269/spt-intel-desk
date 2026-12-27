@@ -1,10 +1,10 @@
 {
   "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-27T14:38:35Z",
+  "last_attempt_at": "2026-12-27T18:16:11Z",
   "last_change_at": "2026-12-27T14:38:35Z",
   "last_error": "",
-  "last_status": "SUCCESS",
-  "last_success_at": "2026-12-27T14:38:35Z",
+  "last_status": "NO_CHANGE",
+  "last_success_at": "2026-12-27T18:16:11Z",
   "last_warnings": [],
   "latest_period": "2026-12-24",
   "needs_review": false,
