@@ -1,7 +1,7 @@
 {
  "dataset": "inr_bgd",
  "series": 78,
- "observations": 9736,
- "prepared": "2026-12-01",
- "placeholders_skipped": 1429
+ "observations": 9808,
+ "prepared": "2026-12-31",
+ "placeholders_skipped": 1442
 }

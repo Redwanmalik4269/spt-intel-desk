@@ -1,9 +1,9 @@
 {
-  "consecutive_failures": 0,
-  "last_attempt_at": "2026-12-24T19:17:10Z",
+  "consecutive_failures": 1,
+  "last_attempt_at": "2026-12-31T20:17:12Z",
   "last_change_at": "2026-12-04T10:42:22Z",
-  "last_error": "",
-  "last_status": "NO_CHANGE",
+  "last_error": "LayoutChanged: no MEI edition found for (2026, 11)..(2027, 1) under https://www.bb.org.bd/pub/monthly/selectedecooind/2027_january.pdf",
+  "last_status": "FAILED",
   "last_success_at": "2026-12-24T19:17:10Z",
   "last_warnings": [],
   "latest_period": "2026-10-31",
